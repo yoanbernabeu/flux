@@ -2,6 +2,23 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "b6fba0cee4b5",
+      "title": "Symfony 8.2 est sorti : la version qui supprime du code",
+      "description": "Symfony 8.2.0 est sorti le 28 novembre 2026. Pas de révolution, mais une version qui retire du code : celui que tout le monde finit par écrire à la main. On construit l'application d'inscription d'un meetup, et on croise en chemin 5 nouveautés : la page d'exception, les formulaires par attributs, les sous-commandes console, #[Lock] et le sudo mode. Avec mon avis, leurs limites, et un dépôt à suivre tag par tag.",
+      "link": "https://yoandev.co/symfony-8-2-nouveautes",
+      "pubDate": "2026-11-29T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/symfony-8-2-nouveautes.webp",
+      "type": "blog"
+    },
+    {
       "id": "feafeb183d72",
       "title": "Retrouver un travail grâce à son réseau",
       "description": "J’ai de nombreux amis qui se retrouvent à chercher un job ces temps-ci, et il se trouve que j’ai une méthode qui pourrait les aider, et toi aussi, cher(e) lecteurice. Cela se passe en deux temps. D’abord savoir ce que tu veux faire dans ton prochain job et savoir l’exprimer clairement. Ensuite une méthode pour activer son réseau professionnel et converger vers le job de tes rêves. 1 - Déterminer son projet professionnel avec l’ikigai L’ikigai, c’est un concept d’origine japonaise qui vise à…",

@@ -2,6 +2,96 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "6a18bdb8c34e",
+      "title": "A Week of Symfony #1039 (November 23–29, 2026)",
+      "description": "This week, the stable version of Symfony 8.2.0 was finally released with hundreds of new features. We also released the maintenance versions 5.4.57, 5.4.58, 6.4.51, 6.4.52, 7.4.24, 7.4.25, 8.1.12, and 8.1.13, along with Twig 3.31.0, Twig 4.0.0-beta1, and…",
+      "link": "https://symfony.com/blog/a-week-of-symfony-1039-november-23-29-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-29T08:43:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "702960d6b342",
+      "title": "New in Symfony 8.2: Misc Changes (Part 1)",
+      "description": "In addition to the main features announced in previous posts of this series, Symfony 8.2 includes many smaller changes that make day-to-day work easier. This post highlights the first batch. Wildcards in Property Paths…",
+      "link": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-1?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-29T07:59:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://github.com/Boulea7.png",
+      "type": "blog"
+    },
+    {
+      "id": "dd05f6b63cb6",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them…",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "pubDate": "2026-11-28T17:45:40.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "963de9f806f8",
+      "title": "New in Symfony 8.2: Mailer and Webhook improvements",
+      "description": "Symfony 8.2 is a big release for emails. We already introduced provider-hosted templates and tracking control, PGP/MIME signed and encrypted emails and ten new Mailer and Notifier bridges. This article showcases the rest of the new features of the Mailer…",
+      "link": "https://symfony.com/blog/new-in-symfony-8-2-mailer-and-webhook-improvements?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-28T17:27:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://github.com/fritzmg.png",
+      "type": "blog"
+    },
+    {
+      "id": "bdc3c1caec58",
+      "title": "New in Symfony 8.2: Serializer Improvements",
+      "description": "The Serializer component turns objects into formats like JSON, XML or CSV and back. Symfony 8.2 makes its discriminator maps more flexible, makes denormalization more tolerant of invalid input and lets it understand more of the types that your classes inherit.…",
+      "link": "https://symfony.com/blog/new-in-symfony-8-2-serializer-improvements?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-28T12:28:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://github.com/matschmi.png",
+      "type": "blog"
+    },
+    {
+      "id": "47831a470519",
+      "title": "Symfony 8.2.0 released",
+      "description": "Symfony 8.2.0 has just been released. Check the New in Symfony 8.2 posts on this blog to learn about the main features of this new stable release; or check the first beta release announcement to get the list of all its new features. Read the Symfony upgrade…",
+      "link": "https://symfony.com/blog/symfony-8-2-0-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-28T12:15:30.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "bed61bb1439c",
       "title": "Symfony UX 4.0 Could Leave Stimulus and Hotwire",
       "description": "We used the Hackday of SymfonyCon Warsaw 2026 to announce what we would like Symfony UX 4.0 to be: a UX that no longer depends on Stimulus, Turbo or the rest of the Hotwire ecosystem. Nothing is decided yet. The proposal is an RFC, symfony/ux#4387, and this…",
@@ -29,6 +119,21 @@
         "Web"
       ],
       "image": "https://connect.symfony.com/profile/nayte.picture",
+      "type": "blog"
+    },
+    {
+      "id": "01fcebd386af",
+      "title": "datasette-charts-pie 0.1a0",
+      "description": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags: datasette-charts, datasette, visualization",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "pubDate": "2026-11-28T06:28:23.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
