@@ -2,6 +2,110 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "a1e8f18692a3",
+      "title": "Introducing Function-Level Reachability for Rust",
+      "description": "Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language. Socket can now trace execution paths from application code through transitive dependencies, compiler-generated code, and the Rust standard library, down to individual vulnerable functions. Security teams can pinpoint which vulnerabilities are reachable in their applications, with call paths that show developers exactly how…",
+      "link": "https://socket.dev/blog/rust-function-level-reachability?utm_medium=feed",
+      "pubDate": "2026-11-30T14:19:45.946Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/133bc09266808c0de3f4b02b304ebdb85a6cd172-2344x1106.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "99c168fd7383",
+      "title": "Go for PHP Developers: Types, Zero Values, and Nil",
+      "description": "Compare PHP type declarations with Go variables, type inference, and explicit conversions. Learn how zero values and nil distinguish an unknown word count from an empty article. Read more",
+      "link": "https://freek.dev/3238-go-for-php-developers-types-zero-values-and-nil",
+      "pubDate": "2026-11-30T13:40:41.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e7e8cb3d14ff",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "description": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around…",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "pubDate": "2026-11-29T23:58:09.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "17b57b272351",
+      "title": "sqlite-utils 4.2.2",
+      "description": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite",
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "pubDate": "2026-11-29T22:28:22.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9722a036bcf8",
+      "title": "RAG vs. MeMo RAG, clearly explained!",
+      "description": "...explained visually (brilliant new research from MIT).",
+      "link": "https://blog.dailydoseofds.com/p/rag-vs-memo-rag-clearly-explained",
+      "pubDate": "2026-11-29T22:20:10.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/c8474701-b37a-479e-aad8-f9ca6b96a79d_1280x720.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "5371a20255a7",
+      "title": "New in Symfony 8.2: Misc changes (part 3)",
+      "description": "In addition to the main features announced in previous posts of this series, Symfony 8.2 includes many smaller changes that make day-to-day work easier. This post highlights a third batch of them. Shortcuts for Template and Redirect Routes…",
+      "link": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-3?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-29T18:23:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://connect.symfony.com/profile/javier.eguiluz.picture",
+      "type": "blog"
+    },
+    {
+      "id": "2d784d15181f",
+      "title": "New in Symfony 8.2: Misc Changes (Part 2)",
+      "description": "In addition to the main features announced in previous posts of this series, Symfony 8.2 includes many smaller changes that make day-to-day work easier. This post highlights a second batch of them. Disable Individual Workflow Events…",
+      "link": "https://symfony.com/blog/new-in-symfony-8-2-misc-changes-part-2?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-11-29T13:15:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://connect.symfony.com/profile/oby.picture",
+      "type": "blog"
+    },
+    {
       "id": "6a18bdb8c34e",
       "title": "A Week of Symfony #1039 (November 23–29, 2026)",
       "description": "This week, the stable version of Symfony 8.2.0 was finally released with hundreds of new features. We also released the maintenance versions 5.4.57, 5.4.58, 6.4.51, 6.4.52, 7.4.24, 7.4.25, 8.1.12, and 8.1.13, along with Twig 3.31.0, Twig 4.0.0-beta1, and…",
@@ -127,6 +231,21 @@
       "description": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags: datasette-charts, datasette, visualization",
       "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
       "pubDate": "2026-11-28T06:28:23.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4daaf12faf95",
+      "title": "datasette-charts 0.5a0",
+      "description": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps, where density of dates over a year is represented as a heatmap calendar. Box plots, capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time, which detects start/end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map…",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "pubDate": "2026-11-28T02:50:55.000Z",
       "source": "Simon Willison's Weblog",
       "sourceUrl": "https://simonwillison.net/atom/everything/",
       "categories": [

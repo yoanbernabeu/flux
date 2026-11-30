@@ -2,6 +2,87 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "99921a93b513",
+      "title": "School of Product 2026 - Comment l'État révolutionne le quotidien des agents publics",
+      "description": "Peut-on faire de bons produits numériques au sein de l'État ? Lors de la School of Product 2026 organisée par OCTO Technology, Camille Cazin, responsable opérationnelle de La Suite numérique à la DINUM, a répondu par l'exemple.",
+      "link": "https://blog.octo.com/school-of-product-2026-comment-letat-revolutionne-le-quotidien-des-agents-publics",
+      "pubDate": "2026-11-30T10:05:46.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0b23f6578d09",
+      "title": "Trois mois de B2Biz : bilan de lancement",
+      "description": "Trois mois après le lancement de B2Biz, je fais le point sur la visibilité de mes publications, le trafic du site et l’évolution de mon audience. Six graphiques montrent la place de LinkedIn et de X, la portée des posts en anglais et les profils qui composent mon réseau LinkedIn. The post Trois mois de B2Biz : bilan de lancement appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/trois-mois-de-b2biz-bilan-de-lancement/",
+      "pubDate": "2026-11-30T08:56:59.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/11/Visibilite-B2Biz-septembre-novembre-2026.webp",
+      "type": "blog"
+    },
+    {
+      "id": "1330ad79a49d",
+      "title": "GenAI Days Nantes 2026",
+      "description": "Mardi 17 novembre, nous étions quelques commerciaux, consultants et directrice d'agence à nous rendre à la conférence GenAI Days à Nantes, plus précisément à l'Hôtel de Région des Pays de la Loire (rien que ça !)",
+      "link": "https://blog.ippon.fr/2026/11/30/genai-days-nantes-2026/",
+      "pubDate": "2026-11-30T08:42:55.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/11/cover-poster.png",
+      "type": "blog"
+    },
+    {
+      "id": "4c81535d5a6d",
+      "title": "« L'accessibilité n'arrive pas par hasard, elle s'organise » : à la rencontre de Tamara Sredojevic",
+      "description": "Pour Tamara Sredojevic, la parole des personnes concernées est le meilleur argument pour faire avancer l'accessibilité. Formation des juniors, conformité, design neuro-inclusif, IA, art : elle nous a livré un échange sincère et inspirant.",
+      "link": "https://www.elao.com/blog/methodo/voix-de-notre-veille/a-la-rencontre-de-tamara-sredojevic",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "Elao",
+      "sourceUrl": "https://www.elao.com/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b28bc7074a50",
+      "title": "Symfony 8.2 : 5 nouveautés qui suppriment du code",
+      "description": "🎓 Mes 4 formations (24 h de vidéo, 280 leçons) à 19 € jusqu'au 31 décembre, avant la fermeture définitive de la plateforme : https://formation.yoandev.co/les-4-formations-yoandev-a-garder Symfony 8.2 est sorti le 28 novembre 2026, avec 64 articles « New in Symfony 8.2 » sur le blog officiel. J'ai choisi 5 nouveautés à mettre en place dès lundi, parce qu'elles suppriment du code qu'on écrivait jusqu'ici à la main : la nouvelle page d'exception, les formulaires par attributs, les sous-commandes…",
+      "link": "https://www.youtube.com/watch?v=ALrKmAbfo3g",
+      "pubDate": "2026-11-29T17:00:24.000Z",
+      "source": "YoanDev (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCRlsJWh1XwmNGxZPFgJ0Zlw",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/ALrKmAbfo3g/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ALrKmAbfo3g"
+    },
+    {
       "id": "b6fba0cee4b5",
       "title": "Symfony 8.2 est sorti : la version qui supprime du code",
       "description": "Symfony 8.2.0 est sorti le 28 novembre 2026. Pas de révolution, mais une version qui retire du code : celui que tout le monde finit par écrire à la main. On construit l'application d'inscription d'un meetup, et on croise en chemin 5 nouveautés : la page d'exception, les formulaires par attributs, les sous-commandes console, #[Lock] et le sudo mode. Avec mon avis, leurs limites, et un dépôt à suivre tag par tag.",
