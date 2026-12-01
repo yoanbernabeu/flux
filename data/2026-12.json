@@ -1,0 +1,235 @@
+{
+  "month": "2026-12",
+  "articles": [
+    {
+      "id": "7da21c9b3fcb",
+      "title": "Cursor devient Grok Build : ce qui change vraiment !",
+      "description": "Cursor devient officiellement Grok Build ! SpaceX réunit son éditeur de code IA et son agent terminal dans une seule plateforme. Découvrez la nouvelle Agents Window en bêta, les projets collaboratifs, les agents IA parallèles, la compatibilité Claude et Gemini ainsi que les nouveaux tarifs. On compare également Grok Build à Claude Code et Codex pour comprendre ce qui change concrètement pour les développeurs. 🔗 Liens utiles : Annonce officielle : https://grok.com/news/cursor-is-now-grok-build…",
+      "link": "https://www.youtube.com/watch?v=CzJzZA9Op2A",
+      "pubDate": "2026-12-01T21:00:17.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/CzJzZA9Op2A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "CzJzZA9Op2A"
+    },
+    {
+      "id": "061f8295499a",
+      "title": "En Vrac de novembre 2026",
+      "description": "Titre des Échos (en accès libre, pour une fois) : Comment l’éclatement de la bulle IA pourrait faire dérailler l’économie mondiale. (D’ailleurs, Les Américains, terrifiés par le risque d’une grande panne liée à l’IA, stockent de quoi survivre) ; Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced. Une personne a confié 2 millions de secrets à des IA en les mettant dans autant de prompts. Sauf que quand les secrets (clés d’accès AWS ou logins AWS, etc.) étaient…",
+      "link": "https://standblog.org/blog/post/2026/12/01/En-Vrac-de-novembre-2026",
+      "pubDate": "2026-12-01T18:41:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e075bc5e2314",
+      "title": "La School of product 2026 : De l’outil à l’usage, faire adopter l’IA agentique à des product managers",
+      "description": "L’IA agentique avance à toute vitesse. Les humains, eux, avancent à leur rythme. C’est le fil rouge du talk d’Andréa Delre à la School of Product. Lead Data chez Decathlon, Andréa travaille sur les interactions des usagers avec les appareils connectés et les sites web de l’enseigne, pour mieux comprendre leurs usages et leur proposer de nouveaux",
+      "link": "https://blog.octo.com/la-school-of-product-2026--de-loutil-a-lusage-faire-adopter-lia-agentique-a-des-product-managers",
+      "pubDate": "2026-12-01T17:43:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "550b0ec5774a",
+      "title": "School of Product 2026 : IAffectivité : quand l'IA reconfigure nos émotions",
+      "description": "En filtrant ou simulant nos émotions, l'IA ne fait pas que fluidifier les échanges, elle transforme notre façon de ressentir et de nous lier.",
+      "link": "https://blog.octo.com/school-of-product-2026--iaffectivite--quand-lia-reconfigure-nos-emotions",
+      "pubDate": "2026-12-01T17:15:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "da1b2d4639e7",
+      "title": "L'IA au travail : sommes-nous encore aux commandes ?",
+      "description": "L'IA devait nous offrir la semaine de 20 heures. Elle nous fait travailler plus, et plus longtemps. Pour comprendre pourquoi, le sociologue Irénée Régnauld convoque une image inattendue : une machine à pâtes qui s'arrête trente fois par heure. Une métaphore qui parlera à tous ceux qui font du produit, aujourd'hui.",
+      "link": "https://blog.octo.com/octo-sopo-lia-au-travail--sommes-nous-encore-aux-commandes",
+      "pubDate": "2026-12-01T17:02:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8747bde8ea86",
+      "title": "FrankenPHP worker mode on an old PHP API: the two walls before the switch",
+      "description": "On 23 November, Benjamin Eberlei, founder of Tideways, published ZTS is the future of PHP. His point: PHP built in thread-safe mode (ZTS) should become the default, and the official Docker images have already made the move: since PHP 8.6, they are built in ZTS by default (docker-library/php#1686). I agree. And reading it, I thought about what ZTS cost me this summer, very concretely, on the API of a basketball statistics site. The result first, because it is what makes the rest worth reading:…",
+      "link": "https://jolicode.com/blog/frankenphp-worker-mode-on-an-old-php-api-the-two-walls-before-the-switch",
+      "pubDate": "2026-12-01T15:42:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://jolicode.com//media/original/2026/frankenphp/canary.svg",
+      "type": "blog"
+    },
+    {
+      "id": "900205c3a88a",
+      "title": "SymfonyCon 2026 : notre retour sur les conférences",
+      "description": "Les 26 et 27 novembre, la communauté Symfony s’est retrouvée à Varsovie pour la SymfonyCon Warsaw 2026, à l’hôtel Hilton Warsaw City. La ville avait accueilli la toute première SymfonyCon en 2013. Au programme : deux jours de talks sur trois salles en parallèle, devant plusieurs centaines de participants. Pendant cet événement, nous étions sponsor […] Cet article, SymfonyCon 2026 : notre retour sur les conférences, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/symfonycon-warsaw-2026-retour",
+      "pubDate": "2026-12-01T15:11:18.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": "https://les-tilleuls.coop/wp-content/uploads/2026/12/vignette-symfonycon-2026-1024x569.png",
+      "type": "blog"
+    },
+    {
+      "id": "11eb4e53f5d6",
+      "title": "School of product 2026 : Faire, c'est décider : le craft à l'ère de l'IA, quel rôle pour le designer ? ",
+      "description": "Si l'IA permet désormais à un designer de tout faire, du parcours utilisateur au code déployé, qu'est-ce qui distingue encore son travail ? Romain DAO, designer autodidacte, formateur reconnu sur Figma et les design systems, ne répond pas par une théorie.",
+      "link": "https://blog.octo.com/cr-sopo-2026--faire-cest-decider--le-craft-a-lere-de-lia-quel-role-pour-le-designer",
+      "pubDate": "2026-12-01T13:52:46.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7eb1db015505",
+      "title": "School of product 2026 : Building Frontier AI : des modèles aux produits d’entreprise",
+      "description": "Les entreprises accumulent d’années en années des savoir-faire, des expertises et des données qui leurs sont propres et qu’aucun modèle généraliste n’embarque. Lors de cette édition Ina KOLEVA, PM chez Mistral, a partagé les retours d’expériences de Mistral AI pour transformer ce savoir-faire en avantage concurrentiel avec l’intégration de l’IA.",
+      "link": "https://blog.octo.com/la-school-of-product-2026--building-frontier-ai--des-modeles-aux-produits-dentreprise",
+      "pubDate": "2026-12-01T10:41:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a15cdc66572d",
+      "title": "School of Product 2026 - L'IA au service de l'intelligence collective",
+      "description": "",
+      "link": "https://blog.octo.com/school-of-product-2026-lia-au-service-de-lintelligence-collective",
+      "pubDate": "2026-12-01T10:40:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "923ddc6b9001",
+      "title": "n8n lance Nod : l’agent IA open source que vous attendiez",
+      "description": "n8n lance Nod, un nouvel agent IA personnel open source qui ambitionne de rendre les assistants IA autonomes beaucoup plus simples à utiliser que des solutions comme Hermes Agent. Doté de son propre navigateur, d'une mémoire persistante et d'un système de skills, Nod peut utiliser vos applications, effectuer des recherches et automatiser votre quotidien sans avoir à construire manuellement de workflows. Dans cette vidéo, nous découvrons : - L'installation et la configuration de Nod. - Les…",
+      "link": "https://www.youtube.com/watch?v=VOUrMpy6u1k",
+      "pubDate": "2026-12-01T09:30:21.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/VOUrMpy6u1k/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "VOUrMpy6u1k"
+    },
+    {
+      "id": "5c4340d2815d",
+      "title": "La School of Product 2026 : L'IA : l'humain peut-il encore décider sans elle ?",
+      "description": "Depuis l’arrivée de l’IA, le travail de Zalihata Ahamada-Lafeuille est de « trouver l'équilibre entre l'humain et la machine ».",
+      "link": "https://blog.octo.com/la-school-of-product-2026--lia--lhumain-peut-il-encore-decider-sans-elle",
+      "pubDate": "2026-12-01T09:21:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "76c5df015df4",
+      "title": "Les nouveautés de Symfony 8.2 - Nicolas GREKAS - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5856-les-nouveautes-de-symfony-8-2 Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=8TO9DyJhCzU",
+      "pubDate": "2026-12-01T06:01:22.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/8TO9DyJhCzU/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "8TO9DyJhCzU"
+    },
+    {
+      "id": "9a393f3e6e24",
+      "title": "Keynote ouverture - Équipe AFUP - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5847-keynote-d-ouverture Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=VfOpV0ZS_-c",
+      "pubDate": "2026-12-01T06:00:38.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/VfOpV0ZS_-c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "VfOpV0ZS_-c"
+    }
+  ]
+}

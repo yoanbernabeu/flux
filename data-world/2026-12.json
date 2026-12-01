@@ -1,0 +1,110 @@
+{
+  "month": "2026-12",
+  "articles": [
+    {
+      "id": "3e0f5d5d0d5d",
+      "title": "ty 1.0",
+      "description": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage. It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django, python, openai, astral, ty",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "pubDate": "2026-12-01T21:53:09.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4f23a24025ba",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "description": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public…",
+      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "pubDate": "2026-12-01T20:48:54.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fef0a89a781d",
+      "title": "★ This blog now runs on Laravel Rust",
+      "description": "Laravel Rust has been released. At Spatie, we've ported many of our packages to Rust, and we've been moving some of our own applications over too. The blog you're reading right now runs on Laravel Rust, hosted on Laravel Cloud. The code is open source on GitHub, so you can take a look at what a Laravel Rust application looks like. Bringing our packages along We've believed in Laravel since it was still a small PHP framework. Sharing the packages we built for our own projects was our way of…",
+      "link": "https://freek.dev/3244-this-blog-now-runs-on-laravel-rust",
+      "pubDate": "2026-12-01T17:57:12.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e7c6ec71a559",
+      "title": "Socket Firewall Protection for VS Code and Open VSX Extensions Is Now Generally Available",
+      "description": "We've spent much of this year investigating malicious code editor extensions and building better ways to prevent them from reaching developers' machines. Today, I'm excited to announce that Socket Firewall protection for VS Code and Open VSX extensions is generally available to Enterprise customers. With this release, organizations can enforce security policies, block malicious extensions and compromised updates, apply cooldowns to newly published versions, and monitor extension security events…",
+      "link": "https://socket.dev/blog/socket-firewall-editor-extensions?utm_medium=feed",
+      "pubDate": "2026-12-01T17:10:26.321Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/3bd4e88c4c11e41f657a9306b614742bd6492c1c-2184x634.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "78487123dae8",
+      "title": "Quoting Josh Dunsterville",
+      "description": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville, responding to Cursor is now Grok Build Tags: grok, ai, cursor",
+      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "pubDate": "2026-12-01T16:10:18.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8c80a202620f",
+      "title": "Welcome to My Office, in 3D",
+      "description": "Christoph Rumpel shares how he used Wes Bos's room-scanning app and AI agents to turn his office into an interactive 3D tour. He also added a gear showcase with his equipment rotating on pedestals. Read more",
+      "link": "https://freek.dev/3239-welcome-to-my-office-in-3d",
+      "pubDate": "2026-12-01T12:31:07.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d30e6699929c",
+      "title": "datasette 1.0a45",
+      "description": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature. Here's what it looks like on a table: Tags: datasette",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "pubDate": "2026-12-01T00:04:32.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    }
+  ]
+}

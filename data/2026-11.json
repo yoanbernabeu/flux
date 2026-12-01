@@ -2,6 +2,23 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "567740738703",
+      "title": "School of Product 2026 - Rester un artisan du produit dans un monde « AI first »",
+      "description": "Louise Gazeau partage son expérience de l’IA dans son métier de Product Designer : si elle permet de déléguer les tâches fastidieuses, elle peut aussi nous faire perdre notre attention, notre capacité à réfléchir et notre vision produit. Elle invite à préserver ce qui fait notre savoir-faire : comprendre, créer et décider.",
+      "link": "https://blog.octo.com/school-of-product-2026-rester-un-artisan-du-produit-dans-un-monde-ai-first",
+      "pubDate": "2026-11-30T16:37:02.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "99921a93b513",
       "title": "School of Product 2026 - Comment l'État révolutionne le quotidien des agents publics",
       "description": "Peut-on faire de bons produits numériques au sein de l'État ? Lors de la School of Product 2026 organisée par OCTO Technology, Camille Cazin, responsable opérationnelle de La Suite numérique à la DINUM, a répondu par l'exemple.",
@@ -62,6 +79,23 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d753f9c81a79",
+      "title": "Shooot : des agents ont codé mon outil de capture macOS pendant que je rangeais du bois",
+      "description": "CleanShot X et Screen Studio sont excellents, mais payants. J'ai confié à des agents la construction d'une alternative native, gratuite et 100 % locale, dans un langage que je ne connais pas.",
+      "link": "https://yoandev.co/shooot-capture-macos-agents",
+      "pubDate": "2026-11-30T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/shooot-capture-macos-agents.webp",
       "type": "blog"
     },
     {
@@ -851,6 +885,21 @@
         "Programmation"
       ],
       "image": "https://blog.zwindler.fr/2026/11/devfest-toulouse-2026.webp",
+      "type": "blog"
+    },
+    {
+      "id": "05a51469d8a8",
+      "title": "Formations 2027 : découvrez le nouveau calendrier Makina Corpus Formation",
+      "description": "Le calen­drier des forma­tions 2027 est dispo­nible ! Déve­lop­pe­ment web, Python, SIG, carto­gra­phie, data science, acces­si­bi­lité numé­rique : prépa­rez dès main­te­nant la montée en compé­tences de vos équipes grâce à nos forma­tions aux tech­no­lo­gies open source.",
+      "link": "https://makina-corpus.com/formation/formations-2027-decouvrez-le-nouveau-calendrier-makina-corpus-formation",
+      "pubDate": "2026-11-20T10:10:55.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {

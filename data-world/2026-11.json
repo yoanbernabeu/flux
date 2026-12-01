@@ -2,6 +2,35 @@
   "month": "2026-11",
   "articles": [
     {
+      "id": "58cacbea92d6",
+      "title": "Week Progress",
+      "description": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic, tools",
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "pubDate": "2026-11-30T19:57:27.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "36d3afc41542",
+      "title": "[LAST CHANCE] Only 9 hours left...",
+      "description": "Last chance to unlock lifetime access before 50% price increase.",
+      "link": "https://blog.dailydoseofds.com/p/last-chance-only-9-hours-left",
+      "pubDate": "2026-11-30T17:00:48.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!oBxP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc65d9919-040a-477e-932c-bf0ec9356f24_1317x703.png",
+      "type": "blog"
+    },
+    {
       "id": "a1e8f18692a3",
       "title": "Introducing Function-Level Reachability for Rust",
       "description": "Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language. Socket can now trace execution paths from application code through transitive dependencies, compiler-generated code, and the Rust standard library, down to individual vulnerable functions. Security teams can pinpoint which vulnerabilities are reachable in their applications, with call paths that show developers exactly how…",
@@ -999,6 +1028,21 @@
       "type": "blog"
     },
     {
+      "id": "1fa53f2a8e4f",
+      "title": "llm-glm 0.1",
+      "description": "Release: llm-glm 0.1 See my coverage of GLM 5.4. Tags: llm, generative-ai, glm, ai, ai-in-china, llms",
+      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "pubDate": "2026-11-23T20:19:15.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "e8834647d746",
       "title": "Bypassing iOS Safari’s 60 FPS Limit to Build Web Applications That Feel Native",
       "description": "Rida F'kih combines native scrolling with OffscreenCanvas to get 120 Hz input and rendering on iOS Safari. He walks through the experiments behind a Liquid Glass tab bar and explains why this workaround isn't something to rebuild an entire app around. Read more",
@@ -1100,6 +1144,21 @@
         "IA"
       ],
       "image": "https://substackcdn.com/image/fetch/$s_!woLS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde01ec95-4ed9-4676-a7c2-405f063520f5_5504x2279.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "9df42dcfee07",
+      "title": "datasette 1.0a44",
+      "description": "Release: datasette 1.0a44 Alpha release that settles a great deal of the outstanding JSON and internal APIs needed prior to the stable 1.0 release. Tags: datasette",
+      "link": "https://simonwillison.net/2026/Nov/23/datasette/",
+      "pubDate": "2026-11-23T00:00:40.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
