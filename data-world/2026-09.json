@@ -60,6 +60,21 @@
       "type": "blog"
     },
     {
+      "id": "8712dbacee4f",
+      "title": "Community Corner Podcast: Pop PHP with Nick Sagona",
+      "description": "In this episode, Scott talks to Nick Sagona about Pop PHP, a PHP framework that removes the “magic” so your code is easier to understand and maintain. Links: Our Discord – https://discord.gg/aMTxunVx Buy our shirts – https://store.phparch.com/products/community-corner-podcast-t-shirt Nick’s Links: X...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-pop-php-with-nick-sagona",
+      "pubDate": "2026-09-30T16:00:12.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "6234f205f5a5",
       "title": "Jev for RAG, clearly explained!",
       "description": "...covered with 12 more agentic Jev use cases.",
@@ -769,6 +784,21 @@
       "type": "blog"
     },
     {
+      "id": "76d4b19f9aa7",
+      "title": "The PHP Podcast 2026.09.24",
+      "description": "PHP Podcast – September 24, 2026 Hosts: Joe Ferguson, Sara Golemon & Holly Schilling Ian Littman joins the crew to talk PHP community and conferences. Longhorn PHP is three weeks out with a brand new format, the industry keeps shifting under everyone’s feet, and RAM prices remain a personal insult....",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-09-24",
+      "pubDate": "2026-09-24T23:20:15.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "ca9735f3d9c0",
       "title": "Re-Enabled GitHub Actions Expose Thousands of Repositories to Mini Shai-Hulud",
       "description": "Update, September 25, 2026: both actions-cool/issues-helper and actions-cool/maintain-one-comment have been disabled on GitHub again, so workflows referencing them now fail at job setup instead of running the payload. Two actions-cool GitHub Actions, issues-helper and maintain-one-comment, were compromised and disabled during the May 2026 Mini Shai-Hulud campaign. Both became reachable again on September 16, 2026, and their release tags still point to malicious code, so every workflow that…",
@@ -1030,6 +1060,21 @@
         "IA"
       ],
       "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/09/image-29.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "7bca52d01d69",
+      "title": "Stop Writing PHP Like This (8.6 Fixes It)",
+      "description": "This is how PHP 8.6 lets you write a string transformation, with no closures and no temp variables. $name = 'Scott Keck-Warren'; $fixed = $name |> str_replace('Scott', 'Alice', ?) |> strtolower(...); // string(17) \"alice keck-warren\" var_dump($fixed); It's going to be released November 19, and I'll...",
+      "link": "https://phparch.com/blog/stop-writing-php-like-this-8-6-fixes-it",
+      "pubDate": "2026-09-23T09:00:05.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -1651,6 +1696,21 @@
         "Web"
       ],
       "image": "https://www.phparch.com/wp-content/uploads/2026/09/cWU4qKByLGs-hqdefault.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "d4145d646215",
+      "title": "The PHP Podcast 2026.09.17",
+      "description": "PHP Podcast – September 17, 2026 Hosts: Joe Ferguson, Sara Golemon & John Congdon The September issue shipped 13 days early, a blue elephant named Eric raised eyebrows, PHP 8.6 is racing GTA 6 to a November launch, and a CDN bug taught us all a lesson about cache keys. Also: a lot of World of Warcra...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-09-17",
+      "pubDate": "2026-09-17T23:53:19.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {

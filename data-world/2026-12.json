@@ -2,6 +2,152 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "87adeac38193",
+      "title": "Training an LLM to Generate Reliable Structured Output",
+      "description": "Full RL pipeline, explained with hands-on code.",
+      "link": "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897",
+      "pubDate": "2026-12-03T00:03:20.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!xUmH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc169b938-94ce-4965-9e9c-e8470c0a2e61_680x648.png",
+      "type": "blog"
+    },
+    {
+      "id": "70f15eaf69d2",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "description": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization, youtube, datasette, datasette-charts",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "pubDate": "2026-12-02T23:59:03.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "03d9af5ebd64",
+      "title": "Machine Agents Could Become Digitally Self-Sufficient",
+      "description": "View the official memo here. It is sometimes suggested that a company or government could simply pull the plug on a rogue machine agent. Soon, however, agents will likely become self-sufficient, able to operate outside human control. Completely autonomous agents pursuing nonhuman goals could undermine national security and pose a threat to humanity. Preventing this […] The post Machine Agents Could Become Digitally Self-Sufficient appeared first on Machine Intelligence Research Institute.",
+      "link": "https://intelligence.org/2026/12/02/machine-agents-could-become-digitally-self-sufficient/",
+      "pubDate": "2026-12-02T23:23:14.000Z",
+      "source": "MIRI Blog",
+      "sourceUrl": "https://intelligence.org/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e08fbd48b04e",
+      "title": "datasette 1.0a47",
+      "description": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a…",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "pubDate": "2026-12-02T20:09:05.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b605384999af",
+      "title": "New Alerts UI, Repository Monitoring, and Alert Management Features",
+      "description": "When you're managing hundreds of security findings, quickly identifying which alerts need urgent attention is essential. For day three of Socket Launch Week, we're highlighting a major overhaul of the Socket dashboard, shaped by extensive customer feedback. We worked closely with customers to understand how they prioritize findings, navigate alerts, and investigate issues across their repositories. After multiple rounds of research, feedback, and design iterations, we've reworked the…",
+      "link": "https://socket.dev/blog/new-alerts-ui-and-alert-management?utm_medium=feed",
+      "pubDate": "2026-12-02T18:07:28.246Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/4225ffcd24489e662f3ce7bb2f6a2a58edc6bd6d-2094x1458.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "d7a8a5d007e0",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "description": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built from a published paper. TL;DR FrontierCS 2 is a benchmark of 48 open-ended R&D tasks across 13 CS…",
+      "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "pubDate": "2026-12-02T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+      "type": "blog"
+    },
+    {
+      "id": "e6717dd7c11a",
+      "title": "My AI Agent Posts to Stack Overflow Now, with Alex Lato",
+      "description": "In this episode, Scott talks with Alex Lato about Stack Overflow for Agents (SOFA): why agents use Today I Learned posts and blueprints more than Q&A, how verification and trust scores decide what to trust, and how the Stack Overflow community reacted. Chapters: 00:00 Meet Alex Lato 01:05 What Stack...",
+      "link": "https://phparch.com/podcast/community-corner/episode/my-ai-agent-posts-to-stack-overflow-now-with-alex-lato",
+      "pubDate": "2026-12-02T05:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8fdf28f61edc",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "description": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports.…",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "pubDate": "2026-12-01T23:59:01.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f9e77ed373d8",
+      "title": "How to actually read an LLM’s name",
+      "description": "...explained visually (a practical guide to picking the right GGUF download).",
+      "link": "https://blog.dailydoseofds.com/p/how-to-actually-read-an-llms-name",
+      "pubDate": "2026-12-01T23:47:20.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/84189d0d-0f33-4483-8544-772290c9f2f0_2752x1536.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "5d7d569a229a",
+      "title": "datasette 1.0a46",
+      "description": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez: Tags: datasette",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "pubDate": "2026-12-01T23:08:10.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "3e0f5d5d0d5d",
       "title": "ty 1.0",
       "description": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage. It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django, python, openai, astral, ty",
@@ -27,6 +173,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "fb89f33be18a",
+      "title": "Laravel Goes Beyond PHP With Laravel Rust and a Polyglot Laravel Cloud",
+      "description": "Laravel Rust Is Here, and Laravel Cloud Now Runs More Than PHP Laravel launched a second framework today, and it isn't written in PHP. Laravel Rust is now in open beta. It's an open source Rust framework that aims to give Rust developers the same batteries-included experience Laravel developers have...",
+      "link": "https://phparch.com/blog/laravel-goes-beyond-php-with-laravel-rust-and-a-polyglot-laravel-cloud",
+      "pubDate": "2026-12-01T18:03:04.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"

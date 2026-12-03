@@ -206,6 +206,21 @@
       "type": "blog"
     },
     {
+      "id": "c5eb4581f48b",
+      "title": "The PHP Podcast 2026.10.29",
+      "description": "PHP Podcast – October 29, 2026 Hosts: Joe Ferguson, Sara Golemon & Holly Schilling Patrick Stewart has passed. Tailscale handed out root. The PHP RCE patch landed. And MediaWiki contributer Brooke Vibber tells us how Wikipedia survives celebrity deaths, 500 languages, and Apple’s file system. Patric...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-10-29",
+      "pubDate": "2026-10-29T23:32:26.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "49d99f09e516",
       "title": "API credits benefit for eligible ChatGPT subscriptions",
       "description": "API credits benefit for eligible ChatGPT subscriptions Earlier this month Anthropic announced a generous new benefit for their Max and Team subscriptions: $100, $200, and $500 per month subscribers would get the equivalent quantity of (expiring) credits to use with the Anthropic API. OpenAI have now launched pretty much exactly the same deal: if you have a $100, $200, or $500 subscription plan with them you now get that same quantity of credits to apply to one of your API organizations. I…",
@@ -599,6 +614,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8dcf82868062",
+      "title": "PHP 8.6 Makes State Machines Easy (Enums + Roles)",
+      "description": "If your PHP app has a status column, you already have a state machine, but if you're like most developers, you haven't written down its rules. Any code can set an episode to \"published\", whether it's still a rough draft or the person clicking the button lacks access. PHP will save it without a compl...",
+      "link": "https://phparch.com/blog/php-8-6-makes-state-machines-easy-enums-roles",
+      "pubDate": "2026-10-28T09:00:58.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -1189,6 +1219,21 @@
       "type": "blog"
     },
     {
+      "id": "b7eb861b1609",
+      "title": "The PHP Podcast 2026.10.22",
+      "description": "PHP Podcast – October 22, 2026 Hosts: Holly, Sara, Joe – Special Guest Daniel Scherzer PHP ships an emergency security release a day early, Daniel Scherzer pushes the commits at 6:30am on four hours of sleep, and governments across Europe start pulling servers offline. Oh, and a 12-pound dog nearly...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-10-22",
+      "pubDate": "2026-10-22T23:29:48.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "facdcce2dbfd",
       "title": "Build a Jev-powered Agentic RAG",
       "description": "...explained step-by-step with code.",
@@ -1419,6 +1464,21 @@
         "Web"
       ],
       "image": "https://www.phparch.com/wp-content/uploads/2026/07/Banners-OurCVEs-1-768x141.png",
+      "type": "blog"
+    },
+    {
+      "id": "6e5053af5624",
+      "title": "Community Corner Podcast: elePHPants with Damien Seguy",
+      "description": "In this episode, Scott talks with Damien Seguy about the history of the elePHPant, from Vincent Pontier’s logo doodle to 6,054 plush toys in Damien’s home, how the community trades them through the Community Postal Service, and what it takes to create your own. Chapters: 00:00 Intro 01:52 How the PH...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-elephpants-with-damien-seguy",
+      "pubDate": "2026-10-21T16:00:47.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -2010,6 +2070,21 @@
       "type": "blog"
     },
     {
+      "id": "e2ef346759d3",
+      "title": "The PHP Podcast 2026.10.15",
+      "description": "PHP Podcast – October 15, 2026 Hosts: Joe Ferguson & Holly Schilling Longhorn PHP kicks off, agentic commerce gets scary, bots keep scanning, and a Cold War satellite schematic proves software is harder than hardware. Swag, Longhorn PHP, and “Am I Even a PHP Developer?” Joe opened by confessing he f...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-10-15",
+      "pubDate": "2026-10-15T23:03:18.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "23178e6a5943",
       "title": "Chirp Pong",
       "description": "Tool: Chirp Pong Another game experiment - I wanted to see if it was feasible to have a two player game on two separate phones running in static HTML where the networking code uses chirps sent via the microphone. It seems to work! Build a two player competitive pong like game where two players use their phones close to each other and the game state is sent via audio noises which the web microphone API can interpret - but add graphical and gameplay twists to make it a lot more fun and intertwine…",
@@ -2037,6 +2112,21 @@
         "Web"
       ],
       "image": "https://www.phparch.com/wp-content/uploads/2026/10/Agentic-Commerce-with-Paul-Conroy.png",
+      "type": "blog"
+    },
+    {
+      "id": "9f3e771b0ac1",
+      "title": "Community Corner Podcast: Agentic Commerce with Paul Conroy",
+      "description": "In this episode, Scott talks with Paul Conroy about agentic commerce: how AI agents buy things on our behalf, how Stripe’s shared payment tokens keep them on a budget, and how the Machine Payments Protocol finally puts HTTP 402 Payment Required to work in your API middleware. Links: Our Discord – ht...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-agentic-commerce-with-paul-conroy",
+      "pubDate": "2026-10-15T16:00:28.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -3074,6 +3164,21 @@
       "type": "blog"
     },
     {
+      "id": "8d019ea6362f",
+      "title": "PHP Foundation Community Hour Podcast 2026.10.08",
+      "description": "PHP Foundation Community Hour – October 8, 2026 Hosts: Elizabeth Barron & James Titcumb James tells the story of how he fell into open source, breaks down what Pie actually does, celebrates the 1.5 release, and shares real advice for anyone nervous about making their first contribution. How James Go...",
+      "link": "https://phparch.com/podcast/php-foundation-community-hour/episode/php-foundation-community-hour-podcast-2026-10-08",
+      "pubDate": "2026-10-08T17:51:51.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "93bb7e680c93",
       "title": "SymfonyCon Warsaw 2026: Exposing Your API to AI Agents",
       "description": "Ready to take your PHP and Symfony skills to the next level? SymfonyCon Warsaw 2026 lands in Poland on November 26-27! Gather with developers worldwide for two high-impact days offering 3 parallel tracks and exciting community events. Mark your calendar…",
@@ -3219,6 +3324,21 @@
         "Web"
       ],
       "image": "https://www.phparch.com/wp-content/uploads/2026/10/This-Week-in-PHP-Internals-with-Len-Woodward.png",
+      "type": "blog"
+    },
+    {
+      "id": "8dc2d718bc67",
+      "title": "Community Corner Podcast:  This Week in PHP Internals with Len Woodward",
+      "description": "In this episode, Scott talks Len Woodward about This Week in PHP Internals and the state of the PHP Internals world. Links: Our Discord – https://discord.gg/aMTxunVx Buy our shirts – https://store.phparch.com/products/community-corner-podcast-t-shirt Len’s Links: X / Twitter: @ProjektGopher — https:...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-this-week-in-php-internals-with-len-woodward",
+      "pubDate": "2026-10-07T16:00:19.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -3888,6 +4008,21 @@
       "type": "blog"
     },
     {
+      "id": "b5c9d7f56cfe",
+      "title": "The PHP Podcast 2026.10.01",
+      "description": "PHP Podcast – October 1, 2026 Hosts: Joe Ferguson, Sara Golemon & Holly Schilling It’s John’s birthday, so naturally he skipped. The PHP Foundation is hiring, 8.6 picks up a surprise RC, and the crew goes deep on ABI promises, deprecation pile-ups, generics, and a childhood firefighter who’s still “...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-10-01",
+      "pubDate": "2026-10-01T23:21:15.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "0eb3737dd5dd",
       "title": "Building a Production Agent Harness with LangGraph and Jev",
       "description": "...explained with code.",
@@ -4001,6 +4136,21 @@
       "categories": [
         "Cybersécurité",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2e618b3338b3",
+      "title": "PHP Architect October 2026",
+      "description": "PHP Architect Magazine Vol 25, Issue 10 is out.",
+      "link": "https://phparch.com/magazines/313",
+      "pubDate": "2026-10-01T00:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"

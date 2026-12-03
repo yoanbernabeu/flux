@@ -31,6 +31,21 @@
       "type": "blog"
     },
     {
+      "id": "f874ecaf47ae",
+      "title": "Lerd: The Herd-Style PHP Environment I Actually Use Every Day on Linux",
+      "description": "Last week, I posted about Flock. These projects excite me because I have a Linux desktop I use for development. The distro I'm currently using is Arch Linux, and so I like to promote PHP development solutions that are able to run on multiple platforms which include Linux. It's odd because, at the ti...",
+      "link": "https://phparch.com/blog/lerd-the-herd-style-php-environment-i-actually-use-every-day-on-linux",
+      "pubDate": "2026-11-30T15:30:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "a1e8f18692a3",
       "title": "Introducing Function-Level Reachability for Rust",
       "description": "Today, we're announcing function-level reachability analysis for Rust, powered by a new whole-program analysis engine engineered around the complexities of the Rust language. Socket can now trace execution paths from application code through transitive dependencies, compiler-generated code, and the Rust standard library, down to individual vulnerable functions. Security teams can pinpoint which vulnerabilities are reachable in their applications, with call paths that show developers exactly how…",
@@ -265,6 +280,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8529d77a557d",
+      "title": "Meet Flock: A Free, Native Laravel Dev Environment for Mac, Windows and Linux",
+      "description": "Setting up a local PHP environment used to eat a whole afternoon. You'd install PHP, then the right extensions, then a database. Next came editing your hosts file, fighting a self-signed certificate, and finding out two projects needed different PHP versions. Docker fixed a lot of that, but it broug...",
+      "link": "https://phparch.com/blog/meet-flock-a-free-native-laravel-dev-environment-for-mac-windows-and-linux",
+      "pubDate": "2026-11-28T03:46:47.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -656,6 +686,36 @@
       "type": "blog"
     },
     {
+      "id": "121cd92df47d",
+      "title": "Meet Pun: one fast tool for formatting, linting, analysing, and installing PHP",
+      "description": "If you've worked on a modern PHP project, you know the drill. One tool formats your code. Another one lints it. A third checks your types. Composer handles packages. Each tool has its own config file, its own install step, and its own way of being slow in your CI pipeline. Pun has a simple pitch: wh...",
+      "link": "https://phparch.com/blog/meet-pun-one-fast-tool-for-formatting-linting-analysing-and-installing-php",
+      "pubDate": "2026-11-25T17:16:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ee6fab2945cb",
+      "title": "PHP2Shell Proved PHP Needs Your Money, with Ben Marks",
+      "description": "Watch on YouTube In this episode, Scott talks with Ben Marks about the PHP Foundation: how its funding had PHP ready for PHP2Shell, where the money comes from and where it goes, and how you and your company can help keep PHP sustainable. Chapters: 00:00 Meet Ben Marks 00:42 How the PHP Foundation st...",
+      "link": "https://phparch.com/podcast/community-corner/episode/php2shell-proved-php-needs-your-money-with-ben-marks",
+      "pubDate": "2026-11-25T17:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "8445f9190af4",
       "title": "New in Symfony 8.2: Profiler Improvements",
       "description": "The Symfony profiler is the first place to look at when something doesn't work as expected in your application. Symfony 8.2 makes it more useful when debugging authentication and HTTP requests, and easier to use for everybody. Reasons for Skipped Authenticators…",
@@ -802,6 +862,21 @@
         "Programmation"
       ],
       "image": "https://cdn.sanity.io/images/cgdhsj6q/production/09a2ec8e7dfccd06f13921d5b727827682c56a20-2806x1602.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "54a17395d14d",
+      "title": "Say Hello to Lela",
+      "description": "Meet Lela: a brand-new PHP engine, written in Rust Every so often something shows up in the PHP world that makes you sit up and say, \"Wait, someone built that?\" Lela is one of those. Lela is an independent, open-source PHP engine written in Rust. It's meant to be a drop-in replacement for the engine...",
+      "link": "https://phparch.com/blog/say-hello-to-lela",
+      "pubDate": "2026-11-24T17:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -1371,6 +1446,21 @@
       "type": "blog"
     },
     {
+      "id": "1768d0747ea4",
+      "title": "PHP 8.6 is here, and it's a good one",
+      "description": "PHP 8.6 landed on November 19, and it's the kind of release developers love. There's no giant rewrite to survive. Instead you get a pile of small, practical tools that make everyday code shorter and clearer, plus a couple of building blocks that will pay off for years. Here's a tour of the highlight...",
+      "link": "https://phparch.com/blog/php-86-is-here-and-its-a-good-one",
+      "pubDate": "2026-11-20T08:55:58.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "a77ab015d1e1",
       "title": "New in Symfony 8.2: Routing Improvements",
       "description": "In addition to letting routes choose their firewall, Symfony 8.2 improves the Routing component with more features. Default Query Parameters Contributed by…",
@@ -1445,6 +1535,21 @@
       "type": "blog"
     },
     {
+      "id": "3b5368ef6b26",
+      "title": "The PHP Podcast 2026.11.19",
+      "description": "🎙️ PHP Podcast - November 19, 2026 Hosts: Joe Ferguson, Sara Golemon & Holly Schilling PHP 8.6 ships, Sara git-blames a 20-year-old HTTPS bug live on air, half the internet catches fire with RCEs, and Holly wears a Ninja Turtle hoodie (not a onesie). Just another busy week in PHP. 🐘 PHP 8.6.0 Goes...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-20261119",
+      "pubDate": "2026-11-20T00:25:20.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "a457925fbd60",
       "title": "PostgreSQL 19 Released",
       "description": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, PostgreSQL 19 adds \"read-your-writes\" consistency with the new WAIT FOR LSN command. A session on a…",
@@ -1470,6 +1575,21 @@
       "categories": [
         "Cybersécurité",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bf23a400d931",
+      "title": "PHP's November security release: seven critical fixes, explained",
+      "description": "If you run PHP, update today. The PHP team shipped security releases on November 19, 2026: 8.5.13, 8.4.28, 8.3.37, and 8.2.36. PHP 8.6.0 launched the same day and includes the fixes too. The release covers 17 vulnerabilities in total: 7 critical, 4 high, and 6 medium. All seven critical ones score 9...",
+      "link": "https://phparch.com/blog/phps-november-security-release-seven-critical-fixes-explained",
+      "pubDate": "2026-11-19T18:11:19.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -1602,6 +1722,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a82b44ab9e12",
+      "title": "Community Corner Podcast: Why I'm Ditching Docker for Lerd, with George Dumitrescu",
+      "description": "In this episode, Scott talks with George Dumitrescu about Lerd, his open-source PHP development environment: why he wrote it in Go with Claude, why it runs on Podman instead of Docker, and how it gives every git worktree its own .test domain and database. Links: Our Discord - https://discord.gg/aMTx...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-why-im-ditching-docker-for-lerd-with-george-dumitrescu",
+      "pubDate": "2026-11-18T17:00:21.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -2373,6 +2508,21 @@
       "type": "blog"
     },
     {
+      "id": "cb78084c22c0",
+      "title": "The PHP Podcast 2026.11.12",
+      "description": "🎙️ PHP Podcast - November 12, 2026 Hosts: Joe Ferguson, Sara Golemon & Holly Schilling A surprise RC7, assembly-level ABI detective work, Claude landing commits in php-src, a survey on why nobody upgrades, Portuguese wiring codes, and the corporate spy saga that ate your RAM. Just an \"off week.\" 🐘...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-20261112",
+      "pubDate": "2026-11-12T19:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "f2a3b36875d9",
       "title": "Cyberattacks Are Skyrocketing in Japan as Researchers Trace AI-Assisted Intrusions",
       "description": "Japan is facing an extraordinary surge in cyberattacks, with a record 233 security incidents publicly disclosed in October alone. That's roughly 2.4 times the previous monthly record, according to Trend Micro data reported by TV Asahi. Cyberattacks are rising around the world, but the pace of disclosures in Japan is staggering. Nearly every day has dragged another affected company, service provider, or public institution into the headlines. The volume of exposed information is growing even…",
@@ -2604,6 +2754,21 @@
         "Web"
       ],
       "image": "https://www.phparch.com/wp-content/uploads/2026/07/Banners-OurCVEs-1-768x141.png",
+      "type": "blog"
+    },
+    {
+      "id": "02205cfb75f1",
+      "title": "Community Corner Podcast: Zachary Watkins Codes With His Voice, Feet, and Face",
+      "description": "In this episode, Scott talks with Zach Watkins about coding through osteoarthritis with Talon Voice, a split keyboard mounted to his chair, and foot pedals with macOS head tracking. Chapters: 00:00 Meet Zach Watkins 01:26 Numb hands and an osteoarthritis diagnosis 03:21 One week searching for answer...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-zachary-watkins-codes-with-his-voice-feet-and-face",
+      "pubDate": "2026-11-11T17:00:02.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -3384,6 +3549,21 @@
       "type": "blog"
     },
     {
+      "id": "b1ef84f095f4",
+      "title": "The PHP Podcast 2026.11.05",
+      "description": "PHP Podcast – November 5, 2026 Hosts: Eric Van Johnson & Joe Ferguson (John Congdon) Two months, a dozen new stream buttons, and a 6 AM crypto-mining emergency. Eric falls in love with a developer-only social network, the PHP2Shell CVE tests the team, and PHP Tek season kicks off. Welcome to the Bos...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-2026-11-05",
+      "pubDate": "2026-11-06T02:51:46.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "4bf7e3e40cde",
       "title": "Finding Every Vulnerability Made Security Harder",
       "description": "+ building an agent engineering team with Grok Bot!",
@@ -3614,6 +3794,21 @@
         "Web"
       ],
       "image": "https://www.phparch.com/wp-content/uploads/2026/07/Banners-OurCVEs-1-768x141.png",
+      "type": "blog"
+    },
+    {
+      "id": "5e19af48b715",
+      "title": "Community Corner Podcast: cakePHP with Jamison Bryant",
+      "description": "In this episode, Scott talks with Jamison Bryant about what sets CakePHP apart from Laravel and Symfony, the plugin ecosystem, and how he moved TicketSauce from CakePHP 2 to 5 with the strangler fig pattern. Links: Our Discord – https://discord.gg/aMTxunVx Buy our shirts – https://store.phparch.com/...",
+      "link": "https://phparch.com/podcast/community-corner/episode/community-corner-podcast-cakephp-with-jamison-bryant",
+      "pubDate": "2026-11-04T17:05:44.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -4201,6 +4396,21 @@
       "pubDate": "2026-11-01T08:12:00.000Z",
       "source": "Symfony Blog",
       "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bd194fbf0762",
+      "title": "PHP Architect November 2026",
+      "description": "PHP Architect Magazine Vol 25, Issue 11 is out.",
+      "link": "https://phparch.com/magazines/314",
+      "pubDate": "2026-11-01T00:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
       "categories": [
         "Programmation",
         "Web"

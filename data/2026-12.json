@@ -2,6 +2,155 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7e70459c48ba",
+      "title": "School of Product 2026 : Le pari AI de Zefir, ce qui a vraiment changé",
+      "description": "Chloé Lemarié, Senior PM, raconte l’implémentation de l’IA chez Zefir, ce qui a marché, ce qui a échoué, et l’évolution de son métier de Product Manager.",
+      "link": "https://blog.octo.com/sopo-2026--conference-de-chloe-lemarie",
+      "pubDate": "2026-12-02T22:26:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4242c7682be5",
+      "title": "re:Invent 2026 : les annonces de la keynote de Matt Garman, de l'infrastructure aux agents",
+      "description": "Identité, droits, coûts, preuve d’audit : à re:Invent 2026, Matt Garman a centré sa keynote sur la gouvernance des agents IA. De l’infrastructure à Continuum, en passant par DuckDB, Bedrock Gateway, Ergo, IAM for agents, Greenlight et Assurance, voici les annonces, leur statut et notre lecture.",
+      "link": "https://blog.ippon.fr/2026/12/02/re-invent-2026-les-annonces-de-la-keynote-de-matt-garman-de-linfrastructure-aux-agents/",
+      "pubDate": "2026-12-02T19:07:53.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_210ow2210ow2210o.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "7a03879d5dc3",
+      "title": "Laravel passe à Rust : quel avenir pour PHP ?",
+      "description": "Laravel se lance dans Rust ! Taylor Otwell vient de dévoiler Laravel Rust, un nouveau framework web full-stack open source pensé pour les performances et le développement assisté par l’intelligence artificielle. Avec des performances annoncées jusqu’à 18 fois supérieures à Laravel PHP dans son benchmark interne, ce nouveau framework soulève de nombreuses questions. Pourquoi Laravel se tourne-t-il vers Rust ? Quel rôle joue l’IA dans cette décision ? Et quelles conséquences pour l’avenir de PHP…",
+      "link": "https://www.youtube.com/watch?v=_qcAqClkE08",
+      "pubDate": "2026-12-02T12:55:26.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/_qcAqClkE08/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "_qcAqClkE08"
+    },
+    {
+      "id": "7d48d43e1153",
+      "title": "Claude Code peut faire ça ?! 🤯",
+      "description": "REA descend jusqu'au binaire natif : Hopper, Ghidra ou IDA pilotés par ton agent, et tout tourne en local. Repo : github.com/morluto/rea #claudecode #reverseengineering #ia",
+      "link": "https://www.youtube.com/watch?v=vpy16R8Dt7A",
+      "pubDate": "2026-12-02T09:00:27.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/vpy16R8Dt7A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "vpy16R8Dt7A"
+    },
+    {
+      "id": "0c61ec391972",
+      "title": "Vos coding agents en mode YOLO… mais en toute sécurité - Guillaume LOURS - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5845-vos-coding-agents-en-mode-yolo-mais-en-toute-securite Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=727rRO6F5UY",
+      "pubDate": "2026-12-02T06:01:33.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/727rRO6F5UY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "727rRO6F5UY"
+    },
+    {
+      "id": "fc6a2d8693f5",
+      "title": "Exposer son métier aux agents IA avec API Platform - Antoine BLUCHET - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5776-exposer-son-metier-aux-agents-ia-avec-api-platform Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=Li9l3-ER0go",
+      "pubDate": "2026-12-02T06:00:38.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Li9l3-ER0go/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Li9l3-ER0go"
+    },
+    {
+      "id": "b4bbda2e5055",
+      "title": "#387.src - Search: L'art de la pertinence avec Quentin de Quelen",
+      "description": "\"La moyenne d'une search sur Meilisearch c'est 7 millisecondes.\" Le D.E.V. de la semaine est Quentin de Quelen, CEO et cofondateur de Meilisearch. Dans cet épisode, il nous plonge dans les coulisses d'un moteur de recherche open source utilisé par plus de 82 000 entreprises : tokenisation, distance de Levenshtein, automates et FST, bucket sorting, recherche sémantique et personnalisation. Il explique comment Meilisearch répond en 7 millisecondes en moyenne grâce à des choix d'architecture…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/387-d66fe2d235cc",
+      "pubDate": "2026-12-02T04:00:19.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/episode/63719b11-5d59-4a7f-9afa-4794a0fdb127.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/491b84f4-819d-4605-9065-d66fe2d235cc.mp3?_=1796130018",
+      "duration": "01:03:19"
+    },
+    {
+      "id": "5d52fa8f9ec6",
+      "title": "J'arrête les formations",
+      "description": "Plus de 800 apprenants, quatre formations, et une équation qui ne tient plus : des ventes en baisse, une plateforme qui coûte presque autant qu'elle rapporte, des contenus qui vieillissent. Je ferme, proprement, et je ne sais pas encore ce qui vient après.",
+      "link": "https://yoandev.co/j-arrete-les-formations",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/j-arrete-les-formations.webp",
+      "type": "blog"
+    },
+    {
+      "id": "cfdb6d22dc43",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 6 : MCP",
+      "description": "More human than human is our motto. ©Eldon Tyrell",
+      "link": "https://philippart-s.github.io/blog/2026-12-02-java-and-ai-part6/",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7da21c9b3fcb",
       "title": "Cursor devient Grok Build : ce qui change vraiment !",
       "description": "Cursor devient officiellement Grok Build ! SpaceX réunit son éditeur de code IA et son agent terminal dans une seule plateforme. Découvrez la nouvelle Agents Window en bêta, les projets collaboratifs, les agents IA parallèles, la compatibilité Claude et Gemini ainsi que les nouveaux tarifs. On compare également Grok Build à Claude Code et Codex pour comprendre ce qui change concrètement pour les développeurs. 🔗 Liens utiles : Annonce officielle : https://grok.com/news/cursor-is-now-grok-build…",
