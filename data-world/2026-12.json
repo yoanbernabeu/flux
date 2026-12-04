@@ -2,6 +2,183 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "402f24024795",
+      "title": "The PHP Podcast 2026.12.03",
+      "description": "Watch on YouTube Hosts: Eric Van Johnson & John Congdon Laravel ships a Rust framework (and a Go one). Someone rewrote the PHP engine in Rust. Eric is addicted to Devnull. And Eric has a message for everyone screaming \"AI slop\" at code they don't understand. 🐘 The Conference Machine Is Running (Bar...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-20261203",
+      "pubDate": "2026-12-04T01:00:19.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "be1b86c481c3",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "description": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without…",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "pubDate": "2026-12-03T23:59:21.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b5065cb6670b",
+      "title": "Why Your Graph Database Is Slow",
+      "description": "...and how linear algebra fixes it (explained with code)!",
+      "link": "https://blog.dailydoseofds.com/p/why-your-graph-database-is-slow-caa",
+      "pubDate": "2026-12-03T22:25:55.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!NgdA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb58855e8-210f-471f-8936-950f592fe9bb_1974x1120.png",
+      "type": "blog"
+    },
+    {
+      "id": "6244588b32d4",
+      "title": "datasette-graphql 3.1a0",
+      "description": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106 Now requires…",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "pubDate": "2026-12-03T19:04:57.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "966dc5403076",
+      "title": "Jensen Huang’s timeline may be falling apart",
+      "description": "As I write this, Nvidia’s CEO Jensen Huang is testifying live in the US Senate. Senator Warren opened the proceedings by calling him a liar. Both parties are grilling him.",
+      "link": "https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling",
+      "pubDate": "2026-12-03T17:07:36.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Pj04!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60863326-0210-4fb6-9bd0-b040204bb9e3_1025x864.png",
+      "type": "blog"
+    },
+    {
+      "id": "110ed33ba861",
+      "title": "Introducing Socket Zero: Automated Vulnerability Remediation at Scale",
+      "description": "Today we're introducing Socket Zero, our automated vulnerability remediation platform, and announcing that we've developed security patches covering 100% of known, patchable RubyGems CVEs reviewed before December 1, 2026, across all severity levels. These patches are targeted security fixes that eliminate vulnerabilities without upgrading dependencies or changing package versions. RubyGems is the first open source ecosystem where we've achieved this level of coverage. We intend to extend it…",
+      "link": "https://socket.dev/blog/zero?utm_medium=feed",
+      "pubDate": "2026-12-03T17:01:14.231Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/94ec221bb88abad7a6dbacf1135733bd7cea251e-1696x960.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "44fdf71423a3",
+      "title": "AI #197: Beware the Handover",
+      "description": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind.",
+      "link": "https://thezvi.substack.com/p/ai-197-beware-the-handover",
+      "pubDate": "2026-12-03T15:29:32.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!YGKZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F41479453-18d8-4113-987e-f7b7b95b3889_1036x303.png",
+      "type": "blog"
+    },
+    {
+      "id": "045e616014b3",
+      "title": "How we ported our packages to Go after the surprise Laravel Go release",
+      "description": "We've ported 44 of our PHP packages to Go, reusing the AI-assisted process we developed for our Rust ports. These are early 0.1 releases for Laravel Go and standalone Go projects, and we'd welcome feedback. Read more",
+      "link": "https://freek.dev/3254-how-we-ported-our-packages-to-go-after-the-surprise-laravel-go-release",
+      "pubDate": "2026-12-03T14:14:47.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1873a01b96fd",
+      "title": "★ Check your website's post-quantum support with our free Oh Dear tool",
+      "description": "On December 2, the NSA urged national security systems to move to post-quantum cryptography. That matters for websites too. Attackers are already storing encrypted traffic, hoping to decrypt it later. Using post-quantum key exchange now helps protect the traffic your visitors send today. At Oh Dear, we've built a free post-quantum checker. Enter your domain, and our tool tells you whether your public website supports post-quantum key exchange. No signup needed. To give you an idea, google.com,…",
+      "link": "https://freek.dev/3250-check-your-websites-post-quantum-support-with-our-free-oh-dear-tool",
+      "pubDate": "2026-12-03T11:01:20.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ce0bbf5aec04",
+      "title": "Symfony 8.2 Showcase: One App, Three Versions",
+      "description": "Symfony 8.2 was released on November 28. The New in Symfony 8.2 series presented its features one at a time. This post looks at them together, in a complete application, and measures what they change. The Symfony Showcase is a conference website: a call for…",
+      "link": "https://symfony.com/blog/symfony-8-2-showcase-one-app-three-versions?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-03T10:45:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/uploads/assets/blog/symfony-8-2-showcase-profiler.png",
+      "type": "blog"
+    },
+    {
+      "id": "146d35dadaa1",
+      "title": "New SymfonyCasts Course: Symfony 8.2 Security Upgrades",
+      "description": "Symfony 8.2 is shaping up to be one of the biggest Symfony releases ever! It's packed with new features and improvements across the framework, and security is no exception. That's what we're exploring in our latest SymfonyCasts course - and it's completely…",
+      "link": "https://symfony.com/blog/new-symfonycasts-course-symfony-8-2-security-upgrades?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-03T08:02:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "992686e9c7cd",
+      "title": "Quoting Matthew Prince",
+      "description": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple, anthropic, encryption, openai, oracle,…",
+      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "pubDate": "2026-12-03T05:06:41.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "87adeac38193",
       "title": "Training an LLM to Generate Reliable Structured Output",
       "description": "Full RL pipeline, explained with hands-on code.",
@@ -45,6 +222,20 @@
       "type": "blog"
     },
     {
+      "id": "c59d5cc9e835",
+      "title": "On Dario’s Second Pacing the Frontier Essay",
+      "description": "What does it mean to pace the frontier? What concrete steps must be taken?",
+      "link": "https://thezvi.substack.com/p/on-darios-second-pacing-the-frontier",
+      "pubDate": "2026-12-02T20:18:08.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/776f7d77-abd4-4e1f-a630-75361a6e0c48_1672x941.png",
+      "type": "blog"
+    },
+    {
       "id": "e08fbd48b04e",
       "title": "datasette 1.0a47",
       "description": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046. You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a…",
@@ -72,6 +263,20 @@
         "Programmation"
       ],
       "image": "https://cdn.sanity.io/images/cgdhsj6q/production/4225ffcd24489e662f3ce7bb2f6a2a58edc6bd6d-2094x1458.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "4e6919e6e128",
+      "title": "Something appears to be rotten in the state of Nvidia",
+      "description": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon",
+      "link": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+      "pubDate": "2026-12-02T16:44:23.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Oa9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2c8dd14-953c-4543-9586-e097954ca818_1492x1063.jpeg",
       "type": "blog"
     },
     {
@@ -163,6 +368,20 @@
       "type": "blog"
     },
     {
+      "id": "af04529b15ff",
+      "title": "Generative AI’s “Total Addressable Profitable Market” remains low",
+      "description": "Tech stocks may be back up (to some degree), but profits aren’t",
+      "link": "https://garymarcus.substack.com/p/generative-ais-total-addressable",
+      "pubDate": "2026-12-01T21:21:41.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Gh7SoG6Lm-U",
+      "type": "blog"
+    },
+    {
       "id": "4f23a24025ba",
       "title": "AT Protocol: The Spaces Public Beta is Now Live",
       "description": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public…",
@@ -235,6 +454,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bd489b924974",
+      "title": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
+      "description": "In honor of Giving Tuesday, I’m going to hand this blog over to Balsa Research and my colleague Jennifer Chen for our 2026 update and fundraising letter, which I will reproduce in full here.",
+      "link": "https://thezvi.substack.com/p/giving-tuesday-balsa-research-lightcone",
+      "pubDate": "2026-12-01T15:08:12.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!duhV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff04b11ae-3304-4a8e-955e-5b66fa07bac8_2048x2048.png",
       "type": "blog"
     },
     {

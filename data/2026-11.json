@@ -134,6 +134,22 @@
       "type": "blog"
     },
     {
+      "id": "d754af75c97b",
+      "title": "Le problème à un million de dollars",
+      "description": "Mais aussi : votre pare-feu bloque peut-être l’agent de Google, Nvidia reprend Jensen Huang et Anthropic passe son API en Rust",
+      "link": "https://codecodecoders.substack.com/p/le-probleme-a-un-million-de-dollars",
+      "pubDate": "2026-11-27T17:34:20.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!hn69!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd475c746-1cf5-4be3-91ba-bf29035c4b24_1456x816.png",
+      "type": "blog"
+    },
+    {
       "id": "feafeb183d72",
       "title": "Retrouver un travail grâce à son réseau",
       "description": "J’ai de nombreux amis qui se retrouvent à chercher un job ces temps-ci, et il se trouve que j’ai une méthode qui pourrait les aider, et toi aussi, cher(e) lecteurice. Cela se passe en deux temps. D’abord savoir ce que tu veux faire dans ton prochain job et savoir l’exprimer clairement. Ensuite une méthode pour activer son réseau professionnel et converger vers le job de tes rêves. 1 - Déterminer son projet professionnel avec l’ikigai L’ikigai, c’est un concept d’origine japonaise qui vise à…",
@@ -506,6 +522,20 @@
       "type": "blog"
     },
     {
+      "id": "f7a73e0b9b25",
+      "title": "The $950 Billion Man: When a CEO Becomes Too Big to Fire",
+      "description": "Jensen Huang’s return to Nvidia has triggered an extraordinary market rally.",
+      "link": "https://upskiller.substack.com/p/the-950-billion-man-when-a-ceo-becomes",
+      "pubDate": "2026-11-24T20:25:24.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Pqjj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b9f37a0-8301-4f98-a53f-18973046e917_836x580.png",
+      "type": "blog"
+    },
+    {
       "id": "ebc6ba794739",
       "title": "Claude Code dans Docker ? Ce n'est pas suffisant !",
       "description": "Exécuter Claude Code dans un conteneur Docker ne suffit pas toujours à garantir son isolation. En exposant le socket Docker, un agent IA peut obtenir un accès étendu à la machine hôte. Avec Docker Sandboxes, chaque agent bénéficie de sa propre microVM, de son propre noyau Linux et de son propre moteur Docker. Une nouvelle approche pour sécuriser les agents IA autonomes. #Docker #ClaudeCode #DockerSandboxes #IA #DevOps #Shorts",
@@ -771,6 +801,34 @@
       "videoId": "xyPnDpf9EJA"
     },
     {
+      "id": "7b0886836a4c",
+      "title": "CrowdStrike Wants Zscaler. But the Real Story Is the Coming Consolidation of Cybersecurity.",
+      "description": "Two of the industry’s biggest names are reportedly discussing a merger. So what ?",
+      "link": "https://upskiller.substack.com/p/crowdstrike-wants-zscaler-but-the",
+      "pubDate": "2026-11-22T01:20:50.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!q_q8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f5a6eee-6b7c-474e-8b5a-25d93b114a0d_1170x301.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "83f780f337dd",
+      "title": "Anthropic’s $93.5 Billion IPO: Wall Street Just Bought Into an AI Company It May Never Control",
+      "description": "This IPO is an experiment in whether public shareholders will finance extraordinary AI infrastructure commitments while accepting unusually limited influence over the company spending their money.",
+      "link": "https://upskiller.substack.com/p/anthropics-935-billion-ipo-wall-street",
+      "pubDate": "2026-11-21T12:57:56.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!of3u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F022099f0-1621-4fcc-a055-25a70f3e4f40_1170x623.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "ee0b6ccf5411",
       "title": "Hugging Face × OpenRouter : une alliance qui change la donne pour l’IA",
       "description": "Hugging Face et OpenRouter s’associent pour accélérer l’adoption des modèles IA open-weight. Alors que ces modèles représentent désormais plus de 70 % des tokens consommés sur OpenRouter, cette alliance pourrait transformer la manière dont les développeurs exploitent l’intelligence artificielle. Dans cette vidéo, je décrypte le partenariat, son infrastructure de routage intelligent et ses implications concrètes pour les développeurs utilisant Claude Code, Codex ou OpenCode. Au programme : -…",
@@ -853,6 +911,22 @@
         "DevOps"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f4adaaf4d3b0",
+      "title": "5 000 humains, 0 IA pour GTA VI",
+      "description": "Mais aussi : l’action Anthropic fixée à 83 dollars, GPT-6.2 coûte 20 % de moins dans l’API, et une IA lit les correctifs pour attaquer",
+      "link": "https://codecodecoders.substack.com/p/5-000-humains-0-ia-pour-gta-vi",
+      "pubDate": "2026-11-20T13:30:09.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!NYAU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bf85618-12b1-4bda-ab50-0a510bb12f63_2912x1632.png",
       "type": "blog"
     },
     {
@@ -952,6 +1026,20 @@
       "type": "podcast",
       "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/c87ad1ee-c3c1-4a4a-b813-6e8e07e7ad53.mp3?_=1795093235",
       "duration": "14:43"
+    },
+    {
+      "id": "10e6ef75b7c9",
+      "title": "Fractile is worth $7 Billion without shipping a chip. The real story is what Nvidia can’t easily fix.",
+      "description": "The AI industry has spent hundreds of billions buying more computing power. A little-known British startup is betting that the real bottleneck is somewhere else entirely.",
+      "link": "https://upskiller.substack.com/p/fractile-is-worth-7-billion-without",
+      "pubDate": "2026-11-19T17:10:35.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!-HVv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7c38415-c196-4bfa-acd7-2a7d89c156e5_542x144.png",
+      "type": "blog"
     },
     {
       "id": "82512894cd23",
@@ -1054,6 +1142,20 @@
       "type": "blog"
     },
     {
+      "id": "3dcca5c7a482",
+      "title": "The Next $1 Trillion Battle in tech isn’t about AI Models. It’s about Who controls your purchases.",
+      "description": "What happens when AI starts shopping for you, and the companies controlling its recommendations have their own interests?",
+      "link": "https://upskiller.substack.com/p/the-next-1-trillion-battle-in-tech",
+      "pubDate": "2026-11-18T17:22:33.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!f1xj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6bdcc12c-1922-4eb6-ba4a-79c198082449_1998x1274.png",
+      "type": "blog"
+    },
+    {
       "id": "2d51ece5eccb",
       "title": "GPT-6.2 est là : OpenAI vient-il de dépasser Claude ?",
       "description": "🚀 *GPT-6.2 Astra et Sol sont là !* OpenAI vient de dévoiler ses nouveaux modèles d'intelligence artificielle, avec des performances impressionnantes en programmation, agents IA, création 3D et développement d'applications. Mais GPT-6.2 Astra est-il vraiment meilleur que Claude Fable 5.2 ? Simuler la suspension d'une voiture dans Blender, modéliser un moteur 3D, créer un jeu de course jouable ou développer des applications complètes : GPT-6.2 Astra repousse les limites du développement assisté…",
@@ -1153,6 +1255,20 @@
       "duration": "2733"
     },
     {
+      "id": "391f8eec7e72",
+      "title": "Wall Street Wants to Tokenize Your Shares. Corporate America Just Said No.",
+      "description": "The owner of the New York Stock Exchange is preparing a blockchain-based stock market.",
+      "link": "https://upskiller.substack.com/p/wall-street-wants-to-tokenize-your",
+      "pubDate": "2026-11-17T17:39:30.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tnEE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6568b678-47a6-4fa7-be9e-cd1ce7e31565_1608x930.png",
+      "type": "blog"
+    },
+    {
       "id": "2a3a4ec1ea73",
       "title": "Outils de gestion sur mesure pour TPE et PME — plus vite et plus simplement avec le no-code",
       "description": "Comment créer des outils de gestion sur mesure avec le no-code ? Thomas Vedel et Matthieu Gameiro racontent le projet TimeTonic d’IP Conseils : des tâches simplifiées, une application qui évolue avec les utilisateurs et un temps de traitement par dossier divisé par quatre. Un retour d’expérience pour les TPE et PME. The post Outils de gestion sur mesure pour TPE et PME — plus vite et plus simplement avec le no-code appeared first on Oliviersauvage.com.",
@@ -1241,6 +1357,22 @@
         "IA"
       ],
       "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png",
+      "type": "blog"
+    },
+    {
+      "id": "cc4a8842410a",
+      "title": "Votre agent n’ignorera plus vos règles",
+      "description": "Je vous montre comment l’empêcher de contourner vos règles.",
+      "link": "https://codecodecoders.substack.com/p/votre-agent-nignorera-plus-vos-regles",
+      "pubDate": "2026-11-17T06:01:58.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!qGvI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7bf9454-a3af-4fa2-92a7-924c6b6c46b3_1456x816.png",
       "type": "blog"
     },
     {
@@ -1408,6 +1540,20 @@
       "type": "blog"
     },
     {
+      "id": "c48b20cb5584",
+      "title": "Cisco Missed the Cloud. Now It’s Selling the Roads the AI Economy Can’t Run Without.",
+      "description": "Cisco expects $9 billion in AI infrastructure revenue from hyperscalers in fiscal 2027. The remarkable part isn’t the number. It’s the seven-year-old strategic bet that made it possible.",
+      "link": "https://upskiller.substack.com/p/cisco-missed-the-cloud-now-its-selling",
+      "pubDate": "2026-11-16T12:05:42.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!ag65!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb1bae74-a3eb-4710-a14a-ea22da8fda04_886x470.png",
+      "type": "blog"
+    },
+    {
       "id": "e4cc86c6f8f5",
       "title": "Faut-il encore faire venir du trafic sur son site ?",
       "description": "Faut-il chercher à faire venir du trafic sur son site ? À partir du livre Zero Click Marketing, je décrypte ce que le zéro clic change pour les entreprises B2B : visibilité, intention d’achat, mesure des résultats et rôle du site. Moins de visites ne signifie pas moins de clients. The post Faut-il encore faire venir du trafic sur son site ? appeared first on Oliviersauvage.com.",
@@ -1504,6 +1650,20 @@
       "type": "blog"
     },
     {
+      "id": "687d8d561b76",
+      "title": "Sequoia Is Leaving London. Silicon Valley Just Delivered Its Verdict on Europe.",
+      "description": "Sequoia came to Europe looking for the next big thing. Six years later, it decided the talent was worth investing in, but the continent wasn’t worth staying for.",
+      "link": "https://upskiller.substack.com/p/sequoia-is-leaving-london-silicon",
+      "pubDate": "2026-11-15T22:15:04.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Y-Fs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F431e60d4-8484-4667-88bf-838e5f87742a_978x617.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "890c37c50c1f",
       "title": "Gemini 4 Hydrogen : plus rapide, moins cher, et meilleur ?",
       "description": "Google vient de lancer Gemini 4 Hydrogen, son nouveau modèle d'intelligence artificielle conçu pour être plus rapide et moins cher. Mais face à Gemini 4 Argon et Carbon, lequel faut-il vraiment choisir ? Avec Gemini 4, Google propose désormais trois modèles aux performances et aux usages différents. Hydrogen surprend notamment par ses résultats sur les benchmarks, ses capacités de raisonnement et son positionnement tarifaire. Dans cette vidéo, on décrypte les différences entre Gemini 4…",
@@ -1582,6 +1742,20 @@
       "videoId": "2qo5FBpY06A"
     },
     {
+      "id": "1615340cb368",
+      "title": "Jensen Huang is gone. Nvidia is Discovering what it really lost.",
+      "description": "Investors are threatening to stop investing. Employees want their founder back. Musk says critical deals could disappear. Nvidia’s board may have removed its CEO, but it has exposed a bigger problem.",
+      "link": "https://upskiller.substack.com/p/jensen-huang-is-gone-nvidia-is-discovering",
+      "pubDate": "2026-11-14T16:36:00.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!d1AU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ae9ec4c-5e31-4531-9074-7b9ea370b552_1926x1342.png",
+      "type": "blog"
+    },
+    {
       "id": "d9a0cd1caf22",
       "title": "PHP, Brotli et autres raisons de devenir ébéniste",
       "description": "Deux failles critiques dans PHP, une vulnérabilité dans Brotli et quelques envies de reconversion. Retour sur un mois d'octobre mouvementé.",
@@ -1594,6 +1768,20 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "afc6ec9eb69f",
+      "title": "Microsoft went down. The real problem is that everyone else went down With It.",
+      "description": "The cloud promised to make businesses more resilient. Microsoft's latest outage raises an uncomfortable question: have we simply made the entire economy dependent on the same points of failure?",
+      "link": "https://upskiller.substack.com/p/microsoft-went-down-the-real-problem",
+      "pubDate": "2026-11-14T12:39:28.000Z",
+      "source": "Mind Upskiller",
+      "sourceUrl": "https://upskiller.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!_G0-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffebf4de6-c812-4c43-8131-cfde060eff4d_2400x1662.png",
       "type": "blog"
     },
     {
