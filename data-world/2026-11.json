@@ -3631,6 +3631,20 @@
       "type": "blog"
     },
     {
+      "id": "0c34cfcf3c5c",
+      "title": "BAIR at CoRL 2026",
+      "description": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. h2 { border-bottom: 2px solid #003262; padding-bottom: 0.3rem; margin-bottom: 0.2rem; } .corl-day-sub {…",
+      "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+      "pubDate": "2026-11-09T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/bair-at-corl-2026/cover.jpg",
+      "type": "blog"
+    },
+    {
       "id": "65a7b6c9d1ca",
       "title": "New in Symfony 8.2: Translation Improvements",
       "description": "Symfony 8.2 brings many improvements to the Translation component and its integration with Twig and forms, including better XLIFF files and a translation:extract command that finds many more messages. Meaningful XLIFF Source Elements…",

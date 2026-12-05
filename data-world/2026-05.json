@@ -3716,6 +3716,20 @@
       "type": "blog"
     },
     {
+      "id": "054209ab9ff2",
+      "title": "Adaptive Parallel Reasoning: The Next Paradigm in Efficient Inference Scaling",
+      "description": ".apr-fig { text-align: center; margin: 1.35em 0; line-height: 1.4; } .apr-fig--wide img { display: inline-block; width: 100%; max-width: 100%; height: auto; vertical-align: middle; } .apr-fig--wide-0-8 { max-width: 80%; margin-left: auto; margin-right: auto; } .apr-fig--tall img { display: inline-block; max-height: 300px; width: auto; max-width: 100%; height: auto; object-fit: contain; vertical-align: middle; } .apr-fig--tall-1-2x img { display: inline-block; max-height: 360px; width: auto;…",
+      "link": "https://bair.berkeley.edu/blog/2026/05/08/adaptive-parallel-reasoning/",
+      "pubDate": "2026-05-08T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/adaptive-parallel-reasoning/cover.png",
+      "type": "blog"
+    },
+    {
       "id": "0067978c029e",
       "title": "New in Symfony 8.1: Console Argument Resolvers",
       "description": "Contributed by Robin Chalas in #62917…",

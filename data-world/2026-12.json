@@ -2,6 +2,168 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "e3da7edc78ad",
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "description": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML. We built…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "pubDate": "2026-12-05T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/fantasticml/overview.png",
+      "type": "blog"
+    },
+    {
+      "id": "a3f9a00ccdcc",
+      "title": "Quoting Lawrence Lessig",
+      "description": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start…",
+      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "pubDate": "2026-12-05T06:14:18.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9761e9274b0e",
+      "title": "What happens when an LLM server runs out of KV cache memory?",
+      "description": "A popular LLM interview question.",
+      "link": "https://blog.dailydoseofds.com/p/what-happens-when-an-llm-server-runs",
+      "pubDate": "2026-12-05T00:26:20.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Vng8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4ad3424-b9df-4fc3-af99-a6f5087a66ae_2752x1536.png",
+      "type": "blog"
+    },
+    {
+      "id": "c973dd454d97",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "description": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python, datasette, datasette-lite,…",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "pubDate": "2026-12-04T23:54:46.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bd25c335c971",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "description": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite. See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags:…",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "pubDate": "2026-12-04T23:34:10.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3b30c8abc8c2",
+      "title": "November sponsors-only newsletter",
+      "description": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of…",
+      "link": "https://simonwillison.net/2026/Dec/4/november/",
+      "pubDate": "2026-12-04T18:48:52.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1fca250d026a",
+      "title": "Socket Zero Introduces Automated Remediation PRs",
+      "description": "Today, we're introducing automated remediation PRs in Socket Zero, enabling organizations to continuously remediate vulnerabilities across their GitHub repositories, with or without dependency upgrades. Security teams can configure remediation policies in just a few clicks, and Socket takes care of preparing security fixes and delivering them as pull requests. As new vulnerabilities are discovered and new patches become available, these automations continue running in the background. Automated…",
+      "link": "https://socket.dev/blog/automated-remediation-prs?utm_medium=feed",
+      "pubDate": "2026-12-04T14:43:37.251Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/8f7437b811dda2c0b897966ccbb69721e1ebc01b-2780x1508.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "1f414cd67116",
+      "title": "How SymfonyCloud protected you from the recent nginx and PHP CVEs",
+      "description": "How SymfonyCloud protected you from the recent nginx and PHP CVEs In the last six weeks, two pieces of the stack behind every SymfonyCloud app shipped serious security releases: PHP on October 21, fixing two remote code execution flaws nicknamed \"PHP2Shell\",…",
+      "link": "https://symfony.com/blog/how-symfonycloud-protected-you-from-the-recent-nginx-and-php-cves?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-04T14:30:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9abe2802c3c2",
+      "title": "★ I built a shared pixel canvas with Laravel Rust",
+      "description": "After moving this blog to Laravel Rust, I wanted to try something I wouldn't build the same way in a typical Laravel PHP app. So I built Dots, a shared pixel canvas. It uses a few techniques that aren't possible in a traditional PHP request/response app. Dots started out as something closer to Reddit's r/place: place a pixel, wait a few seconds, place another one. I soon wanted to just draw, so I removed the cooldown and added freehand drawing and a line tool. Everyone shares the same 500 × 500…",
+      "link": "https://freek.dev/3255-i-built-a-shared-pixel-canvas-with-laravel-rust",
+      "pubDate": "2026-12-04T10:49:02.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "449d84f70bd0",
+      "title": "BAIR at NeurIPS 2026",
+      "description": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. h2 {…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+      "pubDate": "2026-12-04T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/bair-at-neurips-2026/cover.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "dcba4a8a81d3",
+      "title": "Building an interactive AI app with Symfony and SymfonyCloud",
+      "description": "Have you ever needed to talk through an idea before you could write it down? I do this a lot. Sometimes I need to explain a technical problem. Sometimes I'm preparing an article. Sometimes I need to get everything out of my head before deciding what matters.…",
+      "link": "https://symfony.com/blog/building-an-interactive-ai-app-with-symfony-and-symfonycloud?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-04T07:45:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "402f24024795",
       "title": "The PHP Podcast 2026.12.03",
       "description": "Watch on YouTube Hosts: Eric Van Johnson & John Congdon Laravel ships a Rust framework (and a Go one). Someone rewrote the PHP engine in Rust. Eric is addicted to Devnull. And Eric has a message for everyone screaming \"AI slop\" at code they don't understand. 🐘 The Conference Machine Is Running (Bar...",
@@ -149,6 +311,20 @@
       "type": "blog"
     },
     {
+      "id": "519edb757747",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "description": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48 public tasks, grouped by domain: from databases, MLSys and HPC to cryptography, security and robotics.…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "pubDate": "2026-12-03T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/fcs2/task-square.png",
+      "type": "blog"
+    },
+    {
       "id": "146d35dadaa1",
       "title": "New SymfonyCasts Course: Symfony 8.2 Security Upgrades",
       "description": "Symfony 8.2 is shaping up to be one of the biggest Symfony releases ever! It's packed with new features and improvements across the framework, and security is no exception. That's what we're exploring in our latest SymfonyCasts course - and it's completely…",
@@ -212,6 +388,20 @@
       "title": "Machine Agents Could Become Digitally Self-Sufficient",
       "description": "View the official memo here. It is sometimes suggested that a company or government could simply pull the plug on a rogue machine agent. Soon, however, agents will likely become self-sufficient, able to operate outside human control. Completely autonomous agents pursuing nonhuman goals could undermine national security and pose a threat to humanity. Preventing this […] The post Machine Agents Could Become Digitally Self-Sufficient appeared first on Machine Intelligence Research Institute.",
       "link": "https://intelligence.org/2026/12/02/machine-agents-could-become-digitally-self-sufficient/",
+      "pubDate": "2026-12-02T23:23:14.000Z",
+      "source": "MIRI Blog",
+      "sourceUrl": "https://intelligence.org/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "26b3be0154e6",
+      "title": "Machine Agents Will Likely Become Digitally Self-Sufficient",
+      "description": "View the official memo here. It is sometimes suggested that a company or government could simply pull the plug on a rogue machine agent. But before 2028, there will likely be digitally self-sustaining agents that can operate outside human control. Completely autonomous agents pursuing nonhuman goals could undermine national security and pose a threat to […] The post Machine Agents Will Likely Become Digitally Self-Sufficient appeared first on Machine Intelligence Research Institute.",
+      "link": "https://intelligence.org/2026/12/02/machine-agents-will-likely-become-digitally-self-sufficient/",
       "pubDate": "2026-12-02T23:23:14.000Z",
       "source": "MIRI Blog",
       "sourceUrl": "https://intelligence.org/feed",
@@ -291,6 +481,20 @@
         "IA"
       ],
       "image": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+      "type": "blog"
+    },
+    {
+      "id": "34f75bef3386",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "description": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich, force-sensitive dynamics and defined by implicit success criteria. In these domains, the notion of “success” is continuous and highly subjective (e.g. smoothness of…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "pubDate": "2026-12-02T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/peel/pipeline.png",
       "type": "blog"
     },
     {

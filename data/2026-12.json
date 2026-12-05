@@ -2,6 +2,155 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f2a1b1ab6bfd",
+      "title": "ORM : Puissance, pièges et bonnes pratiques pour une couche données maîtrisée - Stéphane HULARD",
+      "description": "Forum PHP 2026 - Plus d'informations sur cette conférence : https://afup.org/talks/5799-orm-puissance-pieges-et-bonnes-pratiques-pour-une-couche-donnees-maitrisee Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=uTQeVi84PFE",
+      "pubDate": "2026-12-05T06:01:19.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/uTQeVi84PFE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "uTQeVi84PFE"
+    },
+    {
+      "id": "f9bb77d9f3a0",
+      "title": "Past, Present, Future: The PHPUnit Story - Sebastian BERGMANN - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5844-past-present-future-the-phpunit-story Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=h55fu-A1Fdw",
+      "pubDate": "2026-12-05T06:00:21.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/h55fu-A1Fdw/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "h55fu-A1Fdw"
+    },
+    {
+      "id": "d02ab1a470b6",
+      "title": "101 façons de déployer Kubernetes : 140 solutions et des stars qui se mettent à jour toutes seules",
+      "description": "Intro Petit point d’étape sur un autre de mes nombreux side projects : “101 ways to deploy Kubernetes”. Fin mars, j’avais 125 solutions… aujourd’hui : 140 ! 101-ways-to-deploy-kubernetes Note : si vous n’avez pas suivi les épisodes précédents : 93 façons de déployer Kubernetes - le Google Sheet original 101 façons de déployer Kubernetes (v2) - passage sur GitHub Une nouvelle UI pour explorer les 118+ solutions - l’appli Astro + Tailwind 125 solutions, des PRs communautaires et une UI qui…",
+      "link": "https://blog.zwindler.fr/2026/12/04/101-facons-de-deployer-kubernetes-v4/",
+      "pubDate": "2026-12-04T20:58:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/tabernetes.webp",
+      "type": "blog"
+    },
+    {
+      "id": "fe5815e3bad0",
+      "title": "Quand le code n'est plus le goulot d'étranglement : l'amont et l'aval du SDLC sous pression",
+      "description": "L’IA accélère la production de code et déplace les goulots d’étranglement du SDLC vers la préparation des besoins, la validation et l’intégration. Comment repenser la CI/CD, la gouvernance et les responsabilités humaines pour absorber cette accélération sans perdre la maîtrise du système ?",
+      "link": "https://blog.octo.com/quand-le-code-nest-plus-le-goulot-detranglement--lamont-et-laval-du-sdlc-sous-pression",
+      "pubDate": "2026-12-04T14:16:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "32fc08f2ce7c",
+      "title": "Keynote Data & IA de re:Invent 2026 : ce que les agents changent pour nos Bases de Données et notre Analytique",
+      "description": "Branching et data groups sur Aurora, Athena powered by DuckDB, AWS Context : ce qu'a annoncé la keynote Data & IA, ce qui est réellement disponible, et notre lecture pour les plateformes data agentiques.",
+      "link": "https://blog.ippon.fr/2026/12/04/keynote-data-ia-de-re-invent-2026-ce-que-les-agents-changent-pour-nos-bases-et-notre-analytique/",
+      "pubDate": "2026-12-04T09:14:19.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_6jfw8n6jfw8n6jfw.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "85d164aa90f8",
+      "title": "GitHub Actions : une bombe à retardement pour la supply chain security",
+      "description": "Thierry ABALEA (Co-fondateur de Rubbr, co-fondateur de Shipfox) va droit au but : la sécurité de la CI est en enjeu énorme, elle est critique et sous-estimée ⚠️ GitHub Actions est devenu incontournable pour le CI/CD, mais reste insecure by default. En 2025, plusieurs supply chain attacks (tj-actions, s1ngularity, GhostAction, Shai-Hulud) ont exfiltré des secrets, prouvant que les attaquants ciblent massivement la CI. Les bonnes pratiques classiques (pin d’actions, limiter les secrets) sont loin…",
+      "link": "https://www.youtube.com/watch?v=wJm1FAuRmU8",
+      "pubDate": "2026-12-04T09:04:49.000Z",
+      "source": "Devoxx France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA",
+        "Cloud"
+      ],
+      "image": "https://i.ytimg.com/vi/wJm1FAuRmU8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "wJm1FAuRmU8"
+    },
+    {
+      "id": "3601b282a56a",
+      "title": "Pourquoi l’IA menace désormais la sécurité d’Internet ?",
+      "description": "Anthropic, OpenAI, Google, Microsoft et Cloudflare accélèrent la transition vers la cryptographie post-quantique. Mais pourquoi cette urgence ? Les dernières découvertes réalisées avec Claude remettent en question certaines hypothèses mathématiques, tandis que Tailscale déploie de nouveaux mécanismes de protection et que Bitcoin et Ethereum préparent leur avenir post-quantique. Dans cette vidéo, nous allons comprendre : - Pourquoi les ordinateurs quantiques menacent RSA et les courbes…",
+      "link": "https://www.youtube.com/watch?v=bwik4xAA2Lc",
+      "pubDate": "2026-12-04T09:00:32.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/bwik4xAA2Lc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "bwik4xAA2Lc"
+    },
+    {
+      "id": "0e79e19a591f",
+      "title": "Table ronde : l’impact de l’IA sur le métier de dev - Equipe AFUP - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5862-table-ronde-l-impact-de-l-ia-sur-le-metier-de-dev Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=V76nrIb6tzE",
+      "pubDate": "2026-12-04T06:01:24.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/V76nrIb6tzE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "V76nrIb6tzE"
+    },
+    {
+      "id": "e224b9d9c8ca",
+      "title": "Leveraging Production Data for AI Assisted Software Development - Benjamin EBERLEI - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5846-leveraging-production-data-for-ai-assisted-software-development Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=dQuyrbIKxW4",
+      "pubDate": "2026-12-04T06:00:15.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/dQuyrbIKxW4/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "dQuyrbIKxW4"
+    },
+    {
       "id": "696c82c2ebc4",
       "title": "#364.exe - Strapi: Du JavaScript partout au content agent, la mutation continue par Julien Wittouck",
       "description": "Pour l'épisode #364 je recevais Pierre Burgy. On en débrief avec Julien. 🎙️ Soutenez le podcast If This Then Dev ! 🎙️ Chaque contribution aide à maintenir et améliorer nos épisodes. Cliquez ici pour nous soutenir sur Tipeee 🙏 Retrouvez toutes les expertises de tous les experts et expertes passées dans IFTTD directement dans votre IDE avec le MCP IFTTD ! Archives | Site | Boutique | TikTok | Discord | LinkedIn | Instagram | Youtube | Twitch | Hébergé par Audiomeans. Visitez…",

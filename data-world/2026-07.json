@@ -564,6 +564,20 @@
       "type": "blog"
     },
     {
+      "id": "7407af4bd52b",
+      "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
+      "description": "Figure 1: CUDA-to-MLX optimization translation map. CUDA optimization knowledge can be translated into architecture-native MLX strategies rather than copied instruction-for-instruction. We face a new epoch in computing. Hardware is changing rapidly — not just faster GPUs, but a growing range of chips from different vendors, each with its own architecture and often tailored to specific AI workloads. Software is changing just as fast, and AI coding tools now generate in minutes what took months…",
+      "link": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+      "pubDate": "2026-07-29T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/cuda-to-mlx-k-search/cover.svg",
+      "type": "blog"
+    },
+    {
       "id": "3e4076026a5b",
       "title": "Adding a custom MCP server to Claude and ChatGPT",
       "description": "TIL: Adding a custom MCP server to Claude and ChatGPT Connecting a custom MCP server to Claude and ChatGPT's standard chat interfaces is possible, but can take quite a few steps. Tags: ai, generative-ai, chatgpt, llms, claude, model-context-protocol",
@@ -848,6 +862,20 @@
       "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
       "description": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img { width: 100%; max-width: 90%; } .abbel-fig--wide-lg img { width: 100%; max-width: 100%; } .abbel-fig--chart img { width: 100%; max-width: 82%; } .abbel-fig--chart-sm…",
       "link": "http://bair.berkeley.edu/blog/2026/07/26/abbel/",
+      "pubDate": "2026-07-26T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/abbel/ABBEL main figure.png",
+      "type": "blog"
+    },
+    {
+      "id": "6b5cb1a0cb2c",
+      "title": "Teaching LLMs to Update Beliefs for Efficient Long-Horizon Interaction",
+      "description": "--> .abbel-fig { display: block; text-align: center; margin: 2.4em 0; line-height: 1.4; max-width: 100%; } .abbel-fig img { display: block; margin: 0.65em auto 0; height: auto; max-width: 100%; } /* Image sizes; captions use a narrower measure below */ .abbel-fig--wide img { width: 100%; max-width: 100%; } .abbel-fig--wide-90 img { width: 100%; max-width: 90%; } .abbel-fig--wide-lg img { width: 100%; max-width: 100%; } .abbel-fig--chart img { width: 100%; max-width: 82%; } .abbel-fig--chart-sm…",
+      "link": "https://bair.berkeley.edu/blog/2026/07/26/abbel/",
       "pubDate": "2026-07-26T09:00:00.000Z",
       "source": "BAIR Blog",
       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
@@ -3243,6 +3271,20 @@
       "type": "blog"
     },
     {
+      "id": "b4601161dfa0",
+      "title": "Intelligence is Free, Now What?  Data Systems for, of, and by Agents",
+      "description": "... government of the people, by the people, for the people ... The cost of AI is dropping rapidly. GPT-4-class capabilities cost roughly $30 per million tokens in early 2023; today the same runs under $1, and some providers are pushing costs below $0.10. Across benchmarks, inference prices have fallen between 9x and 900x per year, with a median decline near 50x. Even frontier models are getting dramatically cheaper each generation, with open-source models following closely behind. And…",
+      "link": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+      "pubDate": "2026-07-07T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/intelligence-is-free-now-what/image6.png",
+      "type": "blog"
+    },
+    {
       "id": "7fd48dfe7dd4",
       "title": "sqlite-utils 4.0rc4",
       "description": "Release: sqlite-utils 4.0rc4 The last RC before the 4.0 stable release. Mainly implements feedback from a detailed review by Claude Fable 5. Tags: sqlite-utils, claude-mythos-fable",
@@ -3776,6 +3818,20 @@
       "title": "2026 BAIR Graduate Showcase",
       "description": "Congratulations to the Berkeley Artificial Intelligence Research (BAIR) Lab class of 2026! This year, BAIR celebrates another remarkable group of Ph.D. graduates whose curiosity, creativity, and perseverance have pushed the frontiers of artificial intelligence and machine learning. Their work spans the breadth of modern AI — robotics and embodied intelligence, large language models and reasoning, computer vision, generative modeling, AI safety, human-AI interaction, AI for science and…",
       "link": "http://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+      "pubDate": "2026-07-01T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/grads2026/baifeng-shi.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "9a35544d9b0e",
+      "title": "2026 BAIR Graduate Showcase",
+      "description": "Congratulations to the Berkeley Artificial Intelligence Research (BAIR) Lab class of 2026! This year, BAIR celebrates another remarkable group of Ph.D. graduates whose curiosity, creativity, and perseverance have pushed the frontiers of artificial intelligence and machine learning. Their work spans the breadth of modern AI — robotics and embodied intelligence, large language models and reasoning, computer vision, generative modeling, AI safety, human-AI interaction, AI for science and…",
+      "link": "https://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
       "pubDate": "2026-07-01T09:00:00.000Z",
       "source": "BAIR Blog",
       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
