@@ -2,6 +2,66 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "27f6cd2a9481",
+      "title": "A Week of Symfony #1040 (November 30 – December 6, 2026)",
+      "description": "This week, we published a Symfony 8.2 showcase that builds the same example app with Symfony 8.2, 8.1 and 7.4, showing that 8.2 saves about 1,900 lines of code. SymfonyCasts also announced a free course on Symfony 8.2 security upgrades. Meanwhile, the upcoming…",
+      "link": "https://symfony.com/blog/a-week-of-symfony-1040-november-30-december-6-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-06T08:26:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "457c231f2452",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "description": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with…",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "pubDate": "2026-12-05T23:57:34.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "28dabc435883",
+      "title": "datasette-llm 0.2a0",
+      "description": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin…",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "pubDate": "2026-12-05T23:12:52.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eabf53011189",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "description": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math…",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "pubDate": "2026-12-05T18:13:53.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "e3da7edc78ad",
       "title": "Fantastic ML Discoveries and Where to Find Them",
       "description": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a lack of capability. It comes from the lack of trustworthy verification of progress in ML. We built…",

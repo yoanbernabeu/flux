@@ -2,6 +2,70 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "c55d24cb6c43",
+      "title": "Au revoir, OCTO !",
+      "description": "Ceci est un billet LinkedIn que j’ai posté vendredi pour annoncer mon départ d’OCTO : OCTO Technology est une boite magnifique, peuplée de gens brillants, unis par une culture d’entreprise hors paire. Et j’ai décidé de la quitter. Je ne vous cache pas que ça n’a pas été une décision facile. Mais bon, j’y suis rentré il y a 3 ans et demi pour faire de la sustainability (en gros du développement durable) dans une petite équipe à qui, à l’époque, on ne demandait pas de facturer des clients, ce qui…",
+      "link": "https://standblog.org/blog/post/2026/12/06/Au-revoir-OCTO",
+      "pubDate": "2026-12-06T10:16:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Tristan_depart_OCTO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "21651e28bf90",
+      "title": "Au-delà du « livre bleu » : le défi des processus métier distribués",
+      "description": "Si le Domain-Driven Design (DDD) fait partie de vos approches pour explorer un problème, tant sur le plan organisationnel que sur celui de la conception logicielle, il existe un sujet qui mérite d’être approfondi et qui n’est pas explicitement traité dans le célèbre « livre bleu » d’Eric Evans : la coordination des processus métier.",
+      "link": "https://blog.octo.com/au-dela-du-livre-bleu--le-defi-des-processus-metier-distribues",
+      "pubDate": "2026-12-06T07:54:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "6563fd7f8d34",
+      "title": "Sous le capot du protocole MCP : codons un serveur en PHP pur - Amaury BOUCHARD - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5663-sous-le-capot-du-protocole-mcp-codons-un-serveur-en-php-pur Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=2KGy8kPb9yg",
+      "pubDate": "2026-12-06T06:00:33.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/2KGy8kPb9yg/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "2KGy8kPb9yg"
+    },
+    {
+      "id": "16b7b4727c48",
+      "title": "Timon : cet outil open source transforme vos agents IA en une équipe !",
+      "description": "Découvrez Timon, un orchestrateur d'agents IA open source qui transforme Claude Code, OpenAI Codex, GitHub Copilot et d'autres assistants IA en une véritable équipe de développement. Timon permet de répartir automatiquement les tâches entre plusieurs agents, d'isoler leurs modifications avec les Git worktrees, d'organiser des revues de code croisées et d'automatiser vos workflows, tout en réutilisant vos abonnements IA existants. Dans cette vidéo, nous découvrons : - L'orchestration…",
+      "link": "https://www.youtube.com/watch?v=P0-K90W5maY",
+      "pubDate": "2026-12-05T17:00:10.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/P0-K90W5maY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "P0-K90W5maY"
+    },
+    {
       "id": "f2a1b1ab6bfd",
       "title": "ORM : Puissance, pièges et bonnes pratiques pour une couche données maîtrisée - Stéphane HULARD",
       "description": "Forum PHP 2026 - Plus d'informations sur cette conférence : https://afup.org/talks/5799-orm-puissance-pieges-et-bonnes-pratiques-pour-une-couche-donnees-maitrisee Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
