@@ -2,6 +2,65 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "d9ccf3d4a54b",
+      "title": "Symfony AI & MCP Hackathon: Results and Winners",
+      "description": "The Symfony AI & MCP Hackathon closed on 22 November, the winners were announced on stage at SymfonyCon Warsaw, and here they are. For the record: 114 hackers across 108 teams registered, 78 projects were submitted, and 69 of them arrived complete, with…",
+      "link": "https://symfony.com/blog/symfony-ai-and-mcp-hackathon-results-and-winners?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-07T07:11:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9c2a900d50a2",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "description": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments: Monospace \"Eyebrows\" &amp; Tactical Furniture - those weird little ALL CAPS…",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "pubDate": "2026-12-07T05:33:18.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "35ffa0efad51",
+      "title": "Anatomy of an AI Software Factory",
+      "description": "...explained visually (how top engineers ship thousands of PRs a month with coding agents).",
+      "link": "https://blog.dailydoseofds.com/p/anatomy-of-an-ai-software-factory",
+      "pubDate": "2026-12-06T22:45:26.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/be432fe3-2bb7-4647-b52f-cb38d9729ba8_2400x1256.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "3159b97282b2",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "description": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README. Tags: datasette, datasette-apps",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "pubDate": "2026-12-06T21:40:29.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "27f6cd2a9481",
       "title": "A Week of Symfony #1040 (November 30 – December 6, 2026)",
       "description": "This week, we published a Symfony 8.2 showcase that builds the same example app with Symfony 8.2, 8.1 and 7.4, showing that 8.2 saves about 1,900 lines of code. SymfonyCasts also announced a free course on Symfony 8.2 security upgrades. Meanwhile, the upcoming…",
@@ -309,6 +368,21 @@
         "Programmation"
       ],
       "image": "https://cdn.sanity.io/images/cgdhsj6q/production/94ec221bb88abad7a6dbacf1135733bd7cea251e-1696x960.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "748e1fb67a0b",
+      "title": "SymfonyCon Warsaw 2026: Thank you for an unforgettable week!",
+      "description": "What a week it has been in Warsaw! From November 24 to 28, developers, speakers, trainers, open-source contributors, and partners from around the world came together to celebrate Symfony, share knowledge, and build lasting connections. Now that the…",
+      "link": "https://symfony.com/blog/symfonycon-warsaw-2026-thank-you-for-an-unforgettable-week?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-03T16:06:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/uploads/assets/blog/1200x630.png",
       "type": "blog"
     },
     {

@@ -99,6 +99,21 @@
       "type": "blog"
     },
     {
+      "id": "a0f573696adf",
+      "title": "La valeur de l'humain",
+      "description": "Dans son dernier édito de newsletter Opquast1, Élie Sloïm dresse un constat désabusé sur ces trois dernières décennies passées à évangéliser sur les bonnes pratiques du web. J’aime beaucoup Opquast. J’ai contribué à ma petite hauteur au référentiel, je me suis certifié (deux fois) et j’utilise les outils et préceptes depuis une quinzaine d’année pour améliorer la qualité des contenus et services de mes clients. Comme Élie, j’ai souvent le sentiment de prêcher dans le désert sur ces sujets. Je…",
+      "link": "https://boris.schapira.dev/notes/2026-11-la-valeur-de-l-humain/",
+      "pubDate": "2026-11-29T23:00:00.000Z",
+      "source": "Boris Schapira",
+      "sourceUrl": "https://boris.schapira.dev/feed.xml",
+      "categories": [
+        "Web",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "b28bc7074a50",
       "title": "Symfony 8.2 : 5 nouveautés qui suppriment du code",
       "description": "🎓 Mes 4 formations (24 h de vidéo, 280 leçons) à 19 € jusqu'au 31 décembre, avant la fermeture définitive de la plateforme : https://formation.yoandev.co/les-4-formations-yoandev-a-garder Symfony 8.2 est sorti le 28 novembre 2026, avec 64 articles « New in Symfony 8.2 » sur le blog officiel. J'ai choisi 5 nouveautés à mettre en place dès lundi, parce qu'elles suppriment du code qu'on écrivait jusqu'ici à la main : la nouvelle page d'exception, les formulaires par attributs, les sous-commandes…",

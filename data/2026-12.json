@@ -2,6 +2,133 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f3234f28f105",
+      "title": "Laravel débarque sur Rust et Go ?",
+      "description": "🔗 Article : https://grafikart.fr/blog/laravel-go-rust La semaine dernière, Laravel a fait une annonce surprise avec la sortie de 2 nouvelles versions du framework : Laravel Go & Laravel Rust. L'objectif est de transposer la philosophie de Laravel sur des langages compilés plus stricts avec des vérifications à la compilation qui facilitent l'utilisation avec les agents. - 00:00 Introduction - 01:39 Test de la version Go - 14:14 Mon avis ______________________ Soutenir la chaîne : ⭐ Devenez…",
+      "link": "https://www.youtube.com/watch?v=Xa2qOTzD9qs",
+      "pubDate": "2026-12-07T14:00:25.000Z",
+      "source": "Grafikart (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCj_iGliGCkLcHSZ8eqVNPDQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Xa2qOTzD9qs/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Xa2qOTzD9qs"
+    },
+    {
+      "id": "064b101068c0",
+      "title": "Hermes Agent peut contrôler votre maison connectée !",
+      "description": "Hermes Agent peut désormais interagir avec votre maison connectée grâce à son plugin Home Assistant. Consulter vos capteurs, vérifier la température ou contrôler vos appareils : découvrez comment les agents IA peuvent transformer la domotique, mais aussi pourquoi certaines actions nécessitent des protections supplémentaires. #HermesAgent #HomeAssistant #Domotique #IA #Shorts",
+      "link": "https://www.youtube.com/watch?v=LjwbFaXYqf8",
+      "pubDate": "2026-12-07T12:00:00.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/LjwbFaXYqf8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "LjwbFaXYqf8"
+    },
+    {
+      "id": "2c3b142908dd",
+      "title": "D'un Design Sprint à une organisation Produit : l'aventure Louis Vuitton",
+      "description": "Comment Louis Vuitton a créé une organisation Produit à partir d’un Design Sprint, en conciliant agilité, impact et scale.",
+      "link": "https://blog.octo.com/dun-design-sprint-a-une-organisation-produit--laventure-louis-vuitton",
+      "pubDate": "2026-12-07T11:25:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d305d8bf0022",
+      "title": "Comment Revolut a migré 9 millions de clients en 6 heures ?",
+      "description": "Comment Revolut a-t-il réussi à migrer 9 millions de clients français en seulement 6 heures, sans interruption de service annoncée ? Dans cette vidéo, découvrez les coulisses techniques de cette migration bancaire réalisée dans la nuit du 1er au 2 décembre 2026 : des mois de préparation, des milliers de tests et une infrastructure qui devait rester opérationnelle pendant toute la migration. Nous allons découvrir : - Les enjeux techniques d'une migration bancaire à grande échelle. - La…",
+      "link": "https://www.youtube.com/watch?v=q4Ckp726Szc",
+      "pubDate": "2026-12-07T09:00:05.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/q4Ckp726Szc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "q4Ckp726Szc"
+    },
+    {
+      "id": "bf85749e6e2a",
+      "title": "10 situations de travail banales qui peuvent devenir un enfer avec un handicap invisible - C.CHAUMET",
+      "description": "Charlotte CHAUMET - Forum PHP 2026 Plus d'informations sur cette conférence : https://afup.org/talks/5730-10-situations-de-travail-banales-qui-peuvent-devenir-un-enfer-avec-un-handicap-invisible Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=bXgshmFcupc",
+      "pubDate": "2026-12-07T06:00:35.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/bXgshmFcupc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "bXgshmFcupc"
+    },
+    {
+      "id": "6a6ab6aab1cb",
+      "title": "Arthur, développeur chez Elao",
+      "description": "",
+      "link": "https://www.elao.com/blog/elao/arthur-developpeur",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "source": "Elao",
+      "sourceUrl": "https://www.elao.com/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "103a894f0606",
+      "title": "Laya AI, un \"system one decision model\" open source",
+      "description": "Il y a quelque temps, on a beaucoup parlé de Jev, un modèle d’intelligence artificielle qui permet de prendre des décisions, rapidement et à faible coût, au lieu de générer du texte. Je me suis intéressé à ce type de modèle dans le cadre d’un projet que je développe. Bien que le modèle soit peu coûteux, j’ai cherché une alternative libre et surtout exécutable en local pour faire mes premiers tests. Après quelques recherches, j’ai porté mon attention sur Laya AI.",
+      "link": "https://www.jdecool.fr/blog/2026/12/07/laya-ai-un-system-one-decision-model-open-source-comme-alternative-locale-a-jev.html",
+      "pubDate": "2026-12-06T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "027b0cc17a3e",
+      "title": "Apprendre Rust en français – Épisode 1 : premiers pas (installation, cargo)",
+      "description": "Nouvelle série : on apprend Rust, en français, pas à pas ! 🦀 Dans ce premier épisode, on démarre sobrement, par le commencement : 🦀 Pourquoi Rust : mémoire sûre sans ramasse-miettes, un compilateur qui veille sur toi 🦀 Où trouver la doc officielle (Learn Rust, le Rust Book, Rust by Example, Rustlings) 🦀 Installer Rust avec rustup 🦀 Créer son premier projet avec cargo Je suis dev PHP/Laravel depuis des années. Avec cette série, je repars de zéro sur un nouveau langage et je partage mes…",
+      "link": "https://www.youtube.com/watch?v=RJyX4He4Hq8",
+      "pubDate": "2026-12-06T16:32:50.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/RJyX4He4Hq8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "RJyX4He4Hq8"
+    },
+    {
       "id": "c55d24cb6c43",
       "title": "Au revoir, OCTO !",
       "description": "Ceci est un billet LinkedIn que j’ai posté vendredi pour annoncer mon départ d’OCTO : OCTO Technology est une boite magnifique, peuplée de gens brillants, unis par une culture d’entreprise hors paire. Et j’ai décidé de la quitter. Je ne vous cache pas que ça n’a pas été une décision facile. Mais bon, j’y suis rentré il y a 3 ans et demi pour faire de la sustainability (en gros du développement durable) dans une petite équipe à qui, à l’époque, on ne demandait pas de facturer des clients, ce qui…",
@@ -50,6 +177,23 @@
       "videoId": "2KGy8kPb9yg"
     },
     {
+      "id": "06b7e43d6e07",
+      "title": "Obsidian au centre, des bots autour : mon setup d'agents avec Orca, Claude Code et Tailscale",
+      "description": "Onze bots Claude gravitent autour de mon second cerveau Obsidian : ils le lisent pour comprendre et l'alimentent pour se souvenir. Ils proposent, je décide. Le pro sur le Mac aux heures de bureau, le perso sur un VPS, Tailscale pour relier le tout.",
+      "link": "https://yoandev.co/mon-setup-agents-orca-mac-vps",
+      "pubDate": "2026-12-06T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/mon-setup-agents-orca-mac-vps.webp",
+      "type": "blog"
+    },
+    {
       "id": "16b7b4727c48",
       "title": "Timon : cet outil open source transforme vos agents IA en une équipe !",
       "description": "Découvrez Timon, un orchestrateur d'agents IA open source qui transforme Claude Code, OpenAI Codex, GitHub Copilot et d'autres assistants IA en une véritable équipe de développement. Timon permet de répartir automatiquement les tâches entre plusieurs agents, d'isoler leurs modifications avec les Git worktrees, d'organiser des revues de code croisées et d'automatiser vos workflows, tout en réutilisant vos abonnements IA existants. Dans cette vidéo, nous découvrons : - L'orchestration…",
@@ -96,6 +240,21 @@
       "image": "https://i.ytimg.com/vi/h55fu-A1Fdw/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "h55fu-A1Fdw"
+    },
+    {
+      "id": "519f0816fe96",
+      "title": "Face aux IA",
+      "description": "Votre entreprise propose des contenus ou des services sur le web ou sur mobile. Mais (il y a toujours un « mais »), les indicateurs métiers ne sont pas bons. Les utilisateur·ices ne font pas ce que vous voudriez. Ou pas comme vous le voudriez. Comment savoir ce qui cloche ? Vous avez besoin d’une analyse. Lire la suite rédigés en français. ce flux.",
+      "link": "https://www.24joursdeweb.fr/2026/face-aux-ia-l-art-tres-humain-de-la-friction-utile",
+      "pubDate": "2026-12-04T23:00:00.000Z",
+      "source": "Boris Schapira",
+      "sourceUrl": "https://boris.schapira.dev/feed.xml",
+      "categories": [
+        "Web",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "d02ab1a470b6",
@@ -539,6 +698,21 @@
         "Programmation",
         "DevOps",
         "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "743a3b916f7c",
+      "title": "Ne pas tout relire ne veut pas dire ne plus rien relire",
+      "description": "La grande question du moment: avec l’IA, faut-il encore faire des revues de code humaines et manuelles? Beaucoup répondront que non. Mais personnellement, je ne serais pas aussi catégorique.",
+      "link": "https://www.jdecool.fr/blog/2026/12/02/ne-pas-tout-relire-ne-veut-pas-dire-ne-plus-rien-relire.html",
+      "pubDate": "2026-12-01T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
