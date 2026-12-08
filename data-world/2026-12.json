@@ -2,6 +2,95 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3c8e42a7c31f",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "description": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available…",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "pubDate": "2026-12-07T23:57:32.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "612c48972a45",
+      "title": "How Constrained Decoding Works",
+      "description": "How an inference engine makes an LLM follow your schema.",
+      "link": "https://blog.dailydoseofds.com/p/how-constrained-decoding-works",
+      "pubDate": "2026-12-07T22:59:01.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!qYPX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c77c432-c20d-47a5-9219-683c1c07b25d_800x796.gif",
+      "type": "blog"
+    },
+    {
+      "id": "1c2c7a43ac8f",
+      "title": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+      "description": "In the days leading up to the Thanksgiving holiday in the US, Socket Threat Research identified hundreds of GitHub accounts used to distribute Mops Stealer, a relatively new infostealer family. The malware steals credentials from web browsers, crypto wallets, gaming services, chat clients and AI providers, as well as VPN and server passwords. In total we identified more than 3,500 malicious repositories across more than 350 accounts. We discovered the campaign through hundreds of GitHub…",
+      "link": "https://socket.dev/blog/github-mops-stealer?utm_medium=feed",
+      "pubDate": "2026-12-07T22:38:58.312Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/5d09919950f9c098584cd6af55db57b4d6433145-2048x2155.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "8968235e411d",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "description": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here. I read about the new models on my phone…",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "pubDate": "2026-12-07T21:46:56.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3abbcc521c99",
+      "title": "NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays",
+      "description": "Microsoft has introduced staged publishing on NuGet.org, allowing maintainers to upload and validate packages before making them publicly available. The feature addresses release coordination problems first raised nearly a decade ago, when publishing hundreds of interdependent packages on Patch Tuesday could leave portions of a release unavailable to users. Staged publishing also introduces a security checkpoint between automated package uploads and public distribution. Maintainers can restrict…",
+      "link": "https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed",
+      "pubDate": "2026-12-07T16:17:48.144Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/830a15578063f2b4e55f8248a8acf17abe612189-1892x976.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "c2989873345d",
+      "title": "★ Integers can have methods in Rust",
+      "description": "A few days ago, we launched dots.spatie.be, a shared pixel canvas where everyone draws on the same 1,000 by 1,000 board in real time. It's built with Laravel for Rust, and I wrote about how I built it in an earlier post. I didn't write the Rust code by hand. An AI agent generated most of it, and I steered. Since then, I've been reading through that generated code to really understand what's going on. I've been writing PHP for most of my career. Reading Rust isn't a problem for me, but every now…",
+      "link": "https://freek.dev/3258-integers-can-have-methods-in-rust",
+      "pubDate": "2026-12-07T15:34:36.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "d9ccf3d4a54b",
       "title": "Symfony AI & MCP Hackathon: Results and Winners",
       "description": "The Symfony AI & MCP Hackathon closed on 22 November, the winners were announced on stage at SymfonyCon Warsaw, and here they are. For the record: 114 hackers across 108 teams registered, 78 projects were submitted, and 69 of them arrived complete, with…",
@@ -12,6 +101,21 @@
       "categories": [
         "Programmation",
         "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c1172191f043",
+      "title": "datasette-llm 0.3a0",
+      "description": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s. It looks like this: Tags: llm, datasette",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "pubDate": "2026-12-07T07:03:41.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
       ],
       "image": null,
       "type": "blog"

@@ -2,6 +2,98 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7569f72384a5",
+      "title": "Sécuriser Symfony à l'ère de l'IA : voir venir l'attaque et filtrer en amont",
+      "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont Les deux premières parties ont mis en place des protections dans le code : contrôler ce qui entre, puis freiner les bots et protéger les comptes. Mais une protection que personne ne surveille finit par céder sans bruit, et une bonne partie du code qui tourne chez vous vient de vos dépendances : des paquets Composer et npm, écrits et publiés par d'autres. Cette…",
+      "link": "https://jolicode.com/blog/securiser-symfony-a-l-ere-de-l-ia-voir-venir-l-attaque-et-filtrer-en-amont",
+      "pubDate": "2026-12-08T10:44:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "20916f0ec89f",
+      "title": "Sécuriser Symfony à l'ère de l'IA : freiner les bots et protéger les comptes",
+      "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont Dans la première partie, nous avons vu comment contrôler tout ce qui entre dans votre application. Mais un attaquant n'a pas toujours besoin d'une faille : il lui suffit parfois de répéter une requête légitime des milliers de fois, ou d'utiliser un mot de passe volé sur un autre site. Les agents IA rendent ces attaques encore moins chères à lancer. Cette deuxième…",
+      "link": "https://jolicode.com/blog/securiser-symfony-a-l-ere-de-l-ia-freiner-les-bots-et-proteger-les-comptes",
+      "pubDate": "2026-12-08T10:43:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "30d0d6952204",
+      "title": "Sécuriser Symfony à l'ère de l'IA : ne faites confiance à aucune entrée",
+      "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont L'attaquant a aussi un copilote Il y a quelques années, attaquer une application Web demandait du temps, des connaissances et de la patience. Il fallait lire le bundle JavaScript pour trouver les endpoints de l'API, deviner les payloads, écrire les scripts, gérer les erreurs, et recommencer. Aujourd'hui, un agent IA fait l'essentiel de ce travail. Donnez-lui une…",
+      "link": "https://jolicode.com/blog/securiser-symfony-a-l-ere-de-l-ia-ne-faites-confiance-a-aucune-entree",
+      "pubDate": "2026-12-08T10:42:00.000Z",
+      "source": "JoliCode",
+      "sourceUrl": "https://jolicode.com/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9500cf102256",
+      "title": "10 plugins Hermes Agent VRAIMENT utiles à installer",
+      "description": "Découvrez 10 plugins Hermes Agent vraiment utiles pour transformer votre agent IA en un véritable assistant personnel capable d'automatiser vos tâches, de contrôler vos applications et d'interagir avec votre environnement numérique. Avec près de 3 000 références recensées dans son écosystème, Hermes Agent offre de nombreuses possibilités. Dans cette vidéo, je vous présente une sélection de 10 plugins, leurs cas d'utilisation concrets, leurs prérequis et leurs limites. Que vous soyez…",
+      "link": "https://www.youtube.com/watch?v=-_ICBbDcKM8",
+      "pubDate": "2026-12-08T09:00:25.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/-_ICBbDcKM8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "-_ICBbDcKM8"
+    },
+    {
+      "id": "cde72c31a26f",
+      "title": "L’Ecosystem Security Team de la PHP Foundation de l’intérieur - Alexandre DAUBOIS - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5729-l-ecosystem-security-team-de-la-php-foundation-de-l-interieur Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=UQDZT-RMyxU",
+      "pubDate": "2026-12-08T06:00:30.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/UQDZT-RMyxU/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "UQDZT-RMyxU"
+    },
+    {
+      "id": "2c5aea1718ae",
+      "title": "La télémaintenance avec RustDesk",
+      "description": "La télémaintenance avec RustDesk {align=right} Dans mon quotidien professionnel, je dois me connecter assez régulièrement aux postes de travail de mes clients pour des travaux de maintenance : configurer une nouvelle imprimante, rectifier le tir après une mise à jour problématique, installer un codec manquant, etc.",
+      "link": "https://www.microlinux.fr/blog/rustdesk/",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Microlinux (Nicolas Kovacs)",
+      "sourceUrl": "https://www.microlinux.fr/feed_rss_created.xml",
+      "categories": [
+        "DevOps",
+        "Cloud"
+      ],
+      "image": "https://www.microlinux.fr/img/rustdesk-logo.png",
+      "type": "blog"
+    },
+    {
       "id": "f3234f28f105",
       "title": "Laravel débarque sur Rust et Go ?",
       "description": "🔗 Article : https://grafikart.fr/blog/laravel-go-rust La semaine dernière, Laravel a fait une annonce surprise avec la sortie de 2 nouvelles versions du framework : Laravel Go & Laravel Rust. L'objectif est de transposer la philosophie de Laravel sur des langages compilés plus stricts avec des vérifications à la compilation qui facilitent l'utilisation avec les agents. - 00:00 Introduction - 01:39 Test de la version Go - 14:14 Mon avis ______________________ Soutenir la chaîne : ⭐ Devenez…",
@@ -390,6 +482,22 @@
       "type": "podcast",
       "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/6d409b97-430b-4404-98b2-2032a642184b.mp3?_=1796302817",
       "duration": "12:44"
+    },
+    {
+      "id": "d7ae1faaa8ec",
+      "title": "🎤 2026, une année sur scène 🎤",
+      "description": "Are you not entertained? ©Maximus",
+      "link": "https://philippart-s.github.io/blog/2026-12-04-year-review/",
+      "pubDate": "2026-12-04T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "b27880e99c3a",
