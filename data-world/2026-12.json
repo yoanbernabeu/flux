@@ -2,6 +2,197 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "318a958b1b0b",
+      "title": "Edit Let the Database Do the Math Not the AI with Dave Stokes",
+      "description": "In this episode, Scott talks with Dave Stokes about DBeaver, the free and open source database tool: how its AI features write and fix SQL while the database does the math, what Ollama support brings to the Community Edition, and how to work across MySQL, Oracle and Apache Doris from one window. Cha...",
+      "link": "https://phparch.com/podcast/community-corner/episode/edit-let-the-database-do-the-math-not-the-ai-with-dave-stokes",
+      "pubDate": "2026-12-09T17:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c77f0a8b8720",
+      "title": "Exploring Perplexity and How to Pace the Frontier",
+      "description": "Two days ago AB 1 and SB 27 were introduced in California. I did an emergency RTFB (read the bill) and am happy to endorse both measures. There is still much that needs to be ironed out or improved in both bills, especially SB 27.",
+      "link": "https://thezvi.substack.com/p/exploring-perplexity-and-how-to-pace",
+      "pubDate": "2026-12-09T16:15:44.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!xnzW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc92f32f5-7377-4e73-8f36-95976101f57f_1200x675.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "3e4b51b30388",
+      "title": "Why One-Shotting Doesn't Work for Real Data Engineering ft. Joseph Machado",
+      "description": "This is the latest episode of the series, and we talk about AI for BI, why manual reviews are still needed in data engineering, why sometimes pen and paper works best with AI, when to use spec-driven development, what few skills he uses, if semantics are back, if Elixir is a good programming language for agents, and if Joseph chooses the language based on what the agents are good at.",
+      "link": "https://www.ssp.sh/blog/one-shotting-does-not-work-data-engineering/",
+      "pubDate": "2026-12-09T07:00:08.000Z",
+      "source": "SSP Data Engineering Blog",
+      "sourceUrl": "https://www.ssp.sh/posts/index.xml",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8a7d1a62092e",
+      "title": "datasette 1.0a48",
+      "description": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR. A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static…",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "pubDate": "2026-12-09T05:52:48.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0fc82d38e312",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "description": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases…",
+      "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "pubDate": "2026-12-09T04:01:29.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "dfd262922e58",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "description": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json, youtube, datasette",
+      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "pubDate": "2026-12-08T23:58:28.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9672368b3651",
+      "title": "RTFB: California Bills AB 1 and SB 27",
+      "description": "Welcome to this rare double edition of RTFB (Read the Bill).",
+      "link": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
+      "pubDate": "2026-12-08T23:12:37.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!R0li!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda29726c-c7f8-41f7-8edd-8bb28c59fb80_1672x941.png",
+      "type": "blog"
+    },
+    {
+      "id": "de77ce4ef05a",
+      "title": "Earshot: speech to text that stays on your device",
+      "description": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's the Hugging Face Spaces demo, which loaded…",
+      "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "pubDate": "2026-12-08T22:38:00.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e840ab394c1b",
+      "title": "Your Agents Need a Discord, Not a Terminal",
+      "description": "...explained visually (everything you need to understand about bringing your team's agents into one conversation, while the decisions stay with people).",
+      "link": "https://blog.dailydoseofds.com/p/your-agents-need-a-discord-not-a",
+      "pubDate": "2026-12-08T19:41:16.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!vUyz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba2647a7-a077-4792-9a13-5ca7f01c60b1_1930x1534.png",
+      "type": "blog"
+    },
+    {
+      "id": "64ff7288212d",
+      "title": "Quoting Anthropic",
+      "description": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography",
+      "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "pubDate": "2026-12-08T19:17:25.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "80b763f28bea",
+      "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+      "description": "Infidelity and threats to national security may have just been the start",
+      "link": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+      "pubDate": "2026-12-08T06:28:03.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!bqmT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80f0abc6-c6b3-49c8-9e83-4bd0a2c721b0_1668x1708.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "cfe0f2ee6e23",
+      "title": "datasette 0.65.7",
+      "description": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. (#3172) Tags: datasette",
+      "link": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "pubDate": "2026-12-08T03:34:43.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9959ee540a79",
+      "title": "PHP and Post-Quantum Cryptography: Where We Stand",
+      "description": "On December 2, the NSA published an advisory that made the move to post-quantum cryptography (PQC) much more urgent. CISA and several large technology companies backed it. Other language ecosystems, such as Rust and Python, have begun to publish where they stand. PHP runs a large part of the web, so it is only fair that we are asked the same question. The PHP Foundation knows how much this matters and treats it as a priority. This post is a short status update. Where things stand today On every…",
+      "link": "https://thephp.foundation/blog/2026/12/08/php-and-post-quantum-cryptography-where-we-stand/",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "The PHP Foundation",
+      "sourceUrl": "https://thephp.foundation/atom.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "3c8e42a7c31f",
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "description": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available…",
@@ -43,6 +234,20 @@
         "Programmation"
       ],
       "image": "https://cdn.sanity.io/images/cgdhsj6q/production/5d09919950f9c098584cd6af55db57b4d6433145-2048x2155.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "a61f8e5fa796",
+      "title": "AI Research Into Cryptography Is Paused",
+      "description": "We have decided to pause AI research, but only into cryptography.",
+      "link": "https://thezvi.substack.com/p/ai-research-into-cryptography-is",
+      "pubDate": "2026-12-07T22:03:20.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ee7c32c5-fbeb-4b0b-9b30-74ead6050808_1672x941.png",
       "type": "blog"
     },
     {
@@ -91,6 +296,35 @@
       "type": "blog"
     },
     {
+      "id": "b214ccdcbf72",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "description": "Who decides about the moon?",
+      "link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "pubDate": "2026-12-07T14:02:45.000Z",
+      "source": "Import AI",
+      "sourceUrl": "https://importai.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "type": "blog"
+    },
+    {
+      "id": "dc62c76f66cc",
+      "title": "Case Study: Picture perfect operations: How Symfony UX powers global photo booth logistics at KRUU",
+      "description": "KRUU is the world's leading provider of mobile photo booths, handling tens of thousands of bookings for weddings, birthdays, and corporate events each year. Customers receive a photo booth prior to their event, assemble it in under five minutes, and…",
+      "link": "https://symfony.com/blog/case-study-picture-perfect-operations-how-symfony-ux-powers-global-photo-booth-logistics-at-kruu?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-07T09:44:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/uploads/assets/blog/2017-02-KRUU-com-Logo-RGB-schwarz.svg",
+      "type": "blog"
+    },
+    {
       "id": "d9ccf3d4a54b",
       "title": "Symfony AI & MCP Hackathon: Results and Winners",
       "description": "The Symfony AI & MCP Hackathon closed on 22 November, the winners were announced on stage at SymfonyCon Warsaw, and here they are. For the record: 114 hackers across 108 teams registered, 78 projects were submitted, and 69 of them arrived complete, with…",
@@ -136,6 +370,21 @@
       "type": "blog"
     },
     {
+      "id": "f0768c864377",
+      "title": "Datasette release notes to Markdown",
+      "description": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file, but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it. I…",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "pubDate": "2026-12-07T02:22:36.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "35ffa0efad51",
       "title": "Anatomy of an AI Software Factory",
       "description": "...explained visually (how top engineers ship thousands of PRs a month with coding agents).",
@@ -162,6 +411,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e92df5f350ff",
+      "title": "Congress Roasts Jensen Huang ",
+      "description": "Jensen Huang was never going to have a good time testifying before Congress.",
+      "link": "https://thezvi.substack.com/p/congress-roasts-jensen-huang",
+      "pubDate": "2026-12-06T16:53:15.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!D_jb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb781754f-9e17-45ac-818c-50ecaa48fe9d_678x452.jpeg",
       "type": "blog"
     },
     {
@@ -222,6 +485,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d6bc64c9fcd2",
+      "title": "AI Makes Breakthroughs in Cryptography",
+      "description": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways.",
+      "link": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+      "pubDate": "2026-12-05T13:05:19.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/7fed69f2-0eaa-4cbe-a717-c6a6d1d136e1_1672x941.png",
       "type": "blog"
     },
     {
@@ -340,6 +617,20 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "014b21c5b908",
+      "title": "Being Against Handoverism",
+      "description": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to ‘our AIs take over the world, except, you know, for the right reasons, and it’s good’?",
+      "link": "https://thezvi.substack.com/p/being-against-handoverism",
+      "pubDate": "2026-12-04T13:41:06.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/5b0b15c6-bc75-4f0d-b3b4-c4666f4a2352_1672x941.png",
       "type": "blog"
     },
     {

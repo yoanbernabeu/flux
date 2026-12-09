@@ -2,6 +2,246 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3e591cf3c3fa",
+      "title": "Des IAs et des briques - Meetup Gen AI Nantes #24",
+      "description": "Rémi revient sur ce qu'il a appris cette année, avec son projet LEGO en fil rouge. Parmi ses enseignements : le fine-tuning, la modélisation 3D, les réflexions produit, et la course effrénée des modèles, qui rattrapent ce qu'on développe sur mesure. Intervenant : Rémi Wetteren https://www.linkedin.com/in/wetterenremi/ Pour vous inscrire aux prochaines sessions du meetup Gen AI Nantes, c'est par ici : https://www.meetup.com/fr-FR/generative-ai-nantes/?eventOrigin=event_home_page",
+      "link": "https://www.youtube.com/watch?v=4obmaJWgorg",
+      "pubDate": "2026-12-09T16:06:21.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/4obmaJWgorg/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "4obmaJWgorg"
+    },
+    {
+      "id": "11b2e69ffe2c",
+      "title": "Porter 2 jeux Xbox sur PS Vita - Meetup Gen AI Nantes #23",
+      "description": "Porter des jeux, ce n'est pas le métier de Louis. Il a pourtant fait tourner Tony Hawk's Underground, la version Xbox, sur PS Vita, avec l'IA aux manettes. Et le jeu tourne bien, du début à la fin, là où, d'habitude, les ports faits avec l'IA dépassent rarement les 15 images par seconde. Comment il s'y est pris ? Il vous le raconte. Intervenants : Louis Ammonique https://www.linkedin.com/in/louis-ammonique/ Pour vous inscrire aux prochaines sessions du meetup Gen AI Nantes, c'est par ici :…",
+      "link": "https://www.youtube.com/watch?v=GvQESe_rM7A",
+      "pubDate": "2026-12-09T16:04:33.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/GvQESe_rM7A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "GvQESe_rM7A"
+    },
+    {
+      "id": "657ee2404d05",
+      "title": "Déployer des LLMs sur GPU serverless - Gen AI Nantes #22",
+      "description": "Les solutions d'IA fleurissent, les bonnes pratiques s'installent, changer de LLM devient moins contraignant. Mais quand il faut héberger son propre LLM en production, pour la sécurité, il y a moins de monde. Sa piste : le GPU serverless, pour passer moins de temps sur l'infrastructure et plus de temps ailleurs. Il montre comment déployer Gemma 4, un LLM ouvert, avec Cloud Run GPU sur Google Cloud. Intervenant : Julien Landuré https://www.linkedin.com/in/jlandure/ Pour vous inscrire aux…",
+      "link": "https://www.youtube.com/watch?v=CpA4qlz0wi8",
+      "pubDate": "2026-12-09T16:00:20.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/CpA4qlz0wi8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "CpA4qlz0wi8"
+    },
+    {
+      "id": "233888412d05",
+      "title": "Hermes Agent 1.0 : l'agent IA qui ne s'arrête plus ?",
+      "description": "Hermes Agent 1.0 est officiellement disponible ! Baptisée Olympus, cette mise à jour majeure de l'agent IA open source de Nous Research introduit une nouvelle interface, davantage d'autonomie et de nombreuses améliorations techniques. Avec plus de 22 000 commits depuis la version 0.23 et un catalogue de près de 3 000 plugins, Hermes Agent ambitionne de devenir un véritable assistant IA capable de fonctionner en permanence. Dans cette vidéo, découvrez les nouveautés majeures de Hermes Agent 1.0…",
+      "link": "https://www.youtube.com/watch?v=XkDdk_VyWIQ",
+      "pubDate": "2026-12-09T15:00:19.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/XkDdk_VyWIQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "XkDdk_VyWIQ"
+    },
+    {
+      "id": "67f2da1c8b12",
+      "title": "Geotrek-admin-mobile : la gestion des données Geotrek arrive sur le terrain",
+      "description": "Geotrek-admin-mobile (GTAM) est dispo­nible !",
+      "link": "https://makina-corpus.com/geotrek/geotrek-admin-mobile-la-gestion-des-donnees-geotrek-arrive-sur-le-terrain",
+      "pubDate": "2026-12-09T11:37:38.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ad990fdca031",
+      "title": "Comment se débarrasser des petites tâches de bureau fastidieuses avec TimeTonic ?",
+      "description": "Retrouver une photo dans une messagerie, recopier un compte rendu, vérifier deux versions du même fichier : ces petites tâches occupent les équipes. Avec Matthieu Gameiro, Olivier Sauvage examine comment TimeTonic permet de saisir les informations sur le terrain, même sans réseau, et de tester une première automatisation dans une PME. The post Comment se débarrasser des petites tâches de bureau fastidieuses avec TimeTonic ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/automatiser-petites-taches-bureau-timetonic/",
+      "pubDate": "2026-12-09T11:07:09.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f6df2165b601",
+      "title": "Vite+ : une seule CLI pour toute la toolchain web",
+      "description": "Vite+ unifie build, lint, formatage, tests et gestion de Node.js via une seule commande : `vp`. Initialement annoncé payant pour les entreprises, l’outil est finalement publié sous licence MIT. Je l’ai testé sur un projet client, avec Claude Sonnet pour réaliser la migration.",
+      "link": "https://blog.ippon.fr/2026/12/09/vite-une-seule-cli-pour-toute-la-toolchain-web/",
+      "pubDate": "2026-12-09T10:22:32.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/eyecatch.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "39e7c96b9ba5",
+      "title": "TypeScript ne suffit plus : découvrez Effect TS",
+      "description": "TypeScript ne suffit-il plus ? Découvrez Effect TS, une bibliothèque open source qui propose une nouvelle approche pour développer des applications TypeScript plus fiables, robustes et maintenables. Gestion typée des erreurs, programmation fonctionnelle, injection de dépendances, concurrence, observabilité : Effect apporte des fonctionnalités particulièrement intéressantes pour le développement backend et les systèmes d'agents IA. Dans cette vidéo, nous découvrons : - Les limites de TypeScript…",
+      "link": "https://www.youtube.com/watch?v=oSiQJbg2_5A",
+      "pubDate": "2026-12-09T10:00:28.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/oSiQJbg2_5A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "oSiQJbg2_5A"
+    },
+    {
+      "id": "3059d3002f80",
+      "title": "J'ai transformé Claude Code en studio de création vidéo",
+      "description": "🔥 Profitez de jusqu'à 70 % de réduction sur votre abonnement Higgsfield grâce à mon lien 👉 https://higgsfield.ai/ab/gsgdsb Et si Claude Code pouvait devenir un véritable studio de création vidéo ? Dans cette vidéo, je teste Claude Fable 5.2, Higgsfield MCP et HyperFrames pour créer une vidéo promotionnelle en motion design pour UX DataTables v2.0, mon projet open source pour Symfony. Du storyboard au rendu final, découvrez comment un agent IA peut générer des images, des clips vidéo et de la…",
+      "link": "https://www.youtube.com/watch?v=8o9PFLXwADg",
+      "pubDate": "2026-12-09T09:00:01.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/8o9PFLXwADg/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "8o9PFLXwADg"
+    },
+    {
+      "id": "45c00e51a34a",
+      "title": "PHP bascule progressivement vers ZTS : ce que ça change pour FrankenPHP",
+      "description": "Avec la sortie de PHP 8.6 le 19 novembre 2026, les images Docker officielles adoptent par défaut le mode ZTS (Zend Thread Safety). C’est le mode dont a besoin FrankenPHP, le serveur d’applications que nous avons créé et que nous soutenons chez Les-Tilleuls.coop. Le ZTS est désormais presque aussi rapide que le NTS classique, et […] Cet article, PHP bascule progressivement vers ZTS : ce que ça change pour FrankenPHP, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/php-8-6-zts-frankenphp",
+      "pubDate": "2026-12-09T08:10:02.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bdfa9876e4ed",
+      "title": "Laravel : la magie, puis la maîtrise - Jori STEIN - Forum PHP 2026",
+      "description": "Un framework qui forme les juniors et laisse aux seniors toute leur liberté. Plus d'informations sur cette conférence : https://afup.org/talks/5822-laravel-la-magie-puis-la-maitrise-un-framework-qui-forme-les-juniors-et-laisse-aux-seniors-toute-leur-liberte Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage…",
+      "link": "https://www.youtube.com/watch?v=g6CtDF3g_-o",
+      "pubDate": "2026-12-09T06:00:10.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/g6CtDF3g_-o/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "g6CtDF3g_-o"
+    },
+    {
+      "id": "e52bdf46cba0",
+      "title": "#388.src - Bilan Devoxx: Du Code aux Agents : Ce que Devoxx nous dit du futur avec Arnaud Héritier",
+      "description": "\"Le langage devient juste quelque chose d'anecdotique, ça ne l'était pas il y a six mois.\" Le D.E.V. de la semaine est Arnaud Héritier, responsable du comité de programme chez Devoxx France. Dans cet épisode, nous dressons le bilan de l'édition 2026 de Devoxx avec sept mois de recul, pour mieux comprendre ce qui s'est confirmé et ce qui a déjà changé dans notre métier. Entre l'explosion de l'IA générative, l'évolution du rapport aux langages de programmation, les nouveaux enjeux de…",
+      "link": "https://podcasts.audiomeans.fr/ifttd-if-this-then-dev-a6c7a443ffca/388-19d409e54a3c",
+      "pubDate": "2026-12-09T04:00:29.000Z",
+      "source": "IFTTD - If This Then Dev",
+      "sourceUrl": "https://feeds.audiomeans.fr/feed/03d88297-85c1-475f-a491-a6c7a443ffca.xml",
+      "categories": [
+        "Programmation",
+        "IA",
+        "Web"
+      ],
+      "image": "https://static.audiomeans.fr/img/episode/c751b4d6-b2f6-4f26-acfa-613e5ea790bb.jpg",
+      "type": "podcast",
+      "audioUrl": "https://audio.audiomeans.fr/file/eiYNOubrDD/1b1d24ba-a0ee-46b7-8ba2-19d409e54a3c.mp3?_=1796734829",
+      "duration": "01:00:22"
+    },
+    {
+      "id": "3cf3b2580703",
+      "title": "re:Invent 2026: ce que les annonces AWS changent dans la construction de votre plateforme IA",
+      "description": "re:Invent 2026 a apporté 48 nouveautés autour d'Amazon Bedrock AgentCore. À partir d'une architecture de plateforme d'agents IA multi-comptes, cet article montre ce qui change brique par brique, ce qui est disponible en Europe et la direction que prend AWS.",
+      "link": "https://blog.ippon.fr/2026/12/08/re-invent-2026-ce-que-les-annonces-aws-changent-dans-la-construction-de-votre-plateforme-ia/",
+      "pubDate": "2026-12-08T22:20:34.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_j5bgtrj5bgtrj5bg.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "0f5e4172c286",
+      "title": "Ce plugin Hermes Agent transforme vos notes Obsidian 🤯",
+      "description": "Et si votre agent IA pouvait organiser automatiquement toutes vos notes Obsidian ? Découvrez le plugin Obsidian pour Hermes Agent, capable de transformer vos notes brutes en fiches structurées et interconnectées. Documentation technique, veille technologique, idées de projets : découvrez comment exploiter votre base de connaissances avec un agent IA open source. #HermesAgent #Obsidian #IA #AgentIA #OpenSource #Shorts",
+      "link": "https://www.youtube.com/watch?v=MTxV4yzEZhQ",
+      "pubDate": "2026-12-08T22:17:15.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/MTxV4yzEZhQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "MTxV4yzEZhQ"
+    },
+    {
+      "id": "54db9f0252d2",
+      "title": "Comptoir OCTO avec Mélanie DRUCY de Peaksys : Construire une organisation tech qui apprend en permanence",
+      "description": "Comment faire de l'amélioration continue un réflexe quotidien, au-delà du programme de transformation ? Mélanie DRUCY, directrice Learn to Scale chez Peaksys, raconte le parcours : Accelerate, Go to Product, puis le Lean Management à l'échelle de Cdiscount. Paliers, 5C, résultats chiffrés et enseignements.",
+      "link": "https://blog.octo.com/comptoir-octo--construire-une-organisation-tech-qui-apprend-a-progresser-en-permanence",
+      "pubDate": "2026-12-08T16:24:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "7569f72384a5",
       "title": "Sécuriser Symfony à l'ère de l'IA : voir venir l'attaque et filtrer en amont",
       "description": "Info 1. Ne faites confiance à aucune entrée 2. Freiner les bots et protéger les comptes 3. Voir venir l'attaque et filtrer en amont Les deux premières parties ont mis en place des protections dans le code : contrôler ce qui entre, puis freiner les bots et protéger les comptes. Mais une protection que personne ne surveille finit par céder sans bruit, et une bonne partie du code qui tourne chez vous vient de vos dépendances : des paquets Composer et npm, écrits et publiés par d'autres. Cette…",
@@ -396,6 +636,22 @@
         "DevOps"
       ],
       "image": "https://blog.ippon.fr/content/images/2026/12/Gemini_Generated_Image_6jfw8n6jfw8n6jfw.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "441cd5bc1053",
+      "title": "IMPORTANT.",
+      "description": "Et 4 autres réflexes Claude Code qui freinent Opus 5.5 + le prompt pour tout repenser",
+      "link": "https://codecodecoders.substack.com/p/important",
+      "pubDate": "2026-12-04T09:11:50.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!rIu1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F80c2fe6c-fc1a-47ae-a0b8-ffd08b2b1dc0_2912x1632.png",
       "type": "blog"
     },
     {
