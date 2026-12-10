@@ -2,6 +2,136 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "26285d80696b",
+      "title": "Ce plugin Hermes Agent vous relance automatiquement 🤯",
+      "description": "Et si votre agent IA prenait l'initiative de vous contacter ? Découvrez Hyperactive, un plugin open source pour Hermes Agent qui transforme votre agent IA en assistant proactif capable de suivre vos objectifs, de vous envoyer des rappels et de vous relancer automatiquement. Grâce aux tâches planifiées, Hermes Agent peut vérifier l'avancement de vos objectifs et vous contacter sans attendre une nouvelle instruction. Un plugin particulièrement intéressant pour la productivité, l'automatisation et…",
+      "link": "https://www.youtube.com/watch?v=_LDon8QVXZU",
+      "pubDate": "2026-12-10T16:53:52.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/_LDon8QVXZU/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "_LDon8QVXZU"
+    },
+    {
+      "id": "4d423e2e3570",
+      "title": "Que faire face à l’IA ?",
+      "description": "Dans le cadre du lancement de la revue L’Intégrale, je signe ce papier « Que faire de l’IA ? » dans la rubrique Géopolitique de l’IA. Aux côtés notamment de Valentin Goujon et Evgeny Morozov. Et grâce aux précieuses remarques Que faire face à l’IA ? first appeared on Mais où va le Web.",
+      "link": "https://maisouvaleweb.fr/que-faire-face-a-lia/",
+      "pubDate": "2026-12-10T15:24:42.000Z",
+      "source": "Mais où va le Web",
+      "sourceUrl": "https://maisouvaleweb.fr/feed/",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c10ab89c3ec3",
+      "title": "Claude Code : vos prompts brident peut-être votre IA",
+      "description": "Vos agents IA coûtent-ils plus cher à cause de vos propres instructions ? Anthropic révèle comment certaines pratiques de développement peuvent augmenter les coûts, ralentir les agents IA et limiter leurs performances. Dans cette vidéo, nous analysons les expérimentations d'Anthropic sur les *agent harnesses*, ces mécanismes qui encadrent le fonctionnement des agents IA comme Claude Code. Au programme : - Pourquoi trop de règles peuvent brider vos agents IA. - L'impact des fichiers CLAUDE.md et…",
+      "link": "https://www.youtube.com/watch?v=AlTJdXiUxz8",
+      "pubDate": "2026-12-10T13:30:21.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/AlTJdXiUxz8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "AlTJdXiUxz8"
+    },
+    {
+      "id": "997b59c66be8",
+      "title": "MCP : le Far West des specs IA, vu par un mainteneur du SDK Java | Daniel Garnier-Moiroux",
+      "description": "Daniel Garnier-Moiroux travaille dans les équipes Spring chez Broadcom (Spring AI, sécurité) et maintient le SDK Java de MCP. Il explique ce qu’apporte le Model Context Protocol par rapport aux API REST et au function calling, pourquoi la spec évolue si vite, comment OAuth s’y est greffé, la place d’A2A, et l’histoire du SDK Java né dans Spring AI, de Reactor aux virtual threads. Interview enregistrée au Studio Devoxx France, animée par Emmanuel Bernard. Sommaire : 0:00 Intro 1:18 MCP, c’est…",
+      "link": "https://www.youtube.com/watch?v=7rU0lx3zF5o",
+      "pubDate": "2026-12-10T13:14:36.000Z",
+      "source": "Devoxx France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA",
+        "Cloud"
+      ],
+      "image": "https://i.ytimg.com/vi/7rU0lx3zF5o/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "7rU0lx3zF5o"
+    },
+    {
+      "id": "59d230a293ef",
+      "title": "Enclave : lancer Claude Code les yeux fermés",
+      "description": "Les agents IA nous demandent sans cesse la permission d’exécuter des commandes, et relire chacune d’elles finit par coûter plus",
+      "link": "https://blog.zenika.com/2026/12/10/enclave-lancer-claude-code-les-yeux-fermes/",
+      "pubDate": "2026-12-10T09:15:09.000Z",
+      "source": "Zenika",
+      "sourceUrl": "https://blog.zenika.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f642.png",
+      "type": "blog"
+    },
+    {
+      "id": "4902ada264a4",
+      "title": "Hermes Agent peut désormais contrôler Blender 🤯",
+      "description": "Et si votre agent IA pouvait créer et animer des scènes 3D directement dans Blender ? Grâce à son plugin Blender et au protocole MCP, Hermes Agent peut créer des objets 3D, les relier, modifier une scène et animer une caméra à partir d'instructions en langage naturel. Découvrez comment cette intégration fonctionne, ses prérequis techniques et les précautions de sécurité à prendre. 🔗 Hermes Agent : https://github.com/NousResearch/hermes-agent #HermesAgent #Blender #IA #MCP #AgentIA #OpenSource…",
+      "link": "https://www.youtube.com/watch?v=PuT9x_RKLOI",
+      "pubDate": "2026-12-10T08:00:22.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/PuT9x_RKLOI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "PuT9x_RKLOI"
+    },
+    {
+      "id": "8051c8e92042",
+      "title": "Lightning-talks - Equipe AFUP - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5853-lightning-talks Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=7lRhhWH9twI",
+      "pubDate": "2026-12-10T06:00:24.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/7lRhhWH9twI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "7lRhhWH9twI"
+    },
+    {
+      "id": "217214059173",
+      "title": "S'amuser avec un ESP32, une imprimante 3D et quelques tokens",
+      "description": "Un objet inutile, donc par définition indispensable.",
+      "link": "https://www.damyr.fr/p/samuser-avec-un-esp32-une-imprimante-3d-et-quelques-tokens/",
+      "pubDate": "2026-12-09T20:23:21.000Z",
+      "source": "Damyr",
+      "sourceUrl": "https://www.damyr.fr/posts/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud"
+      ],
+      "image": "https://www.damyr.fr/posts/img/esp32-tracking-openrouter/resultat-final_hu_a49bc3fd0df60ccf.webp",
+      "type": "blog"
+    },
+    {
       "id": "3e591cf3c3fa",
       "title": "Des IAs et des briques - Meetup Gen AI Nantes #24",
       "description": "Rémi revient sur ce qu'il a appris cette année, avec son projet LEGO en fil rouge. Parmi ses enseignements : le fine-tuning, la modélisation 3D, les réflexions produit, et la course effrénée des modèles, qui rattrapent ce qu'on développe sur mesure. Intervenant : Rémi Wetteren https://www.linkedin.com/in/wetterenremi/ Pour vous inscrire aux prochaines sessions du meetup Gen AI Nantes, c'est par ici : https://www.meetup.com/fr-FR/generative-ai-nantes/?eventOrigin=event_home_page",
@@ -192,6 +322,36 @@
       "duration": "01:00:22"
     },
     {
+      "id": "020aa5bcbecd",
+      "title": "Vingt-cinq scénarios, zéro écriture perdue : le bilan du chantier haute disponibilité de Maintenant sur OpenSVC",
+      "description": "Début octobre, l’article sur le premier banc haute disponibilité de Maintenant se terminait par cinq choses à faire : écrire le mode SQLite sur volume répliqué, prouver que rien n’est écrit hors du volume de service, finir les pannes partielles, montrer que les résultats se reproduisent, et écrire un guide d’exploitation que quelqu’un d’autre que moi puisse suivre. Deux mois plus tard, le mode SQLite sur DRBD est écrit et mesuré. Les deux modes qui portent des données, sqlite/drbd et…",
+      "link": "https://kolapsis.com/blog/maintenant-ha-opensvc-bilan/",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "source": "Kolapsis (Benjamin Touchard)",
+      "sourceUrl": "https://kolapsis.com/index.xml",
+      "categories": [
+        "Programmation",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0d4e8637c607",
+      "title": "Et si l'IA nous obligeait à repenser nos organisations ?",
+      "description": "Dans ma dernière publication, je parlais du binôme PO/développeur comme réponse à l’accélération apportée par l’IA. En y réfléchissant, je crois que la taille des équipes n’est que la partie visible du problème.",
+      "link": "https://www.jdecool.fr/blog/2026/12/09/et-si-l-ia-nous-obligeait-a-repenser-nos-organisations.html",
+      "pubDate": "2026-12-08T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "3cf3b2580703",
       "title": "re:Invent 2026: ce que les annonces AWS changent dans la construction de votre plateforme IA",
       "description": "re:Invent 2026 a apporté 48 nouveautés autour d'Amazon Bedrock AgentCore. À partir d'une architecture de plateforme d'agents IA multi-comptes, cet article montre ce qui change brique par brique, ce qui est disponible en Europe et la direction que prend AWS.",
@@ -331,6 +491,22 @@
         "Cloud"
       ],
       "image": "https://www.microlinux.fr/img/rustdesk-logo.png",
+      "type": "blog"
+    },
+    {
+      "id": "d040755fdd7a",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 7 : agents (1/2)",
+      "description": "Never send a human to do a machine's job. ©Agent Smith",
+      "link": "https://philippart-s.github.io/blog/2026-12-08-java-and-ai-part7/",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
       "type": "blog"
     },
     {

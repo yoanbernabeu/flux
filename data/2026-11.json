@@ -2231,6 +2231,23 @@
       "type": "blog"
     },
     {
+      "id": "8192e09c7508",
+      "title": "Claude Code sur un projet Symfony : le guide de prise en main pour votre équipe",
+      "description": "Claude Code est l’agent de code d’Anthropic. Depuis l’application de bureau, un IDE ou le terminal, il lit le dépôt, modifie des fichiers, lance des commandes et vérifie son travail en exécutant vos tests. La documentation officielle explique très bien comment l’installer et le configurer. Cet article raconte autre chose : ce que nous avons […] Cet article, Claude Code sur un projet Symfony : le guide de prise en main pour votre équipe, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/claude-code-symfony-prise-en-main",
+      "pubDate": "2026-11-10T14:00:44.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "1966fa7ced3c",
       "title": "CSS responsive : de la jungle à la boîte à outils, interview de Theo Gianella",
       "description": "Théo Gianella, développeur front-end chez Zenika, transforme la jungle du CSS en boîte à outils : responsive et mobile first, Flexbox et Grid, unités relatives et clamp, container queries, scroll state et Baseline pour le support des navigateurs. Il raconte aussi sa reconversion, de la recherche en littérature française au développement web. Interview enregistrée à Devoxx France 2026 par le Studio Devoxx France, animée par Emmanuel Bernard. 0:00 Intro 1:03 Responsive : combien sur 10 ? 3:35…",
