@@ -2,6 +2,139 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "2187dda2b4a6",
+      "title": "This Week in AI: Progress and Its Trade-Offs",
+      "description": "Leading AI labs are reconsidering the pace of model development even as businesses find more ways to put AI to work. Emerging cryptographic risks are prompting organizations to reconsider security practices, while advances in robotics are exposing dependencies on foreign hardware suppliers. In the latest episode of This Week in AI, we examined how organizations […]",
+      "link": "https://www.oreilly.com/radar/this-week-in-ai-progress-and-its-trade-offs/",
+      "pubDate": "2026-12-11T16:54:54.000Z",
+      "source": "O'Reilly Radar — AI/ML",
+      "sourceUrl": "https://www.oreilly.com/radar/topics/ai-ml/feed/index.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5d0aba6c56ac",
+      "title": "Symfony UX 3.9.0 and 2.36.4 released",
+      "description": "Symfony UX 3.9.0 and 2.36.4 are out. Most of the work went into two areas: hardening the packages that answer HTTP requests, and the UX Toolkit, which gets two new kits. Symfony UX 2.36.4 only ships the hardening fixes. Hardening Across the Packages…",
+      "link": "https://symfony.com/blog/symfony-ux-3-9-0-and-2-36-4-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-11T11:14:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://github.com/nicolas-grekas.png",
+      "type": "blog"
+    },
+    {
+      "id": "fb3cbca66bd3",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson. According to…",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "pubDate": "2026-12-11T08:30:19.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "824929e16028",
+      "title": "The PHP Podcast 2026.12.10",
+      "description": "🎙️ PHP Podcast - December 10, 2026 Hosts: Joe Ferguson & Holly Schilling, with guest Steve Grunwell The fake Ben Ramsey joins the show. Layoffs, the job market, and the AI line in the sand. Plus IIS vulnerabilities nobody's talking about, open CFPs, and a stage name you won't forget: Popcorn for Din...",
+      "link": "https://phparch.com/podcast/the-php-podcast/episode/the-php-podcast-20261210",
+      "pubDate": "2026-12-11T00:26:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f396aad8ad93",
+      "title": "PHP Devroom at FOSDEM for the First Time Since 2019",
+      "description": "It's been a while since there has been a dedicated devroom for PHP at FOSDEM, so we're very glad to be back! Given the events of 2026, and with open source security in the spotlight more than ever, we decided to build a schedule around this theme and invite expert speakers to share knowledge and connect with the community. The event details for the PHP devroom are: Date: Sunday, January 31, 2027 Time: 9:00 am - 12:45 pm Location: ULB Solbosch Campus, Av. F. D. Roosevelt 50, 1050 Brussels,…",
+      "link": "https://thephp.foundation/blog/2026/12/11/php-devroom-at-fosdem-2027/",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "The PHP Foundation",
+      "sourceUrl": "https://thephp.foundation/atom.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "97b2f7d623d7",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "description": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation. Tags:…",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "pubDate": "2026-12-10T23:29:13.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4aec34f217c0",
+      "title": "sqlite-utils 4.3",
+      "description": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change…",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "pubDate": "2026-12-10T23:17:18.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1f1d6da41041",
+      "title": "The life of one request inside vLLM",
+      "description": "..explained with production tips.",
+      "link": "https://blog.dailydoseofds.com/p/the-life-of-one-request-inside-vllm",
+      "pubDate": "2026-12-10T21:32:48.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!y1GD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F97853a52-2f9b-4820-a94f-47a0945b4d14_948x947.webp",
+      "type": "blog"
+    },
+    {
+      "id": "bd8a4744d8fd",
+      "title": "Changelog Podcast: Ahmad Nassri on Securing Software in the Age of AI Agents",
+      "description": "Socket CTO Ahmad Nassri recently joined Adam Stacoviak on The Changelog podcast for a wide-ranging discussion about the evolution of package registries, the changing nature of supply chain attacks, and what happens when developers delegate dependency decisions to AI agents. Drawing on his experience as the former CTO of npm, Ahmad explores the challenges of securing public package registries while preserving the openness that has made these ecosystems so successful. He also discusses how…",
+      "link": "https://socket.dev/blog/changelog-ai-agents?utm_medium=feed",
+      "pubDate": "2026-12-10T18:02:04.441Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "e3f64cbe38e8",
       "title": "Beyond the Book: An Illustrated Guide to AI Agents",
       "description": "Maarten Grootendorst and Jay Alammar’s collaboration began with a conversation about an open source tool and led to two books, including An Illustrated Guide to AI Agents. In this episode of Beyond the Book, they talk with host Vicki Reyzelman about how context and memory supply information beyond a model’s training and why they like […]",

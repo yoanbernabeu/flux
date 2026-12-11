@@ -2,6 +2,106 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "be66e37ac7f3",
+      "title": "Claude Duet expliqué : la nouvelle génération d'assistants IA",
+      "description": "Découvrez Claude Duet, le nouvel assistant IA proactif d'Anthropic qui change notre manière d'interagir avec l'intelligence artificielle. Contrairement aux assistants traditionnels, Claude Duet peut anticiper vos besoins, travailler en arrière-plan et prendre des initiatives sans attendre systématiquement vos prompts. Dans cette vidéo, nous découvrons son fonctionnement, ses cas d'utilisation, ses limites et ce qui le distingue des autres agents IA autonomes. Au programme : - Qu'est-ce que…",
+      "link": "https://www.youtube.com/watch?v=sg5d4hYqXEk",
+      "pubDate": "2026-12-11T19:39:17.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/sg5d4hYqXEk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "sg5d4hYqXEk"
+    },
+    {
+      "id": "2fb0a4a6f9f1",
+      "title": "Claude Code : Vous payez 89 % de plus pour RIEN 🤡",
+      "description": "Vos agents IA pourraient vous coûter 89 % plus cher sans améliorer leurs performances ! 🤯 Dans une expérimentation, Anthropic montre que la vérification systématique des actions d'un agent IA par un second agent peut considérablement augmenter les coûts, sans gain de précision mesurable. Découvrez pourquoi trop de contrôles peuvent pénaliser vos agents IA, multiplier les appels aux LLM et augmenter inutilement votre consommation de tokens. #ClaudeCode #Anthropic #AgentIA #LLM #Développement…",
+      "link": "https://www.youtube.com/watch?v=B6Tk1dJ2nKg",
+      "pubDate": "2026-12-11T18:35:23.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/B6Tk1dJ2nKg/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "B6Tk1dJ2nKg"
+    },
+    {
+      "id": "4da66ff4a790",
+      "title": "Maximiser votre productivité en rendant votre clavier 2.0 ergonomique",
+      "description": "Des poignets qui tirent, des doigts qui jonglent entre Ctrl, Alt et Shift, des accolades et crochets planqués au pire endroit : et si le problème, c'était votre clavier ? ⌨️ On passe 8h par jour dessus. On optimise son IDE, son terminal, ses dotfiles, mais on garde une disposition héritée des machines à écrire, pensée pour des contraintes mécaniques qui n'existent plus… Cette conférence Devoxx France d’Alexandre Navarro (Tech Lead chez BNP Paribas) explique comment reprendre la main : histoire…",
+      "link": "https://www.youtube.com/watch?v=P9WhYviqSvM",
+      "pubDate": "2026-12-11T08:48:24.000Z",
+      "source": "Devoxx France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA",
+        "Cloud"
+      ],
+      "image": "https://i.ytimg.com/vi/P9WhYviqSvM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "P9WhYviqSvM"
+    },
+    {
+      "id": "3dad37a651d8",
+      "title": "Souveraineté numérique à l'ère de l'IA - Quentin ADAM - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5842-souverainete-numerique-a-l-ere-de-l-ia Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=GexpxOb24qc",
+      "pubDate": "2026-12-11T06:01:37.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/GexpxOb24qc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "GexpxOb24qc"
+    },
+    {
+      "id": "07e4df02797e",
+      "title": "L'énergie, de la thermodynamique à la physique quantique - Marc LACHIÈZE-REY - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5861-l-energie-de-la-thermodynamique-a-la-physique-quantique Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=R7w6SRYcHAQ",
+      "pubDate": "2026-12-11T06:00:19.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/R7w6SRYcHAQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "R7w6SRYcHAQ"
+    },
+    {
+      "id": "fcb0c123efb0",
+      "title": "Agents IA : les équipes de dev ont adopté l'outil, pas encore le métier",
+      "description": "La moitié des équipes de dev voient la relecture ralentir depuis l'arrivée de l'IA. Un test gratuit de maturité IA et une étude publique, mise à jour au fil des réponses, confirment ce que je voyais sur le terrain.",
+      "link": "https://yoandev.co/equipes-dev-agents-ia-etude",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
       "id": "26285d80696b",
       "title": "Ce plugin Hermes Agent vous relance automatiquement 🤯",
       "description": "Et si votre agent IA prenait l'initiative de vous contacter ? Découvrez Hyperactive, un plugin open source pour Hermes Agent qui transforme votre agent IA en assistant proactif capable de suivre vos objectifs, de vous envoyer des rappels et de vous relancer automatiquement. Grâce aux tâches planifiées, Hermes Agent peut vérifier l'avancement de vos objectifs et vous contacter sans attendre une nouvelle instruction. Un plugin particulièrement intéressant pour la productivité, l'automatisation et…",
