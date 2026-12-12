@@ -2,6 +2,118 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "9aa712bd106b",
+      "title": "GPT-6.3 Astra : OpenAI a-t-il enfin corrigé le tir ?",
+      "description": "Découvrez GPT-6.3 Astra, le nouveau modèle d'intelligence artificielle d'OpenAI. Entre performances en programmation agentique, réduction des coûts, quotas d'utilisation multipliés par trois et compréhension native de l'audio et de la vidéo, OpenAI entend renforcer sa position face à Anthropic et Google. Dans cette vidéo, nous analysons les nouveautés de GPT-6.3 Astra, ses benchmarks et les premiers retours des utilisateurs. Au programme : - Les nouveautés de GPT-6.3 Astra. - La compréhension…",
+      "link": "https://www.youtube.com/watch?v=b70-q54zA-A",
+      "pubDate": "2026-12-12T16:12:52.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/b70-q54zA-A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "b70-q54zA-A"
+    },
+    {
+      "id": "ca3f7b8f06cc",
+      "title": "5 fonctionnalités de Claude que tu devrais utiliser.",
+      "description": "Tu utilises Claude comme un simple chatbot ? Tu passes peut-être à côté de ses fonctionnalités les plus puissantes ! Découvre 5 fonctionnalités pour transformer Claude AI en véritable assistant personnel : - Les projets pour conserver ton contexte. - Les connecteurs pour intégrer tes applications. - Les Skills pour automatiser tes méthodes de travail. - Les tâches planifiées pour gagner du temps. - Les artefacts pour créer des applications interactives. Exploite pleinement le potentiel de…",
+      "link": "https://www.youtube.com/watch?v=vyuc28hCa1Q",
+      "pubDate": "2026-12-12T14:59:02.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/vyuc28hCa1Q/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "vyuc28hCa1Q"
+    },
+    {
+      "id": "c3a445e24243",
+      "title": "Apprendre Rust en français – Épisode 2 : variables, types, const et mut",
+      "description": "Épisode 2 de la série « Apprendre Rust en français » 🦀 Au programme : déclarer une variable avec let, les types entiers (i8, i32, u32…) et leurs limites, les constantes avec const, la mutabilité avec mut, et le shadowing. On lit aussi les warnings du compilateur, qui sont vos meilleurs amis. 📚 La doc officielle : https://doc.rust-lang.org/book/ch03-02-data-types.html ▶️ Épisode 1 : https://youtu.be/RJyX4He4Hq8 💼 Besoin d'un site, d'une appli web ou d'un outil métier sur mesure ? Je développe…",
+      "link": "https://www.youtube.com/watch?v=5ytl8KhWRYc",
+      "pubDate": "2026-12-12T14:36:47.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/5ytl8KhWRYc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "5ytl8KhWRYc"
+    },
+    {
+      "id": "39df8c6cb0b0",
+      "title": "Google vient de révolutionner la retouche d'images (Nano Banana 3)",
+      "description": "Google veut révolutionner la retouche d'images avec Nano Banana 3 ! 🍌 Son intelligence artificielle permet de décomposer une image en calques modifiables, de déplacer ou supprimer des objets, de reconstruire les parties cachées et de générer des éléments vectoriels éditables. Une nouvelle approche de la création graphique qui pourrait bouleverser les logiciels de retouche traditionnels. Photoshop a-t-il du souci à se faire ? 🔔 Abonnez-vous pour suivre toute l'actualité de l'intelligence…",
+      "link": "https://www.youtube.com/watch?v=iI_HH_li_aI",
+      "pubDate": "2026-12-12T11:00:14.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/iI_HH_li_aI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "iI_HH_li_aI"
+    },
+    {
+      "id": "4ed28a3007e1",
+      "title": "Anthropic ralentit le développement de sa prochaine IA !",
+      "description": "🚨 Anthropic ralentit le développement de sa prochaine intelligence artificielle ! L'entreprise derrière Claude a révélé l'existence de Model 7, un modèle interne dont les capacités soulèvent de nouvelles questions de sécurité. Pourquoi Anthropic décide-t-elle de ralentir alors que la compétition avec OpenAI et Google s'accélère ? Découvrez en moins d'une minute les enjeux de cette annonce et ses implications pour l'avenir de l'intelligence artificielle. 🔔 Abonnez-vous pour suivre toute…",
+      "link": "https://www.youtube.com/watch?v=cREInzuXqQo",
+      "pubDate": "2026-12-12T08:00:34.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/cREInzuXqQo/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "cREInzuXqQo"
+    },
+    {
+      "id": "141d5c28b784",
+      "title": "Ce que coûte vraiment `return new Response()` - Mathias ARLAUD -Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5768-ce-que-coute-vraiment-return-new-response Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=RO92zS8PU5A",
+      "pubDate": "2026-12-12T06:00:03.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/RO92zS8PU5A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "RO92zS8PU5A"
+    },
+    {
+      "id": "b976ea6470c3",
+      "title": "GPT-6.3 Astra est sorti : une IA qui travaille 24H toute seule ! 🤯",
+      "description": "🚀 OpenAI dévoile GPT-6.3 Astra, son nouveau modèle d'intelligence artificielle capable de travailler jusqu'à 24 heures sur une seule tâche grâce au mode Persistent. Découvrez en moins d'une minute les principales nouveautés : - Compréhension native de l'audio et des vidéos. - Mode Persistent dans Codex et l'API. - Performances et coûts face à Claude Fable 5.2. - Limites d'utilisation triplées. GPT-6.3 Astra peut-il reprendre l'avantage sur Claude et Gemini ? Abonnez-vous pour suivre toute…",
+      "link": "https://www.youtube.com/watch?v=iP4BL3lVhLs",
+      "pubDate": "2026-12-11T22:07:13.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/iP4BL3lVhLs/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "iP4BL3lVhLs"
+    },
+    {
       "id": "be66e37ac7f3",
       "title": "Claude Duet expliqué : la nouvelle génération d'assistants IA",
       "description": "Découvrez Claude Duet, le nouvel assistant IA proactif d'Anthropic qui change notre manière d'interagir avec l'intelligence artificielle. Contrairement aux assistants traditionnels, Claude Duet peut anticiper vos besoins, travailler en arrière-plan et prendre des initiatives sans attendre systématiquement vos prompts. Dans cette vidéo, nous découvrons son fonctionnement, ses cas d'utilisation, ses limites et ce qui le distingue des autres agents IA autonomes. Au programme : - Qu'est-ce que…",

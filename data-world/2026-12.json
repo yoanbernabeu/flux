@@ -2,6 +2,80 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "921bd3f501f1",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "description": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a…",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "pubDate": "2026-12-11T23:52:35.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "83c369d100e6",
+      "title": "4 Stages of Training LLMs from Scratch",
+      "description": "...explained with visuals.",
+      "link": "https://blog.dailydoseofds.com/p/4-stages-of-training-llms-from-scratch-f5e",
+      "pubDate": "2026-12-11T23:30:11.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!FbV5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd8885270-21fe-4b46-b8ac-e330ab8b7271_1600x1600.png",
+      "type": "blog"
+    },
+    {
+      "id": "ba4a52074ba0",
+      "title": "GPT-6.3 Astra",
+      "description": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude…",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "pubDate": "2026-12-11T22:30:41.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "8f068aa8937f",
+      "title": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+      "description": "Malicious code was added to version 0.18.1 of the zotero-mcp-server package on PyPI, via developer compromise of their GitHub repository and release workflow. Zotero is a free, open source academic reference manager that helps you collect, organize, annotate, and cite research sources in one place. zotero-mcp-server , a community package with over 10,000 downloads per week, is designed to connect AI assistants to a user’s Zotero research library. Version 0.18.1 shipped with a concealed…",
+      "link": "https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed",
+      "pubDate": "2026-12-11T22:14:47.608Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/6a37caeb5684adb3df00f7233fcac8fbef08dccf-574x581.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "ceabf40805ab",
+      "title": "datasette-graphql 3.2a0",
+      "description": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video. Tags: datasette, graphql",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "pubDate": "2026-12-11T21:16:05.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "2187dda2b4a6",
       "title": "This Week in AI: Progress and Its Trade-Offs",
       "description": "Leading AI labs are reconsidering the pace of model development even as businesses find more ways to put AI to work. Emerging cryptographic risks are prompting organizations to reconsider security practices, while advances in robotics are exposing dependencies on foreign hardware suppliers. In the latest episode of This Week in AI, we examined how organizations […]",
