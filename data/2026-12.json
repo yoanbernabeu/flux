@@ -2,6 +2,104 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "ee481bd8ae82",
+      "title": "Docker vs Machine virtuelle : quelle est la vraie différence ? 🐳",
+      "description": "Pourquoi Docker est-il plus léger et plus rapide à démarrer qu'une machine virtuelle ? Contrairement aux machines virtuelles, qui disposent chacune de leur propre système d'exploitation, les conteneurs Docker partagent le noyau du système qui les héberge. Résultat : moins de ressources consommées, un démarrage plus rapide et davantage d'applications sur un même serveur. Découvrez la différence entre conteneurisation et virtualisation en moins d'une minute ! #Docker #DevOps #Programmation #Linux…",
+      "link": "https://www.youtube.com/watch?v=-Ao1buWWqq0",
+      "pubDate": "2026-12-13T17:00:39.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/-Ao1buWWqq0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "-Ao1buWWqq0"
+    },
+    {
+      "id": "9fc114d76b9d",
+      "title": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "description": "Une issue GitHub en entrée, une release en sortie. Entre les deux, une squad d'agents Claude écrit la spec, les tests, le code, se relit, et vient me demander mon avis quand une décision me revient. Dans cette vidéo, j'installe Agentic Squad, un kit open source (MIT) pour monter sa propre software factory agentique. Les agents tournent dans Orca en mode headless sur un VPS, GitHub est le seul outil, et c'est une skill Claude Code qui guide toute l'installation : il suffit de lui dire « install…",
+      "link": "https://www.youtube.com/watch?v=sp7LZNp_Mak",
+      "pubDate": "2026-12-13T17:00:21.000Z",
+      "source": "YoanDev (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCRlsJWh1XwmNGxZPFgJ0Zlw",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/sp7LZNp_Mak/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "sp7LZNp_Mak"
+    },
+    {
+      "id": "da23aa6131c6",
+      "title": "L'humanité a-t-elle les moyens de s'offrir l'IA ?",
+      "description": "En novembre 2025, je présentais, dans le cadre de la conférence School of Product d’OCTO, un talk intitulé L’humanité a-t-elle les moyens de s’offrir l’IA ?. Alors que le sujet devient de plus en plus discuté (est-ce la faute des canicules multiples du printemps et de l’été 2026 ? Non, soyons lucides, tout le monde a préféré oublier), la vidéo continue de tourner et j’ai pu rejouer des variantes de cette présentation à de multiples reprises, devant des grands clients (merci à la SNCF, AXA, la…",
+      "link": "https://standblog.org/blog/post/2026/12/13/L-humanite-a-t-elle-les-moyens-de-s-offrir-l-IA",
+      "pubDate": "2026-12-13T09:22:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": "https://standblog.org/dc-blog/public/2026/.Tristan_sur_sce_ne_a__la_SoPO_m.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "28b59c2af53e",
+      "title": "Comment créer un SaaS avec Claude en 5 prompts 🤯",
+      "description": "Comment utiliser Claude AI et Claude Code pour lancer un micro-SaaS ? Découvrez cinq prompts pour trouver une idée de business, valider votre marché, définir votre MVP, développer un prototype et préparer votre lancement grâce à l'intelligence artificielle. Une méthode pour les développeurs, entrepreneurs et créateurs qui souhaitent accélérer le développement de leur prochain SaaS. #Claude #ClaudeCode #SaaS #IA #MicroSaaS #Shorts",
+      "link": "https://www.youtube.com/watch?v=7uQT8coAs1Y",
+      "pubDate": "2026-12-13T09:00:00.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/7uQT8coAs1Y/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "7uQT8coAs1Y"
+    },
+    {
+      "id": "d7edd34722c0",
+      "title": "Le runtime PHP dont je rêve - Nicolas GREKAS - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5851-le-runtime-php-dont-je-reve Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=O5-AJ3joR6A",
+      "pubDate": "2026-12-13T06:00:25.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/O5-AJ3joR6A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "O5-AJ3joR6A"
+    },
+    {
+      "id": "2c595b7aeb9d",
+      "title": "Software factory IA : une squad de bots Orca code une feature de A à Z",
+      "description": "Une issue GitHub en entrée, une release en sortie. Entre les deux, dix bots Claude orchestrés par Orca écrivent la spec, les tests et le code, se relisent et livrent, et s'arrêtent quand une décision revient à un humain. Présentation d'Agentic Squad, un kit open source, et mise en place pas à pas.",
+      "link": "https://yoandev.co/agentic-squad-software-factory-ia",
+      "pubDate": "2026-12-13T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/agentic-squad-software-factory-ia.webp",
+      "type": "blog"
+    },
+    {
       "id": "9aa712bd106b",
       "title": "GPT-6.3 Astra : OpenAI a-t-il enfin corrigé le tir ?",
       "description": "Découvrez GPT-6.3 Astra, le nouveau modèle d'intelligence artificielle d'OpenAI. Entre performances en programmation agentique, réduction des coûts, quotas d'utilisation multipliés par trois et compréhension native de l'audio et de la vidéo, OpenAI entend renforcer sa position face à Anthropic et Google. Dans cette vidéo, nous analysons les nouveautés de GPT-6.3 Astra, ses benchmarks et les premiers retours des utilisateurs. Au programme : - Les nouveautés de GPT-6.3 Astra. - La compréhension…",
@@ -211,6 +309,22 @@
         "IA"
       ],
       "image": "https://yoandev.co/img/equipes-dev-agents-ia-etude.webp",
+      "type": "blog"
+    },
+    {
+      "id": "0e9d1f35b84a",
+      "title": "☕️ Java à l'ère de l'IA 🤖 - partie 8 : agents (2/2)",
+      "description": "Choice. The problem is choice. ©Neo",
+      "link": "https://philippart-s.github.io/blog/2026-12-11-java-and-ai-part8/",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "source": "Ourson's Blog (Stéphane Philippart)",
+      "sourceUrl": "https://philippart-s.github.io/blog/rss.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "IA"
+      ],
+      "image": null,
       "type": "blog"
     },
     {

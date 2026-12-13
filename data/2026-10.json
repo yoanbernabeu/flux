@@ -2864,6 +2864,22 @@
       "type": "blog"
     },
     {
+      "id": "ddf68461161b",
+      "title": "Bidouiller le compilateur Go pour convertir efficacement les IPv4 en IPv6",
+      "description": "expose une méthode qui renvoie l'adresse IPv4 contenue dans une (). À partir de ou de , elle renvoie . Il n'existe pas de méthode ou pour l'opération inverse. Une telle méthode est triviale à écrire, mais les mainteneurs de Go l'ont au motif que les utilisateurs devraient écrire et laisser le compilateur l'optimiser. Aujourd'hui, cette construction est huit fois plus lente qu'une méthode native. Comment apprendre au compilateur à l'optimiser ?netip.AddrUnmap()adresse IPv6 représentant une…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-go-netip-addrto6#source=RSS",
+      "pubDate": "2026-10-04T13:27:25.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "2f3d9ae4c3ad",
       "title": "Ton LLM te noie sous l'info ? 4 formats pour alléger ta charge mentale (testés sur un vrai sujet)",
       "description": "Les explications des LLM sont souvent longues, denses et épuisantes à lire. En partant d'une idée d'Andrej Karpathy, j'ai testé quatre formats pour réduire la charge mentale : texte contraint, schéma, page interactive et vidéo. Sujet du test : comment fonctionne un harnais comme Claude Code ou OpenCode.",
@@ -2899,6 +2915,22 @@
       "title": "Tunnels HTTP auto-hébergés avec SSH et nginx",
       "description": "Un ami veut relire votre article de blog en cours de rédaction, mais sa prévisualisation ne tourne que sur . peuvent aider. Certains sont des services commerciaux, comme ou . D’autres peuvent être auto-hébergés, mais exigent un client dédié, comme ou . D’autres encore se contentent d’un simple client SSH, mais reposent sur un serveur SSH spécifique, comme . Voyons comment mettre en place une solution auto-hébergée avec juste et !localhost:8080Plusieurs outilsngrokCloudflare Quick…",
       "link": "https://vincent.bernat.ch/fr/blog/2026-http-over-ssh",
+      "pubDate": "2026-10-03T07:23:12.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "10b6ce55d52c",
+      "title": "Tunnels HTTP auto-hébergés avec SSH et nginx",
+      "description": "Un ami veut relire votre article de blog en cours de rédaction, mais sa prévisualisation ne tourne que sur . peuvent aider. Certains sont des services commerciaux, comme ou . D'autres peuvent être auto-hébergés, mais exigent un client dédié, comme ou . D'autres encore se contentent d'un simple client SSH, mais reposent sur un serveur SSH spécifique, comme . Voyons comment mettre en place une solution auto-hébergée avec juste et !localhost:8080Plusieurs outilsngrokCloudflare Quick…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-http-over-ssh#source=RSS",
       "pubDate": "2026-10-03T07:23:12.000Z",
       "source": "Vincent Bernat",
       "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",

@@ -230,6 +230,22 @@
       "type": "blog"
     },
     {
+      "id": "08bf90ed2e40",
+      "title": "Couper les lignes sur le web avec des caractères invisibles",
+      "description": "Il est difficile d'obtenir une bonne typographie sur le web. Comparés à des moteurs tels que ou , les navigateurs ne disposent toujours pas d'un bon algorithme pour couper les lignes. La directive CSS tente d'améliorer la situation, mais elle n'est toujours et . de l' existent en JavaScript, mais elles provoquent un retard de l'affichage ou un changement intempestif de la mise en page. Ma solution consiste à insérer des césures conditionnelles et des espaces insécables à des endroits…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-web-typographie#source=RSS",
+      "pubDate": "2026-11-26T13:19:12.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": "https://media-bernat-ch.b-cdn.net/images/line-break.d49ca37918fa61.svg#firefox",
+      "type": "blog"
+    },
+    {
       "id": "63067913e21d",
       "title": "Comment automatiser les tests d'un jeu vidéo avec Playwright ?",
       "description": "Découvrez comment utiliser Playwright pour automatiser les tests d'un jeu vidéo dans le navigateur : déplacements, interactions, clavier et détection des erreurs JavaScript.",
@@ -2362,6 +2378,22 @@
       "type": "blog"
     },
     {
+      "id": "a8fc602b0d28",
+      "title": "Évolution des performances de la table de routage sous Linux",
+      "description": "Dans des articles précédents, j'ai expliqué comment le noyau Linux gérait les tables de routage et . J'ai suivi l'évolution des performances de recherche , avec l'impact des , ainsi qu'. Cet article met à jour ces chiffres jusqu'à Linux 7.3 et expose les responsables de chaque régression ! 🕵️‍♂️IPv4IPv6entre Linux 2.6.32 et 4.16 pour IPv4mitigations contre Meltdown et Spectreentre Linux 2.6.39 et 4.18 pour IPv6 J'ai mesuré les performances sur un , un loué à tournant à 2,4 GHz sans le mode…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-linux-performance-ipv4-ipv6-table-routage#source=RSS",
+      "pubDate": "2026-11-09T20:07:32.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": "https://media-bernat-ch.b-cdn.net/images/linux/ipv6-radix-perf-2026.b057a30dbcf68e.svg",
+      "type": "blog"
+    },
+    {
       "id": "adf74a2081f4",
       "title": "Jane 8: modern PHP models, Symfony HttpClient and lazy API calls",
       "description": "Jane 7.14 shipped on September 1st. Exactly one month later, we tagged 8.0.0: a major version, with breaking changes we chose one by one. A major version of a code generator is a strange beast: it changes the code it writes, and therefore the code you write. We did not take that lightly. Jane generated PSR-18 clients with HTTPlug plugins and getter/setter models for years, and they worked. They also stacked three abstraction layers over an HTTP transport, hid the real shape of your data behind…",
@@ -2665,6 +2697,22 @@
       "title": "GeoDNS programmable : migration d'AWS vers Bunny",
       "description": "Pour optimiser les performances de ce blog, je m'appuyais sur pour servir les ressources statiques et sur pour un DNS géolocalisé qui dirige les lecteurs vers le serveur le plus proche. Mais Route 53 coûte cher : , auxquels s'ajoute nécessaire à la signature des zones avec DNSSEC. Quand j'ai découvert que Bunny DNS est jusqu'à 500 domaines et propose des réponses programmables, j'ai sauté sur l'occasion! En prime, c'est une entreprise européenne, installée en Slovénie.Amazon CloudFrontRoute…",
       "link": "https://vincent.bernat.ch/fr/blog/2026-bunny-geodns",
+      "pubDate": "2026-11-06T13:29:34.000Z",
+      "source": "Vincent Bernat",
+      "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",
+      "categories": [
+        "DevOps",
+        "Programmation",
+        "Cybersécurité"
+      ],
+      "image": "https://media-bernat-ch.b-cdn.net/images/bunny-dns-map.05f55a00ae040e.svg",
+      "type": "blog"
+    },
+    {
+      "id": "7d4ad7a804ad",
+      "title": "GeoDNS programmable : migration d'AWS vers Bunny",
+      "description": "Pour optimiser les performances de ce blog, je m'appuyais sur pour servir les ressources statiques et sur pour un DNS géolocalisé qui dirige les lecteurs vers le serveur le plus proche. Mais Route 53 coûte cher : , auxquels s'ajoute nécessaire à la signature des zones avec DNSSEC. Quand j'ai découvert que Bunny DNS est jusqu'à 500 domaines et propose des réponses programmables, j'ai sauté sur l'occasion ! En prime, c'est une entreprise européenne, installée en Slovénie.Amazon CloudFrontRoute…",
+      "link": "https://vincent.bernat.ch/fr/blog/2026-bunny-geodns#source=RSS",
       "pubDate": "2026-11-06T13:29:34.000Z",
       "source": "Vincent Bernat",
       "sourceUrl": "https://vincent.bernat.ch/fr/blog/atom.xml",

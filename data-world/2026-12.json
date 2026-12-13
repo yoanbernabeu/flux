@@ -2,6 +2,51 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "cf0707c2e14a",
+      "title": "A Week of Symfony #1041 (December 7–13, 2026)",
+      "description": "This week, Symfony 7.4.26, 8.1.14, and 8.2.1 maintenance versions were released, along with Symfony UX 3.9.0 and 2.36.4. We also announced the results and winners of the Symfony AI & MCP Hackathon. Meanwhile, the upcoming Symfony 8.3 version added a csrf_input_field()…",
+      "link": "https://symfony.com/blog/a-week-of-symfony-1041-december-7-13-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-13T08:10:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "809d5ea15c65",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "description": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full…",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "pubDate": "2026-12-12T23:54:53.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4c67cf659ca7",
+      "title": "datasette-auth-atproto 0.1",
+      "description": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that…",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "pubDate": "2026-12-12T23:35:39.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "921bd3f501f1",
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "description": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a…",
