@@ -2,6 +2,86 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "abfb270e1c5f",
+      "title": "Du Software Craftsmanship à l’artisanat logiciel augmenté",
+      "description": "Les dernières générations de modèles d'intelligence artificielle ébranlent profondément le sentiment d'utilité des développeurs. Face à la qualité croissante du code généré et à l'autonomie des agents, une question existentielle émerge : quelle sera demain la place du développeur dans la construction des logiciels ?",
+      "link": "https://blog.octo.com/du-software-craftsmanship-a-lartisanat-logiciel-augmente",
+      "pubDate": "2026-12-14T15:48:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b604ff9b3535",
+      "title": "Comment une IA peut-elle lire vos documents ? Le RAG expliqué",
+      "description": "Comment une intelligence artificielle peut-elle répondre à des questions sur vos documents sans avoir été entraînée dessus ? Découvrez le RAG (Retrieval-Augmented Generation), une technique qui permet d'enrichir les réponses des modèles de langage avec des connaissances externes. Dans ce Short, découvrez simplement le fonctionnement du RAG, des embeddings, de la recherche sémantique et leurs limites. Une technologie essentielle pour créer des assistants IA capables d'exploiter les documents…",
+      "link": "https://www.youtube.com/watch?v=OciOe1Mpki4",
+      "pubDate": "2026-12-14T15:00:14.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/OciOe1Mpki4/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "OciOe1Mpki4"
+    },
+    {
+      "id": "1979d0da8bab",
+      "title": "Mercure 1.0 : bâtir des apps temps réel simplement, rapidement et en sécurité - Kévin DUNGLAS",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5852-mercure-1-0-batir-des-applications-temps-reel-n-a-jamais-ete-aussi-simple-rapide-et-securise Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=9Uzj154bbUw",
+      "pubDate": "2026-12-14T06:01:25.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/9Uzj154bbUw/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "9Uzj154bbUw"
+    },
+    {
+      "id": "7e714cfa69b0",
+      "title": "Speed is a byproduct of trust - Sebastian BERGMANN - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5843-speed-is-a-byproduct-of-trust Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=3KEiv-aEJFo",
+      "pubDate": "2026-12-14T06:00:38.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/3KEiv-aEJFo/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "3KEiv-aEJFo"
+    },
+    {
+      "id": "e90990a26ba7",
+      "title": "Orchestrer des workflows d'agents IA avec AWF",
+      "description": "Il y a quelque temps, je souhaitais mettre en place un script qui me permette d’orchestrer un workflow d’agents. Ce dernier devait mélanger de la récupération et de l’export de données avec un ou plusieurs traitements agentiques. J’avais imaginé la création d’un fichier de configuration qui pourrait être partagé au sein d’une équipe permettant d’avoir un workflow reproductible. Cela me semblait plus intéressant que de tout faire depuis un harness existant. J’ai alors commencé à développer ma…",
+      "link": "https://www.jdecool.fr/blog/2026/12/14/orchestrer-des-workflows-d-agents-ia-avec-awf.html",
+      "pubDate": "2026-12-13T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "ee481bd8ae82",
       "title": "Docker vs Machine virtuelle : quelle est la vraie différence ? 🐳",
       "description": "Pourquoi Docker est-il plus léger et plus rapide à démarrer qu'une machine virtuelle ? Contrairement aux machines virtuelles, qui disposent chacune de leur propre système d'exploitation, les conteneurs Docker partagent le noyau du système qui les héberge. Résultat : moins de ressources consommées, un démarrage plus rapide et davantage d'applications sur un même serveur. Découvrez la différence entre conteneurisation et virtualisation en moins d'une minute ! #Docker #DevOps #Programmation #Linux…",

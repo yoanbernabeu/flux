@@ -2,6 +2,81 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3f5633c68a45",
+      "title": "MySQL 9.7 vs. PostgreSQL 19: Which Database Should Your Next PHP App Use?",
+      "description": "Every PHP developer has been in this meeting. Someone opens a new project, the framework is picked in five minutes, and then the room splits over the database. One side says MySQL because it's what everyone knows. The other side says Postgres because it can do more. Both sides have a point, and both...",
+      "link": "https://phparch.com/blog/mysql-97-vs-postgresql-19-which-database-should-your-next-php-app-use",
+      "pubDate": "2026-12-14T18:17:02.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "30f6a7f6b98d",
+      "title": "SymfonyOnline January 2027: 30 days until!",
+      "description": "Only 30 days left until the global Symfony community gathers online for the 14th edition of SymfonyOnline January 2027! Join us from January 12 to 15 for 4 days of hands-on workshops, inspiring talks, and live Q&A sessions with speakers. Event schedule…",
+      "link": "https://symfony.com/blog/symfonyonline-january-2027-30-days-until?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-14T14:18:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/uploads/assets/blog/HEADER-1200x440px.png",
+      "type": "blog"
+    },
+    {
+      "id": "147f4649e1b1",
+      "title": "The State of PHP 2026 Survey Results are In",
+      "description": "The PHP Foundation exists to support, advance, and develop the PHP language. Doing that well starts with knowing how people use PHP, what their pain points are, and what they need from it. Earlier this year, we launched the State of PHP 2026 survey together with JetBrains. The community helped shape the survey questionnaire too. Between June and October 2026, around 6,500 respondents took part in it, telling us about their experience, tooling, and how they want the language to evolve. Today…",
+      "link": "https://thephp.foundation/blog/2026/12/14/the-state-of-php-2026-results-are-in/",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "source": "The PHP Foundation",
+      "sourceUrl": "https://thephp.foundation/atom.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c7705fb4ece0",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "description": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the…",
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "pubDate": "2026-12-13T23:45:15.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e778e8e8502a",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "description": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT…",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "pubDate": "2026-12-13T22:16:51.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "cf0707c2e14a",
       "title": "A Week of Symfony #1041 (December 7–13, 2026)",
       "description": "This week, Symfony 7.4.26, 8.1.14, and 8.2.1 maintenance versions were released, along with Symfony UX 3.9.0 and 2.36.4. We also announced the results and winners of the Symfony AI & MCP Hackathon. Meanwhile, the upcoming Symfony 8.3 version added a csrf_input_field()…",
