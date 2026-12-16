@@ -2,6 +2,178 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "1341f1110497",
+      "title": "L'usine à vulnérabilités, v2 : ACP, OpenCode Go, et la fin de la dépendance au fournisseur",
+      "description": "TL;DR Suite de l’usine à findings : le flux métier (planification, audit, admission, repro, contre-expertise, gate humain) n’a pas changé. Ce qui a changé, c’est toute la couche qui le fait tourner. Les workers ne sont plus des sessions Devin qu’un hook relance en boucle : un seul worker générique pilote les agents via ACP (Agent Client Protocol). Devin, Mistral Vibe et OpenCode (et d’autres) parlent le même protocole ; changer de fournisseur pour une lane est une ligne de config. J’ai profité…",
+      "link": "https://blog.zwindler.fr/2026/12/15/usine-agentique-v2-acp/",
+      "pubDate": "2026-12-15T21:35:58.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/usine_findings_acp_v2.webp",
+      "type": "blog"
+    },
+    {
+      "id": "8e59c8fffa7e",
+      "title": "OpenAI Skydive : ChatGPT prend le contrôle de votre ordinateur",
+      "description": "OpenAI dévoile Skydive, une nouvelle interface permettant à ChatGPT de contrôler votre ordinateur en temps réel. L'intelligence artificielle peut observer votre écran, écouter vos instructions vocales et interagir directement avec vos applications. Avec Skydive, OpenAI annonce une réactivité jusqu'à 26 fois supérieure à celle de son précédent système de Computer Use. Dans cette vidéo, nous décryptons : - Le fonctionnement d'OpenAI Skydive - Son architecture basée sur des flux vidéo et audio…",
+      "link": "https://www.youtube.com/watch?v=UuJ8avIH_qk",
+      "pubDate": "2026-12-15T18:00:35.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/UuJ8avIH_qk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "UuJ8avIH_qk"
+    },
+    {
+      "id": "55b1edd0aa3d",
+      "title": "GenAI Rennes #13 - 🗣️ Carine Leclerc - Agent RH Navigants",
+      "description": "Comment Brittany Ferries a construit un agent IA pour répondre aux questions RH de ses navigants. Carine Leclercq partage son retour d'expérience : cadrage du périmètre, documentation, tests avec un LLM juge, panel d'utilisateurs, gestion du risque et adoption.",
+      "link": "https://www.youtube.com/watch?v=iqvoU75uBY0",
+      "pubDate": "2026-12-15T17:27:29.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/iqvoU75uBY0/hqdefault.jpg",
+      "type": "youtube",
+      "videoId": "iqvoU75uBY0"
+    },
+    {
+      "id": "6f3066bb7191",
+      "title": "L’IA dans le commerce B2B, par où commencer ?",
+      "description": "Un agent IA peut-il trouver la bonne pièce détachée et passer commande au tarif négocié ? Markus Dränert, dirigeant d’Intershop, explique comment choisir un premier essai, mesurer le temps gagné et décider quelles étapes confier à l’agent. Vidéo en anglais avec sous-titres français et version audio française à écouter sur Spotify. The post L’IA dans le commerce B2B, par où commencer ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/ia-commerce-b2b-par-ou-commencer/",
+      "pubDate": "2026-12-15T16:16:53.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "84475f90c8a6",
+      "title": "l'IA et les robots changent la lutte contre le cancer (avec Julien Welmant)",
+      "description": "Chaque année, 400 000 enfants dans le monde apprennent qu'ils ont un cancer, et un tiers d'entre eux passera par la radiothérapie. Derrière ce mot se cache une réalité que peu de gens connaissent : une salle blindée de deux mètres de béton et de dix centimètres de plomb, où personne ne peut entrer pendant le traitement. Ni le médecin, ni les parents. À 4 ou 5 ans, un enfant doit y rester seul et immobile, chaque jour, parfois une heure, pendant des semaines. Comment rendre ce moment supportable…",
+      "link": "https://shows.acast.com/a-la-french/episodes/6b216526c923f293a16cc2a3",
+      "pubDate": "2026-12-15T16:04:54.000Z",
+      "source": "A la French",
+      "sourceUrl": "https://feeds.acast.com/public/shows/6966aba40b081bb8b92e4a16",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": "https://assets.pippa.io/shows/6966aba40b081bb8b92e4a16/1797350571594-ef9dd925-2750-4a35-b306-cd0fe4456de3.jpeg",
+      "type": "podcast",
+      "audioUrl": "https://sphinx.acast.com/p/open/s/6966aba40b081bb8b92e4a16/e/6b216526c923f293a16cc2a3/media.mp3",
+      "duration": "1:33:05"
+    },
+    {
+      "id": "434b1adbb25f",
+      "title": "OpenAI Skydive : ChatGPT va-t-il remplacer ta souris ?",
+      "description": "OpenAI vient de dévoiler Skydive, une nouvelle fonctionnalité de ChatGPT capable de contrôler ton Mac en temps réel, simplement avec ta voix. Modifier une photo, créer une présentation, naviguer dans tes applications… L'intelligence artificielle peut désormais cliquer, écrire et interagir directement avec ton ordinateur. OpenAI annonce une vitesse de réaction jusqu'à 26 fois supérieure à son précédent système de Computer Use. Est-ce le début de la fin de la souris et du clavier ? 🔗…",
+      "link": "https://www.youtube.com/watch?v=7D0rRJpJE-s",
+      "pubDate": "2026-12-15T15:26:19.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/7D0rRJpJE-s/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "7D0rRJpJE-s"
+    },
+    {
+      "id": "84066f575e76",
+      "title": "Les microservices sont-ils une erreur ?",
+      "description": "Et si les microservices rendaient votre application plus complexe au lieu de l'améliorer ? Souvent présentée comme une architecture moderne et scalable, l'architecture microservices peut aussi introduire des problèmes de communication réseau, de déploiement, de maintenance et de performances. Découvrez pourquoi le monolithe modulaire peut parfois être un meilleur choix et pourquoi il ne faut pas adopter les microservices trop tôt. Abonnez-vous pour découvrir d'autres concepts de développement…",
+      "link": "https://www.youtube.com/watch?v=hZU_1cCBxRs",
+      "pubDate": "2026-12-15T15:00:10.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/hZU_1cCBxRs/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "hZU_1cCBxRs"
+    },
+    {
+      "id": "10819bf4f426",
+      "title": "3 skills Claude Code que tu dois absolument connaître !",
+      "description": "Tu utilises Claude Code pour développer tes applications ? Découvre 3 skills open source qui peuvent améliorer ton workflow de développement avec l'intelligence artificielle. 🔸 *Grill-me* : clarifie tes besoins avant de coder. 🔸 *Ponytail* : évite le code superflu et la complexité inutile. 🔸 *Impeccable* : améliore le design de tes interfaces web. 🔗 Retrouve les projets sur GitHub : - https://github.com/mattpocock/skills - https://github.com/DietrichGebert/ponytail -…",
+      "link": "https://www.youtube.com/watch?v=t5F8dzROk-Q",
+      "pubDate": "2026-12-15T13:00:37.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/t5F8dzROk-Q/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "t5F8dzROk-Q"
+    },
+    {
+      "id": "b3830265616d",
+      "title": "DeepSeek frappe fort : +56 % sur Terminal-Bench, même prix !",
+      "description": "DeepSeek frappe fort avec V4.1 Flash 1214 ! Cette nouvelle mise à jour améliore considérablement ses capacités agentiques, introduit la prise en charge officielle du Computer Use et optimise les appels d'outils parallèles, sans augmenter ses tarifs. Avec un score passant de 39,2 % à 61,1 % sur Terminal-Bench 4.1, DeepSeek se rapproche de GPT-6.2 Sol et Claude Opus 5.5 sur ce benchmark. Dans cette vidéo, nous découvrons : - Les nouveautés de DeepSeek V4.1 Flash 1214 - Le Computer Use pour…",
+      "link": "https://www.youtube.com/watch?v=M7RAQa3fgec",
+      "pubDate": "2026-12-15T07:00:25.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/M7RAQa3fgec/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "M7RAQa3fgec"
+    },
+    {
+      "id": "f2b098c0e572",
+      "title": "En B2B, et si vous écriviez un livre blanc pour un seul client ?",
+      "description": "Les livres blancs B2B doivent évoluer. Face à l’IA et à la lassitude des lecteurs, pourquoi continuer à réclamer des adresses e-mail en échange de contenus génériques ? Je propose de les personnaliser selon les besoins précis des clients, en mobilisant les équipes commerciales pour réinventer durablement la relation client. The post En B2B, et si vous écriviez un livre blanc pour un seul client ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/livre-blanc-b2b-personnalise/",
+      "pubDate": "2026-12-15T06:58:31.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "ccad1b9c79cb",
+      "title": "Au-delà d'AbstractVoter, domptez vos permissions et stratégies d'accès Symfony - Marilena RUFFELAERE",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5788-au-dela-d-abstractvoter-domptez-vos-permissions-et-strategies-d-acces-symfony Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=-ZoH2k7h_uM",
+      "pubDate": "2026-12-15T06:00:31.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/-ZoH2k7h_uM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "-ZoH2k7h_uM"
+    },
+    {
       "id": "abfb270e1c5f",
       "title": "Du Software Craftsmanship à l’artisanat logiciel augmenté",
       "description": "Les dernières générations de modèles d'intelligence artificielle ébranlent profondément le sentiment d'utilité des développeurs. Face à la qualité croissante du code généré et à l'autonomie des agents, une question existentielle émerge : quelle sera demain la place du développeur dans la construction des logiciels ?",

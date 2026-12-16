@@ -2,6 +2,124 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "0dd390e0906c",
+      "title": "The Next Chapter of Agent Memory!",
+      "description": "78.5% fewer input tokens with Redis Iris.",
+      "link": "https://blog.dailydoseofds.com/p/the-next-chapter-of-agent-memory",
+      "pubDate": "2026-12-15T21:59:43.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!MWCI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63148d24-09ac-4099-a775-6b01460d04bf_1319x879.png",
+      "type": "blog"
+    },
+    {
+      "id": "74d255a1c32c",
+      "title": "Ask HN: How do I stop getting dumber",
+      "description": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News.Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways…",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "pubDate": "2026-12-15T15:58:40.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4b10381f5a44",
+      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+      "description": "Socket's Threat Research team identified seven commits pushed directly to the main branch of the public bex-co/bex repository on December 15, 2026, that plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub Actions build logs into an exfiltration channel that requires no outbound network connection. bex is an open source, self-hosted deployment platform from bex.co,…",
+      "link": "https://socket.dev/blog/bex-compromise?utm_medium=feed",
+      "pubDate": "2026-12-15T13:10:28.506Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/6e8f39e6f9d88ceabdcc6c497ad6a5250fb8e772-1446x1186.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "3d130829cffe",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "description": "Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a…",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "pubDate": "2026-12-14T23:52:55.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "bd333cb29006",
+      "title": "Quoting Sarah Drasner",
+      "description": "AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. &mdash; Sarah Drasner, Recalculating How…",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "pubDate": "2026-12-14T23:01:10.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4d75bd53de5c",
+      "title": "Agent Loop vs. Harness vs. Factory",
+      "description": "...and what each layer does for a coding agent.",
+      "link": "https://blog.dailydoseofds.com/p/agent-loop-vs-harness-vs-factory",
+      "pubDate": "2026-12-14T22:48:12.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!fLvp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa856816d-23e2-4ffc-8f0a-65710933d851_800x800.gif",
+      "type": "blog"
+    },
+    {
+      "id": "b578db562ab9",
+      "title": "sqlite-utils 4.4",
+      "description": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette. Tags: sqlite-utils, annotated-release-notes",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "pubDate": "2026-12-14T22:41:58.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5a793fa87dcd",
+      "title": "19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers",
+      "description": "Socket's Threat Research Team found 19 malicious Firefox add-ons on Mozilla's official add-ons site (AMO) that steal internet banking credentials, session cookies and one-time codes from corporate customers of Banco do Brasil, and all 19 are still live on AMO at the time of writing. The add-ons pose as \"diagnostic\" tools that bank support supposedly asks the victim to install. They were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7,…",
+      "link": "https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed",
+      "pubDate": "2026-12-14T18:54:50.924Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/16eabc45f118dea6c59b61c1af22b11e87c7b457-2048x1152.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
       "id": "3f5633c68a45",
       "title": "MySQL 9.7 vs. PostgreSQL 19: Which Database Should Your Next PHP App Use?",
       "description": "Every PHP developer has been in this meeting. Someone opens a new project, the framework is picked in five minutes, and then the room splits over the database. One side says MySQL because it's what everyone knows. The other side says Postgres because it can do more. Both sides have a point, and both...",
@@ -29,6 +147,34 @@
         "Web"
       ],
       "image": "https://symfony.com/uploads/assets/blog/HEADER-1200x440px.png",
+      "type": "blog"
+    },
+    {
+      "id": "bb9242e96a16",
+      "title": "BAIR at CDC 2026",
+      "description": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. h2 {…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "pubDate": "2026-12-14T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png",
+      "type": "blog"
+    },
+    {
+      "id": "fc644635ec00",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "description": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "pubDate": "2026-12-14T08:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -74,6 +220,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eb467ee06914",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "description": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; margin: 0; } .fdfo-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 20px 0 0; } .fdfo-plot { display:…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "pubDate": "2026-12-13T09:00:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/fdfo/cat_before.png",
       "type": "blog"
     },
     {
