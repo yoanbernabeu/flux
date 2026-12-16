@@ -2,6 +2,104 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "ae1a1d0ee195",
+      "title": "La Clause de Souveraineté Ultime : un bon mécanisme contractuel, une promesse à tester",
+      "description": "La proposition de Clever Cloud tente donc de répondre à cette question qui semble être un angle mort du marché du cloud souverain européen. En cas de changement de contrôle de Clever Cloud au profit d’une entité non-européenne, des droits de continuité définis contractuellement en amont deviennent exerçables automatiquement sans validation externe",
+      "link": "https://blog.octo.com/la-clause-de-souverainete-ultime--un-bon-mecanisme-contractuel-une-promesse-a-tester",
+      "pubDate": "2026-12-16T15:03:54.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "273a796ef4b1",
+      "title": "Ce skill Claude Code peut-il optimiser votre site à 100/100 ?",
+      "description": "Et si Claude Code pouvait optimiser automatiquement les performances et le référencement de votre site internet ? Découvrez Claude SEO, un skill open source capable d'analyser votre site, de détecter les problèmes techniques et de vous aider à les corriger directement dans votre code source. Images, JavaScript, métadonnées, référencement naturel et performances : jusqu'où peut-on améliorer son score Google PageSpeed Insights grâce à l'intelligence artificielle ? 🔗 GitHub :…",
+      "link": "https://www.youtube.com/watch?v=Nfdo1DtaI1I",
+      "pubDate": "2026-12-16T13:00:23.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Nfdo1DtaI1I/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Nfdo1DtaI1I"
+    },
+    {
+      "id": "05835b0aeac4",
+      "title": "Pourquoi l'IA réécrit tout en Rust ?",
+      "description": "Pourquoi autant de projets sont-ils réécrits en Rust ? Discord Phoenix, l’API de Claude, GitHub Copilot, Bun, Laravel Rust et même Horizon, une réimplémentation communautaire de Minecraft… Une tendance se dessine dans l’industrie du développement logiciel. Avec l’arrivée des agents IA comme Claude Code et GitHub Copilot, Rust pourrait bénéficier d’un nouvel avantage. Son système de types, son compilateur strict, sa sécurité mémoire et ses performances en font un candidat particulièrement…",
+      "link": "https://www.youtube.com/watch?v=6OuM8o6kzq8",
+      "pubDate": "2026-12-16T10:00:15.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/6OuM8o6kzq8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "6OuM8o6kzq8"
+    },
+    {
+      "id": "0ca94ed8ae1d",
+      "title": "Tu utilises encore Claude Code avec un seul agent ? 🤯",
+      "description": "Et si un seul prompt suffisait pour coordonner toute une équipe de développeurs IA ? Ruflo est un projet open source qui permet d’orchestrer plusieurs agents IA spécialisés avec Claude Code et Codex. Architecture, développement backend, frontend, tests, mémoire partagée et sélection intelligente des modèles selon la complexité des tâches. Découvrez comment fonctionne cette architecture multi-agents à travers un exemple concret de réservation. 🔗 GitHub : https://github.com/ruvnet/ruflo Ruflo…",
+      "link": "https://www.youtube.com/watch?v=OaCFS2O2J_c",
+      "pubDate": "2026-12-16T09:00:20.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/OaCFS2O2J_c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "OaCFS2O2J_c"
+    },
+    {
+      "id": "ef0850f5c912",
+      "title": "Sous-agents, MCP, commandes : organiser Claude Code sur un vrai projet Symfony",
+      "description": "Sur un projet de démonstration, Claude Code s’utilise sans préparation. Sur une application métier que nous développons depuis plusieurs mois, il a fallu décider où vivent les règles, ce que l’agent a le droit de faire seul et comment lui confier une fonctionnalité entière sans perdre la main. Le dépôt réunit une API Symfony et […] Cet article, Sous-agents, MCP, commandes : organiser Claude Code sur un vrai projet Symfony, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/claude-code-symfony-sous-agents-mcp-commandes",
+      "pubDate": "2026-12-16T08:06:14.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": "https://les-tilleuls.coop/wp-content/uploads/2026/12/claude-symfony-project-1024x576.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "91922aa95021",
+      "title": "L'expérience agentique, ou comment tirer le maximum des IAs sur votre code - François ZANINOTTO",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5686-l-experience-agentique-ou-comment-tirer-le-maximum-des-ias-sur-votre-code Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=8WSGDtw5CWY",
+      "pubDate": "2026-12-16T06:00:13.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/8WSGDtw5CWY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "8WSGDtw5CWY"
+    },
+    {
       "id": "1341f1110497",
       "title": "L'usine à vulnérabilités, v2 : ACP, OpenCode Go, et la fin de la dépendance au fournisseur",
       "description": "TL;DR Suite de l’usine à findings : le flux métier (planification, audit, admission, repro, contre-expertise, gate humain) n’a pas changé. Ce qui a changé, c’est toute la couche qui le fait tourner. Les workers ne sont plus des sessions Devin qu’un hook relance en boucle : un seul worker générique pilote les agents via ACP (Agent Client Protocol). Devin, Mistral Vibe et OpenCode (et d’autres) parlent le même protocole ; changer de fournisseur pour une lane est une ligne de config. J’ai profité…",
