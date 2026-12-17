@@ -2,6 +2,95 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3c7778c1c260",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "description": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube, datasette, enrichments, datasette-agent",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "pubDate": "2026-12-16T23:54:15.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "b7ddef29fb46",
+      "title": "How Production LLMs Reason Better At Inference Time",
+      "description": "8 techniques, explained visually.",
+      "link": "https://blog.dailydoseofds.com/p/how-production-llms-reason-better-729",
+      "pubDate": "2026-12-16T23:20:02.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!wv3f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0b9efe88-3ff0-4705-8463-f3e7d40f46a5_1080x1350.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "97b54fc9f57a",
+      "title": "xkcd 3338: Internet Friends",
+      "description": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history, xkcd, ai, generative-ai, llms",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "pubDate": "2026-12-16T22:17:40.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "53839c08a66b",
+      "title": "Post-Quantum Cryptography in PHP: What Works Today, What Needs PHP 8.6, and What to Check This Week",
+      "description": "On December 2, 2026, the NSA put out a press release with a title that doesn't leave much room for interpretation: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems. It told owners, operators, and vendors to \"immediately accelerate the transition to p...",
+      "link": "https://phparch.com/blog/post-quantum-cryptography-in-php-what-works-today-what-needs-php-86-and-what-to-check-this-week",
+      "pubDate": "2026-12-16T19:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d3ce5fc551f6",
+      "title": "Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation",
+      "description": "For a short while I thought I was done with dependency management. After nearly a decade on it, first as the creator of Renovate and later as VP of Product Management at Mend.io, I took a break and figured I’d move on to something different. Then Socket founder Feross Aboukhadijeh and CTO Ahmad Nassri, who was also one of my earliest Renovate customers, opened my eyes to just how exciting this industry is right now. With AI fundamentally changing how software is built, I see as much room for…",
+      "link": "https://socket.dev/blog/rhys-arkins-joins-socket?utm_medium=feed",
+      "pubDate": "2026-12-16T18:18:14.970Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "7ba05cd5e5d1",
+      "title": "California Brown Pelican",
+      "description": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds. They have a large number of pelican patients right now, and would appreciate your…",
+      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "pubDate": "2026-12-16T16:35:00.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "89f036a9c345",
       "title": "Symfony UX 3.9.1 and 2.36.5 released",
       "description": "Symfony UX 3.9.1 and 2.36.5 are out. They are security releases: together they fix 29 security advisories across ten packages, one of high severity, thirteen medium and fifteen low. Version 2.36.5 fixes 19 of them. Version 3.9.1 fixes the ones that affect…",

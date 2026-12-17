@@ -2,6 +2,102 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "8a190ca25d01",
+      "title": "L’IA, un formidable outil d’innovation, pas de dégraissage",
+      "description": "Un client appelle pour un produit qui manque au catalogue. Et si cet appel vous aidait à inventer votre offre ? De retour d’Innovation B2B, je raconte comment des entreprises se servent de l’IA pour créer des services et pourquoi le temps gagné individuellement ne profite pas toujours à l’entreprise. The post L’IA, un formidable outil d’innovation, pas de dégraissage appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/ia-innovation-entreprise/",
+      "pubDate": "2026-12-17T10:14:26.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/12/B2Biz-Markus-FR-Paysage-V2.mp4",
+      "type": "blog"
+    },
+    {
+      "id": "e4d8d0b8a4e8",
+      "title": "Claude Code gaspille vos tokens : ce plugin change tout",
+      "description": "Claude Code consomme-t-il inutilement votre fenêtre de contexte ? Context Mode propose une approche permettant de traiter les données localement et de transmettre uniquement les informations pertinentes à votre agent IA. Dans cette vidéo, je vous explique le fonctionnement de Context Mode, son architecture basée sur le Code Mode, MCP et SQLite FTS5, ainsi que ses avantages et ses limites. J'ai également réalisé un benchmark sur un véritable projet PHP et JavaScript. Résultat : une réduction de…",
+      "link": "https://www.youtube.com/watch?v=btj2jJ2tiY0",
+      "pubDate": "2026-12-17T10:00:17.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/btj2jJ2tiY0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "btj2jJ2tiY0"
+    },
+    {
+      "id": "379eea16f630",
+      "title": "Tu utilises mal Claude Code (voici pourquoi)",
+      "description": "Tu utilises Claude Code ? Découvre Everything Claude Code (ECC), un projet open source créé par un gagnant d'un hackathon organisé avec Anthropic. Avec 72 agents IA spécialisés, plus de 300 skills et des mécanismes de mémoire, cette configuration enrichit Claude Code pour la planification, les tests, la revue de code et la sécurité. 🔗 GitHub : https://github.com/affaan-m/ECC Abonne-toi pour découvrir les meilleurs outils IA et projets open source pour développeurs. #ClaudeCode #Anthropic…",
+      "link": "https://www.youtube.com/watch?v=LHeuTEUrEzc",
+      "pubDate": "2026-12-17T10:00:01.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/LHeuTEUrEzc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "LHeuTEUrEzc"
+    },
+    {
+      "id": "af6bd32e5244",
+      "title": "PostgreSQL sous le capot : MVCC, WAL et requêtes avec Benjamin Coenen (Supabase) – partie 1",
+      "description": "Première partie de l’interview de Benjamin Coenen, software engineer chez Supabase. De l’électronique et l’assembleur à Rust, puis PostgreSQL : pourquoi Postgres s’est imposé, Supabase comme « Postgres aux super-pouvoirs », et une plongée dans les entrailles du moteur : MVCC, transactions, Write-Ahead Log, chemin d’une requête, stockage en lignes ou en colonnes. Interview enregistrée au Studio Devoxx France, animée par Emmanuel Bernard. Suite dans la partie 2. Chapitres 0:00 Intro 1:15 Supabase…",
+      "link": "https://www.youtube.com/watch?v=olIIwQFp5-I",
+      "pubDate": "2026-12-17T09:00:48.000Z",
+      "source": "Devoxx France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA",
+        "Cloud"
+      ],
+      "image": "https://i.ytimg.com/vi/olIIwQFp5-I/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "olIIwQFp5-I"
+    },
+    {
+      "id": "465b6bc916fc",
+      "title": "Liens Tech - Décembre 2026",
+      "description": "Décembre : un outil de test et suivi de vitesse réseau, un concepteur visuel d'architectures réseau, une plateforme de sauvegarde chiffrée, un outil de gestion de projet, un tracker nutrition et fitness et une veille cybersécurité française, avec une liste d'apps macOS open source en bonus.",
+      "link": "https://domopi.eu/liens-tech-decembre-2026/",
+      "pubDate": "2026-12-17T06:45:07.000Z",
+      "source": "DomoPi",
+      "sourceUrl": "https://domopi.eu/rss/",
+      "categories": [
+        "DevOps",
+        "Cybersécurité"
+      ],
+      "image": "https://domopi.eu/content/images/2025/10/liens-tech-1.webp",
+      "type": "blog"
+    },
+    {
+      "id": "aad9b76ce814",
+      "title": "De l'anarchie au repo : organiser l'IA en équipe - Jennifer BOÏ - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5836-de-l-anarchie-au-repo-organiser-l-ia-en-equipe Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=pIJ1pNcLm58",
+      "pubDate": "2026-12-17T06:00:36.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/pIJ1pNcLm58/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "pIJ1pNcLm58"
+    },
+    {
       "id": "ae1a1d0ee195",
       "title": "La Clause de Souveraineté Ultime : un bon mécanisme contractuel, une promesse à tester",
       "description": "La proposition de Clever Cloud tente donc de répondre à cette question qui semble être un angle mort du marché du cloud souverain européen. En cas de changement de contrôle de Clever Cloud au profit d’une entité non-européenne, des droits de continuité définis contractuellement en amont deviennent exerçables automatiquement sans validation externe",
