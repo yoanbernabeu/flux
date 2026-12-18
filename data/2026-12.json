@@ -2,6 +2,119 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "555e61f1ca14",
+      "title": "ChatGPT fait TOUJOURS la même chose… même quand il code",
+      "description": "Comment fonctionne réellement ChatGPT ? 🤯 Comment passe-t-on de milliards de nombres aléatoires à une intelligence artificielle capable de discuter, de programmer et de résoudre des équations ? Du fonctionnement des tokens aux réseaux de neurones, découvre comment une IA apprend grâce à un jeu extrêmement simple. Et tout commence avec un chat… 🐱 #ChatGPT #IntelligenceArtificielle #IA #MachineLearning #OpenAI",
+      "link": "https://www.youtube.com/watch?v=5nlnZ2pc2-Q",
+      "pubDate": "2026-12-18T10:00:32.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/5nlnZ2pc2-Q/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "5nlnZ2pc2-Q"
+    },
+    {
+      "id": "8649572e94c4",
+      "title": "Muse : j'ai testé l'agent IA qui anticipe vos besoins",
+      "description": "Meta Muse est bien plus qu'un simple chatbot. Avec son nouvel assistant IA personnel, Meta veut transformer notre manière d'utiliser l'intelligence artificielle grâce à des agents autonomes, une mémoire personnalisée et des fonctionnalités proactives. Après plusieurs semaines d'utilisation, je vous présente les capacités de Muse, son fonctionnement, son architecture et mon retour d'expérience : gestion des tâches, priorisation des emails, suivi d'objectifs personnels et création de tableaux de…",
+      "link": "https://www.youtube.com/watch?v=9IvzUoQuSf0",
+      "pubDate": "2026-12-18T10:00:02.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/9IvzUoQuSf0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "9IvzUoQuSf0"
+    },
+    {
+      "id": "aafa11ae1420",
+      "title": "La FFC choisit Geotrek pour structurer et valoriser son offre cyclable à l’échelle nationale",
+      "description": "La Fédé­ra­tion Fran­çaise de Cyclisme (FFC) occupe une place centrale dans le réfé­ren­ce­ment et la label­li­sa­tion des sites et espaces de pratique du vélo en France.",
+      "link": "https://makina-corpus.com/logiciel-libre/la-ffc-choisit-geotrek-pour-structurer-et-valoriser-son-offre-cyclable",
+      "pubDate": "2026-12-18T09:29:32.000Z",
+      "source": "Makina Corpus",
+      "sourceUrl": "https://makina-corpus.com/rss",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3cd451b79458",
+      "title": "L'Humain au cœur de la boucle : le comité CFP répond aux questions",
+      "description": "Juste avant les vacances de fin d’année, le comité du CFP s’est retrouvé à l’Échiquier ! ♟ Cette année le thème c’est “L’Humain au cœur de la boucle”, alors on en a profité pour leur poser quelques questions ⤵️ ▸ Qu’est-ce que tu fais qu’aucune IA ne peut remplacer ? ▸ Quelle est la dernière fois où tu as dit non à une IA ? ▸ Quel conseil d'un humain t'a plus marqué que n'importe quelle conseil d'IA ? ▸ “L’Humain au cœur de la boucle” : ça te fait penser à quoi ? 👏 Merci à notre super équipe !…",
+      "link": "https://www.youtube.com/watch?v=komUOi5tgN8",
+      "pubDate": "2026-12-18T09:17:24.000Z",
+      "source": "Devoxx France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA",
+        "Cloud"
+      ],
+      "image": "https://i.ytimg.com/vi/komUOi5tgN8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "komUOi5tgN8"
+    },
+    {
+      "id": "f8cdf60fac96",
+      "title": "FrankenPHP & Worker Mode : Mon application Symfony est-elle vraiment prête ? - Kévin MARTINS",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5668-frankenphp-worker-mode-mon-application-symfony-est-elle-vraiment-prete Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=Z2dJvDs68g4",
+      "pubDate": "2026-12-18T06:00:34.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Z2dJvDs68g4/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Z2dJvDs68g4"
+    },
+    {
+      "id": "6ed5df300644",
+      "title": "Faut-il encore acheter ce que l'IA permet de construire ?",
+      "description": "L’éternel dilemme du “build vs buy”: faut-il construire une solution sur-mesure ou intégrer une solution existante? J’ai personnellement toujours considéré qu’il ne fallait construire que ce qui est réellement différenciant dans le produit que l’on propose. Mais l’IA secoue mes convictions.",
+      "link": "https://www.jdecool.fr/blog/2026/12/18/faut-il-encore-acheter-ce-que-l-ia-permet-de-construire.html",
+      "pubDate": "2026-12-17T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a06c492cf338",
+      "title": "Comment les sites supportent des millions de connexions ?",
+      "description": "Comment les sites internet parviennent-ils à gérer des millions de connexions simultanées sans saturer leurs serveurs ? Découvrez le fonctionnement du Load Balancer, aussi appelé répartiteur de charge, un composant essentiel des architectures web modernes. En quelques secondes, comprenez comment la répartition des requêtes entre plusieurs serveurs permet d'améliorer les performances, la disponibilité et la scalabilité des applications web. #LoadBalancer #SystemDesign #Programmation…",
+      "link": "https://www.youtube.com/watch?v=ajOdvO1Hr1M",
+      "pubDate": "2026-12-17T15:00:17.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ajOdvO1Hr1M/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ajOdvO1Hr1M"
+    },
+    {
       "id": "8a190ca25d01",
       "title": "L’IA, un formidable outil d’innovation, pas de dégraissage",
       "description": "Un client appelle pour un produit qui manque au catalogue. Et si cet appel vous aidait à inventer votre offre ? De retour d’Innovation B2B, je raconte comment des entreprises se servent de l’IA pour créer des services et pourquoi le temps gagné individuellement ne profite pas toujours à l’entreprise. The post L’IA, un formidable outil d’innovation, pas de dégraissage appeared first on Oliviersauvage.com.",
