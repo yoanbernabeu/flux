@@ -2,6 +2,110 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "30c828a3cca2",
+      "title": "10 LLM Latency and Throughput Metrics",
+      "description": "...must-know for AI engineers.",
+      "link": "https://blog.dailydoseofds.com/p/10-llm-latency-and-throughput-metrics",
+      "pubDate": "2026-12-18T22:27:02.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!6oUt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F27a0f3db-92dd-4844-a6ea-00c0272b2edb_1080x1350.png",
+      "type": "blog"
+    },
+    {
+      "id": "33c5e0af4795",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "description": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data, youtube,…",
+      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "pubDate": "2026-12-18T21:31:00.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d4285496f8e4",
+      "title": "datasette-import-from-url 0.1a1",
+      "description": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "pubDate": "2026-12-18T19:58:31.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "dfed14ff9fe8",
+      "title": "datasette-open-data-search 0.1a0",
+      "description": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "pubDate": "2026-12-18T19:54:46.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d93f4de4d095",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "description": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide…",
+      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "pubDate": "2026-12-18T17:30:39.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a1d5156aea52",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "description": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @hookimpl def actor_from_request(): return {\"id\": \"root\"} I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette, uv",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "pubDate": "2026-12-18T15:33:37.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5846090ab8a5",
+      "title": "Vlad Kachur Show: The Race to Secure AI-Powered Software Development",
+      "description": "When a new AI coding tool comes along, security teams have to figure out whether they can trust it with their company’s source code, credentials, and internal systems. Attackers can start using it right away. Socket founder and CEO Feross Aboukhadijeh recently returned to The Vlad Kachur Show to talk about that head start and the pressure CISOs face to get the same tools into developers’ hands. Feross explains why so much of the conversation now centers on the developer’s laptop. Coding agents…",
+      "link": "https://socket.dev/blog/vlad-kachur-securing-ai-development?utm_medium=feed",
+      "pubDate": "2026-12-18T14:54:26.900Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "e80cb4a54bf6",
       "title": "Quoting Hang Xu",
       "description": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; Hang Xu, with the perfect illustration of working with coding agents Tags: coding-agents, llms, ai,…",

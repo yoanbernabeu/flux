@@ -2,6 +2,104 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "2b275a1e8f7b",
+      "title": "Architecturer un assistant IA en PHP : deux ans de décisions, d'erreurs et d'améliorations M.BENHAÏM",
+      "description": "Michaël BENHAÏM - Forum PHP 2026 Plus d'informations sur cette conférence : https://afup.org/talks/5738-architecturer-un-assistant-ia-en-php-deux-ans-de-decisions-d-erreurs-et-d-ameliorations Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=c6ADzHJ81DA",
+      "pubDate": "2026-12-19T06:00:03.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/c6ADzHJ81DA/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "c6ADzHJ81DA"
+    },
+    {
+      "id": "da453fab4324",
+      "title": "Bun 1.5 compile ton TypeScript… et ton API ralentit ?! 🤯",
+      "description": "Bun 1.5 peut désormais compiler ton TypeScript directement en code machine grâce à bun compile. Mais est-ce vraiment plus rapide ? Dans le benchmark Express de Bun, la version compilée traite 2,7 fois plus de requêtes dès la première seconde… avant de devenir 11 % plus lente à chaud. Compilation AOT vs JIT, performances JavaScript et optimisation backend : quelle solution choisir pour tes projets ? 🔗 https://bun.com/blog/bun-v1.5 #Bun #TypeScript #JavaScript #Programmation #Developpeur",
+      "link": "https://www.youtube.com/watch?v=io1RmK5p664",
+      "pubDate": "2026-12-19T00:05:19.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/io1RmK5p664/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "io1RmK5p664"
+    },
+    {
+      "id": "b95048f18c58",
+      "title": "Mistral 5 Nano possède 95 milliards de paramètres… mais n’en utilise que 7 🤯",
+      "description": "Mistral 5 Nano possède 95 milliards de paramètres, mais n'en active que 7 milliards par token. 🤯 Comment est-ce possible ? Grâce au Mixture of Experts (MoE), une architecture qui permet de sélectionner dynamiquement les experts nécessaires à chaque calcul. Mais attention au piège si tu veux faire tourner cette IA en local ! 🔗 https://mistral.ai/fr/news/mistral-5/ #MistralAI #IntelligenceArtificielle #Mistral5 #LLM #Shorts",
+      "link": "https://www.youtube.com/watch?v=--6Tya7hirE",
+      "pubDate": "2026-12-18T17:05:37.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/--6Tya7hirE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "--6Tya7hirE"
+    },
+    {
+      "id": "3dd9a1a0824e",
+      "title": "RPG MO : on a reconstruit un wiki entier sans écrire une ligne de code (l'IA, si)",
+      "description": "La « boîte noire » du code compilé n'est qu'un mythe. Cette démo prouve qu'une IA peut explorer, décoder et reconstruire un wiki de 1 500 pages directement depuis le code d'un jeu, sans une seule ligne de code humaine. Compiler ne protège plus !",
+      "link": "https://blog.octo.com/rpg-mo--on-a-reconstruit-un-wiki-entier-sans-ecrire-une-ligne-de-code-(lia-si)",
+      "pubDate": "2026-12-18T16:46:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a8d2300705ba",
+      "title": "Retour sur le Databricks Data + AI World Tour Paris 2026",
+      "description": "Le 8 décembre dernier, j'ai assisté au Databricks Data + AI World Tour Paris 2026 à Paris La Défense Arena. C'était ma première participation à cet événement consacré à la data et à l'intelligence artificielle, des plateformes aux agents. Voici ce que je retiens de cette journée.",
+      "link": "https://blog.octo.com/retour-sur-le-databricks-data-+-ai-world-tour-paris-2026",
+      "pubDate": "2026-12-18T14:14:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "818100167428",
+      "title": "Tu utilises mal ton CLAUDE.md (et voici pourquoi)",
+      "description": "Tu utilises Claude Code, Codex ou Cursor ? Tu dois absolument connaître la différence entre CLAUDE.md, AGENTS.md et SKILL.md. Ces trois fichiers Markdown permettent de définir les règles de ton projet, de standardiser les instructions de tes agents IA et de créer des procédures réutilisables grâce aux Agent Skills. Découvre pourquoi centraliser toutes tes instructions dans un seul fichier peut être une erreur, et comment mieux organiser le contexte de tes agents IA. #ClaudeCode #AgentSkills…",
+      "link": "https://www.youtube.com/watch?v=0VRk72Z1SbA",
+      "pubDate": "2026-12-18T12:00:25.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/0VRk72Z1SbA/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "0VRk72Z1SbA"
+    },
+    {
       "id": "555e61f1ca14",
       "title": "ChatGPT fait TOUJOURS la même chose… même quand il code",
       "description": "Comment fonctionne réellement ChatGPT ? 🤯 Comment passe-t-on de milliards de nombres aléatoires à une intelligence artificielle capable de discuter, de programmer et de résoudre des équations ? Du fonctionnement des tokens aux réseaux de neurones, découvre comment une IA apprend grâce à un jeu extrêmement simple. Et tout commence avec un chat… 🐱 #ChatGPT #IntelligenceArtificielle #IA #MachineLearning #OpenAI",
