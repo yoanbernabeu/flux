@@ -2,6 +2,66 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "33b009c83925",
+      "title": "A Week of Symfony #1042 (December 14–20, 2026)",
+      "description": "This week, Symfony 5.4.59, 6.4.53, 7.4.27, 8.1.15, and 8.2.2 maintenance versions were released, along with Symfony UX 3.9.1 and 2.36.5. Meanwhile, the upcoming Symfony 8.3 version added a #[RedirectFrom] attribute to the Routing component, allowed selecting…",
+      "link": "https://symfony.com/blog/a-week-of-symfony-1042-december-14-20-2026?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-20T08:31:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "09f4f39bbaa4",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "description": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "pubDate": "2026-12-19T23:56:01.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c67c8d9b0a49",
+      "title": "Quoting Maciej Cegłowski",
+      "description": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without…",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "pubDate": "2026-12-19T21:53:24.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9b87726372e6",
+      "title": "Twig 3.32.0 released",
+      "description": "Twig 3.32.0 is out. It adds a new twig/clock-extra package whose now() and today() functions read the clock of your application, strict true and false tests, and a way to find where a block of a BlockChain is defined. It also comes with a long list of bug…",
+      "link": "https://symfony.com/blog/twig-3-32-0-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-19T18:49:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://github.com/OskarStark.png",
+      "type": "blog"
+    },
+    {
       "id": "30c828a3cca2",
       "title": "10 LLM Latency and Throughput Metrics",
       "description": "...must-know for AI engineers.",
@@ -101,6 +161,21 @@
       "categories": [
         "Cybersécurité",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "62334c701b98",
+      "title": "Laravel in PHP, Go and Rust: seven differences a PHP developer will notice",
+      "description": "Laravel now comes in PHP, Go and Rust. The same small checks, run on each, show seven differences a PHP developer will notice, and what each one means when choosing between them. Read more",
+      "link": "https://freek.dev/3264-laravel-in-php-go-and-rust-seven-differences-a-php-developer-will-notice",
+      "pubDate": "2026-12-18T13:34:36.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -269,6 +344,21 @@
       "type": "blog"
     },
     {
+      "id": "b8dd9475fb28",
+      "title": "The Super Developer",
+      "description": "Stefan Priebsch argues that the success of AI coding agents may depend more on your automated tests, static analysis and architecture checks than on your choice of language model. Read more",
+      "link": "https://freek.dev/3263-the-super-developer",
+      "pubDate": "2026-12-17T13:57:34.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "f04031cd102b",
       "title": "datasette-enrichments-re2 0.2a0",
       "description": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite. Tags: regular-expressions, enrichments, pyodide, datasette, datasette-lite",
@@ -383,6 +473,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "d1b705a336b7",
+      "title": "Thoughts on Laravel Rust & Go",
+      "description": "My colleague Sebastian De Deyne shares his thoughts on Laravel in Rust and Go, weighing performance and stronger types against compile times and PHP ecosystem familiarity. He argues that Rust could lower infrastructure costs and change how we build applications, even when users notice little difference in speed. Read more",
+      "link": "https://freek.dev/3262-thoughts-on-laravel-rust-go",
+      "pubDate": "2026-12-16T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -597,6 +702,21 @@
       "type": "blog"
     },
     {
+      "id": "bb926c7e563e",
+      "title": "Laravel for Rust Keeps the Names. Here Are 10 Places Where the Behaviour Changes",
+      "description": "A practical look at ten places where Laravel for Rust behaves differently from PHP Laravel despite familiar names. The examples cover relationship loading, transaction side effects, scheduling, and validation, with fixes for each surprise. Read more",
+      "link": "https://freek.dev/3261-laravel-for-rust-keeps-the-names-here-are-10-places-where-the-behaviour-changes",
+      "pubDate": "2026-12-15T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "ab347674e554",
       "title": "The Next Step of the Ecosystem Security Team",
       "description": "This May, we announced the creation of the Ecosystem Security Team, funded by Alpha-Omega. Six months later, the team is expanding and undergoing a restructuring: I am very pleased to take on the role of Security Engineer in Residence (SEiR), and to lead the team for the next six months, following the tremendous work done by Volker Dusch. My name is Alexandre Daubois. I'm a php-src contributor and part of its security team, a member of the Symfony core team, and one of the maintainers of…",
@@ -716,6 +836,21 @@
       "type": "blog"
     },
     {
+      "id": "4b88d72757b1",
+      "title": "The impact of Chrome moving away from P-256 certificates",
+      "description": "Chrome plans to stop trusting certificate chains that use P-256 CA keys on March 15, 2027. We checked the impact on sites monitored by Oh Dear and explain when automatic renewal is enough, who needs to act, and how our certificate monitoring flags affected chains. Read more",
+      "link": "https://freek.dev/3260-the-impact-of-chrome-moving-away-from-p-256-certificates",
+      "pubDate": "2026-12-14T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "bb9242e96a16",
       "title": "BAIR at CDC 2026",
       "description": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. h2 {…",
@@ -789,6 +924,21 @@
       "type": "blog"
     },
     {
+      "id": "ede33d006ddc",
+      "title": "Three Languages, One Laravel: Which Should You Choose?",
+      "description": "Keith Damiani at Tighten compares Laravel in PHP, Go, and Rust, looking beyond benchmarks at concurrency, package maturity, and long-term maintenance costs. He explains when PHP remains the practical choice and when Go or Rust could suit a new service or a demanding part of an existing application. Read more",
+      "link": "https://freek.dev/3259-three-languages-one-laravel-which-should-you-choose",
+      "pubDate": "2026-12-13T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "eb467ee06914",
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "description": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; margin: 0; } .fdfo-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 20px 0 0; } .fdfo-plot { display:…",
@@ -843,6 +993,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f4c235a01831",
+      "title": "A Month Of Rust",
+      "description": "Tyler Hillery shares his first impressions after a month of learning Rust, with a focus on ownership, enums, and error handling. He also looks at how Cargo and helpful compiler messages make learning the language easier. Read more",
+      "link": "https://freek.dev/3257-a-month-of-rust",
+      "pubDate": "2026-12-12T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -931,6 +1096,21 @@
       "sourceUrl": "https://www.oreilly.com/radar/topics/ai-ml/feed/index.xml",
       "categories": [
         "IA"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2e9bbabc76ec",
+      "title": "A year ago, we fixed AI's bugs. Now AI finds ours.",
+      "description": "Sylvester Damgaard shares how an AI-assisted security audit at Geocodio found an SMS two-factor authentication bypass caused by a loose PHP comparison. He explains the fix and why stronger type systems can prevent this class of bug. Read more",
+      "link": "https://freek.dev/3256-a-year-ago-we-fixed-ais-bugs-now-ai-finds-ours",
+      "pubDate": "2026-12-11T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -1066,6 +1246,21 @@
         "IA"
       ],
       "image": "https://www.oreilly.com/radar/wp-content/uploads/sites/3/2026/12/image-15.png",
+      "type": "blog"
+    },
+    {
+      "id": "8c80b3ab67c2",
+      "title": "Rust Data Modelling Without Classes",
+      "description": "Tris Oaten from No Boilerplate shows how to model data in Rust without inheritance, using algebraic types, data normalization, and state machines to make invalid states unrepresentable. Read more",
+      "link": "https://freek.dev/3253-rust-data-modelling-without-classes",
+      "pubDate": "2026-12-10T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -1292,6 +1487,21 @@
       "type": "blog"
     },
     {
+      "id": "92ac133f9c7a",
+      "title": "Open-ended tools for infinite games",
+      "description": "Gordon Brander looks at what software tools can learn from open-ended systems like evolution. He argues for tools with composable parts that users can reprogram and adapt to new purposes. Read more",
+      "link": "https://freek.dev/3252-open-ended-tools-for-infinite-games",
+      "pubDate": "2026-12-09T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "3e4b51b30388",
       "title": "Why One-Shotting Doesn't Work for Real Data Engineering ft. Joseph Machado",
       "description": "This is the latest episode of the series, and we talk about AI for BI, why manual reviews are still needed in data engineering, why sometimes pen and paper works best with AI, when to use spec-driven development, what few skills he uses, if semantics are back, if Elixir is a good programming language for agents, and if Joseph chooses the language based on what the agents are good at.",
@@ -1405,6 +1615,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "62dc33a6c436",
+      "title": "Laravel Rust vs Laravel PHP: I Repeated the Official Benchmark on Hetzner VPS",
+      "description": "Hafiz Riaz repeats Laravel's official Rust benchmark on Hetzner servers, comparing Laravel Rust with Octane on FrankenPHP and PHP-FPM. He covers throughput, memory use, overload behaviour, and the limits of applying a small API benchmark to a real application. Read more",
+      "link": "https://freek.dev/3251-laravel-rust-vs-laravel-php-i-repeated-the-official-benchmark-on-hetzner-vps",
+      "pubDate": "2026-12-08T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"
@@ -1571,6 +1796,21 @@
       "type": "blog"
     },
     {
+      "id": "7f5e1d12ac4c",
+      "title": "Running Laravel Rust behind Nginx or Caddy, compared to PHP-FPM",
+      "description": "Mattias Geniar compares deploying Laravel Rust behind Nginx or Caddy with the familiar PHP-FPM setup. He walks through reverse proxy configuration, trusted proxies, and running the compiled app with systemd, including what changes for concurrency and deployments. Read more",
+      "link": "https://freek.dev/3248-running-laravel-rust-behind-nginx-or-caddy-compared-to-php-fpm",
+      "pubDate": "2026-12-07T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "dc62c76f66cc",
       "title": "Case Study: Picture perfect operations: How Symfony UX powers global photo booth logistics at KRUU",
       "description": "KRUU is the world's leading provider of mobile photo booths, handling tens of thousands of bookings for weddings, birthdays, and corporate events each year. Customers receive a photo booth prior to their event, assemble it in under five minutes, and…",
@@ -1689,6 +1929,21 @@
       "type": "blog"
     },
     {
+      "id": "f33ae8e0cbe3",
+      "title": "I rebuilt my website with Laravel Rust",
+      "description": "Abbas Ali shares how he moved his personal site from Jekyll to Laravel Rust to learn Rust on a real project. He covers file-based content, familiar Laravel patterns, the rough edges he hit, and deployment to Laravel Cloud. Read more",
+      "link": "https://freek.dev/3246-i-rebuilt-my-website-with-laravel-rust",
+      "pubDate": "2026-12-06T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "27f6cd2a9481",
       "title": "A Week of Symfony #1040 (November 30 – December 6, 2026)",
       "description": "This week, we published a Symfony 8.2 showcase that builds the same example app with Symfony 8.2, 8.1 and 7.4, showing that 8.2 saves about 1,900 lines of code. SymfonyCasts also announced a free course on Symfony 8.2 security upgrades. Meanwhile, the upcoming…",
@@ -1760,6 +2015,21 @@
         "IA"
       ],
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/7fed69f2-0eaa-4cbe-a717-c6a6d1d136e1_1672x941.png",
+      "type": "blog"
+    },
+    {
+      "id": "c67892c5b5a5",
+      "title": "Building is subtracting more than ever",
+      "description": "Our colleague Sebastian De Deyne shares Tim Van Damme’s comparison of design to sculpting marble: the work is in what you remove. Knowing what to subtract, and taking the time to do it, is what separates good from great. Read more",
+      "link": "https://freek.dev/3245-building-is-subtracting-more-than-ever",
+      "pubDate": "2026-12-05T12:30:00.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -1892,6 +2162,21 @@
         "IA"
       ],
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/5b0b15c6-bc75-4f0d-b3b4-c4666f4a2352_1672x941.png",
+      "type": "blog"
+    },
+    {
+      "id": "e4d803cf49d9",
+      "title": "A hands-on example of why I'm still using packages in the AI era",
+      "description": "A practical look at whether packages still make sense in the AI era, using Inertia UI Notifications as a test case. Read more",
+      "link": "https://freek.dev/3243-a-hands-on-example-of-why-im-still-using-packages-in-the-ai-era",
+      "pubDate": "2026-12-04T13:21:48.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
       "type": "blog"
     },
     {
@@ -2061,6 +2346,21 @@
       "description": "We've ported 44 of our PHP packages to Go, reusing the AI-assisted process we developed for our Rust ports. These are early 0.1 releases for Laravel Go and standalone Go projects, and we'd welcome feedback. Read more",
       "link": "https://freek.dev/3254-how-we-ported-our-packages-to-go-after-the-surprise-laravel-go-release",
       "pubDate": "2026-12-03T14:14:47.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "56a198d6676f",
+      "title": "ZTS is the future of PHP",
+      "description": "Benjamin Eberlei argues that PHP should move to ZTS-only builds as PHP 8.6 narrows the performance gap with NTS. He explains how this would simplify distribution builds and make ext/parallel easier to use. Read more",
+      "link": "https://freek.dev/3242-zts-is-the-future-of-php",
+      "pubDate": "2026-12-03T12:30:00.000Z",
       "source": "Freek Van der Herten",
       "sourceUrl": "https://freek.dev/feed",
       "categories": [

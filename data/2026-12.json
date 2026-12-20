@@ -2,6 +2,70 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "4320000f74df",
+      "title": "Gemini Helium : Google vient de transformer Google Slides en studio d’animation 🤯",
+      "description": "Google vient de dévoiler Gemini Helium, sa nouvelle intelligence artificielle, et ses capacités sont impressionnantes ! 🤯 Avec un seul prompt, Gemini Helium peut créer un film d’animation dans Google Slides, transformer un match de basket en terrain 3D interactif et générer des objets imprimables en 3D. Et selon Google, il atteint le meilleur score de Gemini Hydrogen avec plus de 40 % de tokens de sortie en moins. Gemini Helium est accessible gratuitement dans l'application Gemini via la…",
+      "link": "https://www.youtube.com/watch?v=Vp3glzDJZ6c",
+      "pubDate": "2026-12-19T18:04:15.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Vp3glzDJZ6c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Vp3glzDJZ6c"
+    },
+    {
+      "id": "b8ae9faed13c",
+      "title": "Pourquoi Netflix provoque volontairement des pannes ? 🤯",
+      "description": "Pourquoi Netflix provoque-t-il volontairement des pannes dans son infrastructure informatique ? Découvrez Chaos Monkey, un outil développé par Netflix pour simuler des défaillances de serveurs et tester la résilience de ses systèmes distribués. Cette approche, appelée Chaos Engineering, permet aux ingénieurs d'identifier les faiblesses d'une architecture avant qu'une véritable panne ne touche les utilisateurs. Une stratégie surprenante pour améliorer la fiabilité, la disponibilité et la…",
+      "link": "https://www.youtube.com/watch?v=gGDUbIexLKE",
+      "pubDate": "2026-12-19T15:00:11.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/gGDUbIexLKE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "gGDUbIexLKE"
+    },
+    {
+      "id": "4d9d65fa0e8f",
+      "title": "Apache Kafka expliqué en 60 secondes !",
+      "description": "À quoi sert Apache Kafka et pourquoi cette technologie est-elle si populaire dans les architectures distribuées ? Découvrez simplement comment Kafka permet aux applications de communiquer, de transmettre des événements et de traiter de grandes quantités de données en temps réel. Une introduction accessible pour comprendre le fonctionnement d'Apache Kafka, le message broker, l'event streaming et les architectures événementielles (Event-Driven Architecture). Abonnez-vous pour découvrir d'autres…",
+      "link": "https://www.youtube.com/watch?v=sF3NqBQwBsI",
+      "pubDate": "2026-12-19T13:00:30.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/sF3NqBQwBsI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "sF3NqBQwBsI"
+    },
+    {
+      "id": "ee02adce1f2e",
+      "title": "Mistral 5 vs DeepSeek : lequel est vraiment meilleur pour coder ?",
+      "description": "Mistral 5 Flash rivalise avec DeepSeek V4.1 Flash sur les benchmarks d'intelligence artificielle. Mais lequel est réellement meilleur pour coder ? 🇫🇷 VS 🇨🇳 Seulement 0,2 point d'écart au classement général d'Artificial Analysis, contre 5,9 points pour les agents de programmation. Et un détail important change la façon d'interpréter ces résultats… 🔗 https://mistral.ai/fr/news/mistral-5/ #MistralAI #DeepSeek #Programmation #IntelligenceArtificielle #Shorts",
+      "link": "https://www.youtube.com/watch?v=h9nOaH4GNSE",
+      "pubDate": "2026-12-19T10:00:04.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/h9nOaH4GNSE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "h9nOaH4GNSE"
+    },
+    {
       "id": "2b275a1e8f7b",
       "title": "Architecturer un assistant IA en PHP : deux ans de décisions, d'erreurs et d'améliorations M.BENHAÏM",
       "description": "Michaël BENHAÏM - Forum PHP 2026 Plus d'informations sur cette conférence : https://afup.org/talks/5738-architecturer-un-assistant-ia-en-php-deux-ans-de-decisions-d-erreurs-et-d-ameliorations Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
