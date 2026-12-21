@@ -2,6 +2,153 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "1744714446f6",
+      "title": "Twig 3.32.1 released",
+      "description": "Twig 3.32.1 is a security release that fixes four vulnerabilities. Upgrade now if you render untrusted templates in the sandbox, especially from an asynchronous server, or if you rely on the autoescape tag around macros or embed tags. High The deprecated…",
+      "link": "https://symfony.com/blog/twig-3-32-1-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:28:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "cbef43131e16",
+      "title": "CVE-2026-156288 Sandbox `__toString()` policy bypass via the array union and arithmetic operators",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description When the sandbox is enabled, Twig checks that the security policy allows the __toString() method of an object before converting…",
+      "link": "https://symfony.com/blog/cve-2026-156288-sandbox-tostring-policy-bypass-via-the-array-union-and-arithmetic-operators?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:11.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "989a0336ca0f",
+      "title": "CVE-2026-156287 Sandbox bypass when renders that use the `sandbox` tag or a sandboxed `include()` run interleaved",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description The deprecated sandbox tag and the deprecated sandboxed argument of the include() function enabled the sandbox with a single…",
+      "link": "https://symfony.com/blog/cve-2026-156287-sandbox-bypass-when-renders-that-use-the-sandbox-tag-or-a-sandboxed-include-run-interleaved?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:10.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a96486c69f28",
+      "title": "CVE-2026-156286 Macros, and blocks defined in macros, ignore the strategy of an enclosing autoescape tag",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description A macro defined inside an autoescape tag was escaped with the default strategy of the template, and ignored that tag:…",
+      "link": "https://symfony.com/blog/cve-2026-156286-macros-and-blocks-defined-in-macros-ignore-the-strategy-of-an-enclosing-autoescape-tag?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:10.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c3cf067fa267",
+      "title": "CVE-2026-156285 Blocks of embed tags ignore the strategy of an enclosing autoescape tag",
+      "description": "Affected versions Twig versions <3.32.1 are affected by this security issue. The issue has been fixed in Twig 3.32.1. Description The blocks of an embed tag were escaped with the default strategy of the template, and ignored an enclosing autoescape…",
+      "link": "https://symfony.com/blog/cve-2026-156285-blocks-of-embed-tags-ignore-the-strategy-of-an-enclosing-autoescape-tag?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T08:13:10.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a20098a32388",
+      "title": "Get Free Lifetime Access to Our Premium Resources",
+      "description": "(only 15 spots available)",
+      "link": "https://blog.dailydoseofds.com/p/get-free-lifetime-access-to-our-premium-996",
+      "pubDate": "2026-12-21T01:01:57.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!HI3p!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2149a8ff-5e8f-4a74-a1f6-eb2484f08a7d_1200x1200.webp",
+      "type": "blog"
+    },
+    {
+      "id": "bc855e0965dd",
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "description": "And a review of last year’s predictions",
+      "link": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+      "pubDate": "2026-12-20T23:22:10.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!PX9E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81c78f40-a856-446d-a470-833666ce1f5e_1448x1359.png",
+      "type": "blog"
+    },
+    {
+      "id": "e006ff0f05c8",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "description": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new…",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "pubDate": "2026-12-20T22:50:17.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "16a644b74bba",
+      "title": "DDEV: Docker-Powered Local Development Without the Docker Headaches",
+      "description": "Over the last few months I've written about a handful of local development tools here on the blog. Some run PHP natively on your machine, like Flock. Some use lightweight containers, like Lerd, which I run every day on Linux. They all chase the same goal: getting you from git clone to a working site...",
+      "link": "https://phparch.com/blog/ddev-docker-powered-local-development-without-the-docker-headaches",
+      "pubDate": "2026-12-20T16:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a2c09bdd234d",
+      "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+      "description": "AKA my final answer to Joshua Saxe and ideally an entire class of arguments",
+      "link": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from",
+      "pubDate": "2026-12-20T13:49:43.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/833cda3e-a5f0-4d1b-8ad7-17ba5e53b179_1672x941.png",
+      "type": "blog"
+    },
+    {
       "id": "33b009c83925",
       "title": "A Week of Symfony #1042 (December 14–20, 2026)",
       "description": "This week, Symfony 5.4.59, 6.4.53, 7.4.27, 8.1.15, and 8.2.2 maintenance versions were released, along with Symfony UX 3.9.1 and 2.36.5. Meanwhile, the upcoming Symfony 8.3 version added a #[RedirectFrom] attribute to the Routing component, allowed selecting…",
@@ -59,6 +206,34 @@
         "Web"
       ],
       "image": "https://github.com/OskarStark.png",
+      "type": "blog"
+    },
+    {
+      "id": "4f18525c53ab",
+      "title": "Trying to Avoid RSI and Misalignment",
+      "description": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’",
+      "link": "https://thezvi.substack.com/p/trying-to-avoid-rsi-and-misalignment",
+      "pubDate": "2026-12-19T15:49:08.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!ovQP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22faf688-b1d9-43f0-ab1f-d30f28b895ae_884x671.png",
+      "type": "blog"
+    },
+    {
+      "id": "1d8fd15e9adc",
+      "title": "State Attorneys General Sue to Halt AI R&D",
+      "description": "The attorneys general have a point.",
+      "link": "https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt",
+      "pubDate": "2026-12-18T22:36:35.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/64170e17-80f0-48e8-8ffb-18f23ed281db_1672x941.png",
       "type": "blog"
     },
     {
@@ -359,6 +534,20 @@
       "type": "blog"
     },
     {
+      "id": "360e58d5edaa",
+      "title": "AI #199: Lighting a Fire",
+      "description": "The pace of AI developments continues to accelerate.",
+      "link": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
+      "pubDate": "2026-12-17T13:57:00.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Kn-T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21a841e4-ec05-4227-af41-f57fe22a99b4_1199x665.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "f04031cd102b",
       "title": "datasette-enrichments-re2 0.2a0",
       "description": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Datasette Lite. Tags: regular-expressions, enrichments, pyodide, datasette, datasette-lite",
@@ -490,6 +679,20 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0a6464c5c530",
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "description": "Dario Amodei and his co-founders are having a moment in the spotlight.",
+      "link": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+      "pubDate": "2026-12-16T12:07:11.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!k9pA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a9f50b4-c10a-4ad9-a338-0038208afd2c_480x638.jpeg",
       "type": "blog"
     },
     {
@@ -687,6 +890,20 @@
       "type": "blog"
     },
     {
+      "id": "7753f07ce6df",
+      "title": "Almost Everybody Likes Astra 6.3",
+      "description": "To the extent that OpenAI was ever gone, OpenAI is back.",
+      "link": "https://thezvi.substack.com/p/almost-everybody-likes-astra-63",
+      "pubDate": "2026-12-15T13:54:39.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!MPA7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F70ff447b-f509-4498-a009-ebcf3a19aeb8_1672x941.png",
+      "type": "blog"
+    },
+    {
       "id": "4b10381f5a44",
       "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
       "description": "Socket's Threat Research team identified seven commits pushed directly to the main branch of the public bex-co/bex repository on December 15, 2026, that plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub Actions build logs into an exfiltration channel that requires no outbound network connection. bex is an open source, self-hosted deployment platform from bex.co,…",
@@ -821,6 +1038,20 @@
       "type": "blog"
     },
     {
+      "id": "589777e34a7d",
+      "title": "Astra 6.3: The System Card",
+      "description": "OpenAI has dropped yet another upgrade, so it’s time to read another system card.",
+      "link": "https://thezvi.substack.com/p/astra-63-the-system-card",
+      "pubDate": "2026-12-14T17:39:31.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!Vlin!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fedd474da-2152-416e-b6b5-08c5b58ea004_1672x941.png",
+      "type": "blog"
+    },
+    {
       "id": "30f6a7f6b98d",
       "title": "SymfonyOnline January 2027: 30 days until!",
       "description": "Only 30 days left until the global Symfony community gathers online for the 14th edition of SymfonyOnline January 2027! Join us from January 12 to 15 for 4 days of hands-on workshops, inspiring talks, and live Q&A sessions with speakers. Event schedule…",
@@ -924,6 +1155,20 @@
       "type": "blog"
     },
     {
+      "id": "14356c57ab78",
+      "title": "Risk Rises For Anthropic’s Model 7",
+      "description": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D.",
+      "link": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+      "pubDate": "2026-12-13T13:31:37.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!IamG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d0473b8-d01f-49b0-9843-6a4870d45a10_988x688.png",
+      "type": "blog"
+    },
+    {
       "id": "ede33d006ddc",
       "title": "Three Languages, One Laravel: Which Should You Choose?",
       "description": "Keith Damiani at Tighten compares Laravel in PHP, Go, and Rust, looking beyond benchmarks at concurrency, package maturity, and long-term maintenance costs. He explains when PHP remains the practical choice and when Go or Rust could suit a new service or a demanding part of an existing application. Read more",
@@ -995,6 +1240,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4e77aaa26120",
+      "title": "Alignment: Fake It Until You Make It",
+      "description": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors.",
+      "link": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+      "pubDate": "2026-12-12T17:30:39.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!HnYb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa61409ce-ba2b-49f6-a37d-24406135dc14_2048x1593.png",
       "type": "blog"
     },
     {
@@ -1084,6 +1343,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3dd5d1a8d1ed",
+      "title": "Pivots, Warnings and Revealed Preferences",
+      "description": "The warnings are not getting less ominous, or less timely.",
+      "link": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+      "pubDate": "2026-12-11T17:23:03.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!mS56!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5afa6237-ffbf-4c5c-b315-d0081bbe23dd_1200x561.jpeg",
       "type": "blog"
     },
     {
@@ -1232,6 +1505,20 @@
         "Programmation"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "068e05d9b3e7",
+      "title": "AI #198: Introduction to Cryptography",
+      "description": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the",
+      "link": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+      "pubDate": "2026-12-10T14:38:07.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!igPs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13b3e0bc-8e4d-4e0e-ad4a-55bbb5aaa3cf_705x1200.jpeg",
       "type": "blog"
     },
     {

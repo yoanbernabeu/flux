@@ -2,6 +2,153 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "e64c1fc5169e",
+      "title": "Analytics, réplication et IA chez Supabase avec Benjamin Coenen – partie 2",
+      "description": "Deuxième partie de l’interview de Benjamin Coenen, software engineer chez Supabase : vacuum et réplication, analytics avec les Open Table Formats, DuckDB et DuckLake, l’ETL en Rust qui réplique sans jamais perdre une ligne, la vie dans une entreprise totalement distribuée, et son usage de l’IA pour prototyper. Interview enregistrée au Studio Devoxx France, animée par Emmanuel Bernard. Début dans la partie 1. Chapitres 0:00 Intro 1:04 Vacuum, le garbage collector de Postgres 6:24 Réplication :…",
+      "link": "https://www.youtube.com/watch?v=I8KVi3OoKks",
+      "pubDate": "2026-12-21T10:12:57.000Z",
+      "source": "Devoxx France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCsVPQfo5RZErDL41LoWvk0A",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA",
+        "Cloud"
+      ],
+      "image": "https://i.ytimg.com/vi/I8KVi3OoKks/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "I8KVi3OoKks"
+    },
+    {
+      "id": "b3f1cd469b2a",
+      "title": "Claude Code : 5 outils d’IA qui changent tout en création 3D",
+      "description": "D'une simple photo à un robot boxeur qui te met un crochet : découvre les 5 outils d’IA qui révolutionnent la création 3D dans Blender 👇 • TRELLIS.2 (Microsoft) : photo vers modèle 3D réaliste • UniRig : squelette et rig automatique • Blender MCP : scène et ring créés avec Claude • Blender Skills : animation guidée par l'IA • Dream Loop : ajustement auto de l'éclairage Tu connaissais lequel ? Dis-le en commentaire ! #Shorts #IA #Blender3D #3D #IntelligenceArtificielle #TRELLIS2 #BlenderMCP…",
+      "link": "https://www.youtube.com/watch?v=TN-GVEXWH14",
+      "pubDate": "2026-12-21T10:00:13.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/TN-GVEXWH14/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "TN-GVEXWH14"
+    },
+    {
+      "id": "3a2c3f501d34",
+      "title": "La review qu'on aurait dû faire depuis toujours : la review à l'ère des agents IA -  Gaël CRISPYN",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5705-la-review-qu-on-aurait-du-faire-depuis-toujours-reprendre-sa-place-de-reviewer-humain-a-l-ere-des-agents-ia Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=Z9EkGavdLuQ",
+      "pubDate": "2026-12-21T06:00:20.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Z9EkGavdLuQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Z9EkGavdLuQ"
+    },
+    {
+      "id": "98693eec771e",
+      "title": "IA frugale : la meilleure IA est celle qu'on n'utilise pas - Lucile MOTHIRON - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5840-ia-frugale-la-meilleure-ia-est-celle-qu-on-n-utilise-pas Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=r2qJr0bbcxM",
+      "pubDate": "2026-12-20T18:00:13.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/r2qJr0bbcxM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "r2qJr0bbcxM"
+    },
+    {
+      "id": "98c27850cb19",
+      "title": "Anthropic vient de créer son propre langage de programmation !",
+      "description": "Anthropic, l’entreprise derrière Claude AI, vient de dévoiler Rattle, un nouveau langage de programmation open source inspiré de Rust. Sa particularité ? Il permet de prouver mathématiquement que le code respecte certaines exigences, jusqu’aux instructions machine exécutées par le processeur. Avec l’essor des agents IA et du code généré automatiquement, la vérification formelle pourrait transformer notre manière de développer des logiciels. Rattle est-il le futur de la programmation ? 🔗 GitHub…",
+      "link": "https://www.youtube.com/watch?v=35mtA2_a274",
+      "pubDate": "2026-12-20T17:00:25.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/35mtA2_a274/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "35mtA2_a274"
+    },
+    {
+      "id": "f0699019164c",
+      "title": "Pourquoi les serveurs ne sont jamais disponibles à 100 % ?",
+      "description": "Un service disponible à 99,9 % semble presque parfait. Pourtant, cela représente plus de 43 minutes d'indisponibilité par mois ! Découvrez pourquoi chaque neuf supplémentaire augmente les exigences techniques et peut faire grimper les coûts d'une infrastructure informatique. Dans ce Short, nous expliquons les principes de la haute disponibilité, de la redondance des serveurs, des SLA et de la tolérance aux pannes. Pourquoi les entreprises ne visent-elles pas systématiquement 100 % de…",
+      "link": "https://www.youtube.com/watch?v=AsRGMla3mq8",
+      "pubDate": "2026-12-20T15:00:07.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/AsRGMla3mq8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "AsRGMla3mq8"
+    },
+    {
+      "id": "1e1bbe5cca2d",
+      "title": "Claude Code pilote n'importe quelle appli… sans MCP 🤯",
+      "description": "CLI-Anything lit le code source d'une appli et en génère une CLI que Claude Code pilote : FreeCAD, Blender, LibreOffice… sans aucun MCP. Le piège : il faut le code source. Toi, tu brancherais quelle appli en premier ? #claudecode #mcp #ia #developpeur #opensource",
+      "link": "https://www.youtube.com/watch?v=P3uyTdJkT9w",
+      "pubDate": "2026-12-20T13:00:38.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/P3uyTdJkT9w/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "P3uyTdJkT9w"
+    },
+    {
+      "id": "fd24582a58c9",
+      "title": "Apprendre Rust en français – Épisode 3 : String et références (& et &mut)",
+      "description": "Épisode 3 de la série « Apprendre Rust en français » : on passe au texte avec String, et le texte nous amène tout droit à l'une des grandes idées de Rust, les références. Au programme : 🦀 &str et String : les deux types de texte en Rust (en PHP, on n'en a qu'un) 🦀 Créer et modifier une String (String::from, push_str, mut) 🦀 Pourquoi let copie = texte; rend la première variable inutilisable (move, propriété) 🦀 Prêter au lieu de donner : la référence & (emprunt, « borrowing ») 🦀 Prêter avec…",
+      "link": "https://www.youtube.com/watch?v=uhCDxBT0P_8",
+      "pubDate": "2026-12-20T12:45:07.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/uhCDxBT0P_8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "uhCDxBT0P_8"
+    },
+    {
+      "id": "2b87a20ff8a2",
+      "title": "Pourquoi Redis rend vos applications beaucoup plus rapides ? ⚡",
+      "description": "Pourquoi certaines applications répondent presque instantanément, même avec des milliers d'utilisateurs ? Découvrez comment Redis permet d'accélérer vos applications grâce à la mise en cache des données en mémoire vive, de réduire la charge sur votre base de données et d'améliorer les performances de votre backend. En seulement 60 secondes, comprenez les principes du caching, de l'invalidation du cache et de l'expiration des données (TTL). #Redis #Programmation #DeveloppementWeb #Backend…",
+      "link": "https://www.youtube.com/watch?v=ErRTYjdtqk8",
+      "pubDate": "2026-12-20T11:00:05.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ErRTYjdtqk8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ErRTYjdtqk8"
+    },
+    {
       "id": "4320000f74df",
       "title": "Gemini Helium : Google vient de transformer Google Slides en studio d’animation 🤯",
       "description": "Google vient de dévoiler Gemini Helium, sa nouvelle intelligence artificielle, et ses capacités sont impressionnantes ! 🤯 Avec un seul prompt, Gemini Helium peut créer un film d’animation dans Google Slides, transformer un match de basket en terrain 3D interactif et générer des objets imprimables en 3D. Et selon Google, il atteint le meilleur score de Gemini Hydrogen avec plus de 40 % de tokens de sortie en moins. Gemini Helium est accessible gratuitement dans l'application Gemini via la…",
@@ -145,6 +292,22 @@
         "DevOps"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "26e206fc89ba",
+      "title": "Ce n’est (probablement) pas pour vous",
+      "description": "Cette semaine a été très riche en nouveautés : OpenAI a présenté Skydive, une interface qui laisse ChatGPT contrôler votre Mac à partir d’une consigne dictée ou écrite.",
+      "link": "https://codecodecoders.substack.com/p/ce-nest-probablement-pas-pour-vous",
+      "pubDate": "2026-12-18T13:54:32.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!GYI8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a45ab32-4a99-42fd-a2b6-fbebcaa9bbe6_2912x1632.png",
       "type": "blog"
     },
     {
@@ -963,6 +1126,22 @@
       "image": "https://i.ytimg.com/vi/B6Tk1dJ2nKg/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "B6Tk1dJ2nKg"
+    },
+    {
+      "id": "85c18a980aa5",
+      "title": "76 secondes.",
+      "description": "Un agent de test a visé le vrai serveur de Hex. Mais aussi : Claude interdit en cryptanalyse, Nano Banana 3 et Exa à 7 milliards de dollars",
+      "link": "https://codecodecoders.substack.com/p/76-secondes",
+      "pubDate": "2026-12-11T14:52:53.000Z",
+      "source": "CodeCodeCoders",
+      "sourceUrl": "https://codecodecoders.substack.com/feed",
+      "categories": [
+        "Programmation",
+        "Web",
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!tRWe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F61e73a7b-a4d6-4b02-a0f0-37a9f73e1c61_2912x1632.png",
+      "type": "blog"
     },
     {
       "id": "4da66ff4a790",
