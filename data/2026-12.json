@@ -2,6 +2,119 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "601666ec1f58",
+      "title": "Fin 2026, où en est l’adoption de l’IA dans le développement logiciel ?",
+      "description": "Usage, gain ressenti et gain mesuré, goulot de review, qualité du code, coûts et organisation : le point sur l'IA dans le développement logiciel à partir d'une quarantaine de sources datées de juillet à décembre 2026, avec cinq pistes à tester dans votre équipe.",
+      "link": "https://blog.ippon.fr/2026/12/22/adoption-ia-developpement-logiciel-2026/",
+      "pubDate": "2026-12-22T10:04:14.000Z",
+      "source": "Ippon Technologies",
+      "sourceUrl": "https://blog.ippon.fr/feed/",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": "https://blog.ippon.fr/content/images/2026/12/couverture.png",
+      "type": "blog"
+    },
+    {
+      "id": "afc304913a1f",
+      "title": "Pourquoi Claude Code oublie tes instructions ?",
+      "description": "Pourquoi Claude Code oublie tes instructions au fil d'une conversation ? Le problème vient peut-être de sa fenêtre de contexte. Chaque message, chaque fichier lu et chaque résultat d'outil consomme une partie du contexte disponible. Quand celui-ci se remplit, Claude Code peut résumer automatiquement la conversation et perdre certains détails. C'est là qu'intervient le Context Engineering. Dans ce Short, découvre comment améliorer tes résultats avec Claude Code grâce à trois bonnes pratiques : ✅…",
+      "link": "https://www.youtube.com/watch?v=eQb772YT9wc",
+      "pubDate": "2026-12-22T10:00:29.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/eQb772YT9wc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "eQb772YT9wc"
+    },
+    {
+      "id": "3e45bd32e694",
+      "title": "Alors que tout accélère, nous avons choisi de ralentir - Xavier GORSE - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5801-alors-que-tout-accelere-nous-avons-choisi-de-ralentir Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=R9UadK09u28",
+      "pubDate": "2026-12-22T06:00:20.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/R9UadK09u28/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "R9UadK09u28"
+    },
+    {
+      "id": "dce76303b8d7",
+      "title": "Accompagner une équipe vers l'usage des agents : ce qui évolue et les nouveaux champs à couvrir",
+      "description": "Vos équipes confient de plus en plus de réalisations à des agents. Les ateliers, les objectifs et le coach restent, mais quatre champs s'ajoutent : une destination écrite, une équipe qui change, une vérification avant chaque palier, des rôles et une mesure traités à part. Et sept critères à tenir avant de déléguer.",
+      "link": "https://blog.octo.com/accompagner-une-equipe-vers-lusage-des-agents--ce-qui-evolue-et-les-nouveaux-champs-a-couvrir",
+      "pubDate": "2026-12-21T17:46:43.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "189d9ef6b508",
+      "title": "Comment une seule panne peut faire tomber toute une application ?",
+      "description": "Comment empêcher la panne d'un microservice de rendre une application entière inutilisable ? Découvrez le Circuit Breaker, un design pattern utilisé dans les architectures distribuées pour limiter les pannes en cascade et améliorer la résilience des applications. Inspiré du disjoncteur électrique, ce mécanisme permet d'isoler temporairement un service défaillant tout en maintenant les autres fonctionnalités opérationnelles. Un concept essentiel en architecture logicielle, développement backend…",
+      "link": "https://www.youtube.com/watch?v=ogC3dAZ5npI",
+      "pubDate": "2026-12-21T15:00:14.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ogC3dAZ5npI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ogC3dAZ5npI"
+    },
+    {
+      "id": "f213869d5d5c",
+      "title": "Sécurité de PHP, Caddy, FrankenPHP et Mercure : comment nous y contribuons",
+      "description": "Faille critique dans PHP, failles corrigées dans Caddy, FrankenPHP et Mercure : comment Les-Tilleuls.coop contribue à la sécurité de l'écosystème. Cet article, Sécurité de PHP, Caddy, FrankenPHP et Mercure : comment nous y contribuons, est paru en premier sur Les-Tilleuls.coop.",
+      "link": "https://les-tilleuls.coop/blog/securite-php-caddy-frankenphp-mercure",
+      "pubDate": "2026-12-21T13:44:00.000Z",
+      "source": "Les-Tilleuls.coop",
+      "sourceUrl": "https://les-tilleuls.coop/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "Cloud",
+        "IA"
+      ],
+      "image": "https://les-tilleuls.coop/wp-content/uploads/2026/12/securite-ecran-1024x683.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "554827dfc6dd",
+      "title": "Si l’IA fait le boulot, où est ma valeur ajoutée ?",
+      "description": "Depuis que je laisse l’IA s’occuper de la partie technique, je passe beaucoup plus de temps à fignoler les moindres détails. Et je peux enfin tester des idées que j’aurais laissées de côté autrefois. Mais, quand il faut mettre tout ça en production, de quelles compétences a-t-on encore besoin ? The post Si l’IA fait le boulot, où est ma valeur ajoutée ? appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/ia-valeur-ajoutee/",
+      "pubDate": "2026-12-21T12:09:04.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/uploads/2026/12/B2Biz-08-Jeremy-Muller-FR.mp4",
+      "type": "blog"
+    },
+    {
       "id": "e64c1fc5169e",
       "title": "Analytics, réplication et IA chez Supabase avec Benjamin Coenen – partie 2",
       "description": "Deuxième partie de l’interview de Benjamin Coenen, software engineer chez Supabase : vacuum et réplication, analytics avec les Open Table Formats, DuckDB et DuckLake, l’ETL en Rust qui réplique sans jamais perdre une ligne, la vie dans une entreprise totalement distribuée, et son usage de l’IA pour prototyper. Interview enregistrée au Studio Devoxx France, animée par Emmanuel Bernard. Début dans la partie 1. Chapitres 0:00 Intro 1:04 Vacuum, le garbage collector de Postgres 6:24 Réplication :…",
@@ -35,6 +148,21 @@
       "image": "https://i.ytimg.com/vi/TN-GVEXWH14/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "TN-GVEXWH14"
+    },
+    {
+      "id": "315a463ff40b",
+      "title": "Nostalgie numérique",
+      "description": "C’est comme s’il y avait une prise de conscience collective, qui se matérialisait peu à peu, par différentes touches, aussi bien en Europe qu’aux USA. J’ai compilé quelques liens : Internet Friends, une BD par XKCD bourrée de nostalgie sur les temps anciens du Web, le déferlement de l’IA et l’amitié. C’est un poil trop long et américano-centré (heureusement on a ExplainXKCD.com pour tout expliquer), mais c’est comme souvent très bien vu. Wikimedia.org, sur sa page de dons, explique que…",
+      "link": "https://standblog.org/blog/post/2026/12/21/Nostalgie-numerique",
+      "pubDate": "2026-12-21T09:30:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "3a2c3f501d34",

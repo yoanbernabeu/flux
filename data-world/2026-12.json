@@ -2,6 +2,152 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "23772324bb60",
+      "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
+      "description": "Socket's Threat Research Team has identified a supply chain attack targeting PyMilvus, the official Python SDK for the Milvus vector database, developed by Zilliz. The compromised release introduces a credential stealer designed to collect cloud credentials, source control tokens, environment variables, shell histories, and authentication material for AI developer tools. Socket's AI Scanner detected the malicious release, pymilvus@3.0.6, in just 3 minutes and 30 seconds after its publication to…",
+      "link": "https://socket.dev/blog/pymilvus-compromise?utm_medium=feed",
+      "pubDate": "2026-12-22T08:57:00.000Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/c90a7a6e2c78d4afa96d876f4dfde33adbd06572-940x501.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "e37105dd078f",
+      "title": "Symfony: The Fast Track, now for Symfony 8.2",
+      "description": "Six months ago, I announced the Symfony 8.1 edition of \"The Fast Track\", the most ambitious rewrite of the book since 2019. Today, the book moves to Symfony 8.2. Don't expect another rewrite. The guestbook did not change, and most chapters did not need to.…",
+      "link": "https://symfony.com/blog/symfony-the-fast-track-now-for-symfony-8-2?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-22T08:26:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "77021dadb6f5",
+      "title": "Quoting Artificial Analysis",
+      "description": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). &mdash; Artificial Analysis Tags: anthropic, claude,…",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "pubDate": "2026-12-21T23:59:32.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c4be88a329f7",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "description": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by…",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "pubDate": "2026-12-21T23:47:39.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "a4ffecbf7a52",
+      "title": "Build an AI Software Factory with Claude Code and Codex",
+      "description": "...using HarnessRouter and the Unified Harness Protocol (UHP) so different coding agents plan, build, review, and merge together.",
+      "link": "https://blog.dailydoseofds.com/p/build-an-ai-software-factory-with",
+      "pubDate": "2026-12-21T23:40:15.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!W8Wz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37190b89-18ed-4f59-8b53-efbc463ccbf1_2752x1536.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "b525f0f8cc38",
+      "title": "Hardening Neural Networks for Space",
+      "description": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing, a runtime defense that…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "pubDate": "2026-12-21T21:30:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
+      "type": "blog"
+    },
+    {
+      "id": "3486b9895503",
+      "title": "Learning Continually from Inference Compute",
+      "description": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically…",
+      "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "pubDate": "2026-12-21T20:54:00.000Z",
+      "source": "BAIR Blog",
+      "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg",
+      "type": "blog"
+    },
+    {
+      "id": "3dfe39ce7564",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "description": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3. Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube, datasette, datasette-lite",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "pubDate": "2026-12-21T20:27:51.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3810b4013e25",
+      "title": "MIRI Newsletter #128",
+      "description": "Things are moving fast. In just the three months since our last update, we’ve seen alarming demonstrations of what today’s AI systems are capable of, including huge mathematical advances that many thought were still decades away. We’ve also seen terrifying signs of accelerating recursive self-improvement in AI R&D. Yet we’ve also been heartened by fast-growing […] The post MIRI Newsletter #128 appeared first on Machine Intelligence Research Institute.",
+      "link": "https://intelligence.org/2026/12/21/miri-newsletter-128/",
+      "pubDate": "2026-12-21T18:37:17.000Z",
+      "source": "MIRI Blog",
+      "sourceUrl": "https://intelligence.org/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://mcusercontent.com/353906382677fa789a483ba9e/images/8a5962d8-9808-227f-24a4-d54e91bb9e3b.png",
+      "type": "blog"
+    },
+    {
+      "id": "4689b95154dd",
+      "title": "Symfony 8.2 curated new features",
+      "description": "Symfony 8.2.0 was released a few weeks ago. As for any other Symfony release, our backward compatibility promise applies and this means that you should be able to upgrade easily to 8.2 without changing anything in your code. During the last couple of months,…",
+      "link": "https://symfony.com/blog/symfony-8-2-curated-new-features?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-21T12:42:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "1744714446f6",
       "title": "Twig 3.32.1 released",
       "description": "Twig 3.32.1 is a security release that fixes four vulnerabilities. Upgrade now if you render untrusted templates in the sandbox, especially from an asynchronous server, or if you rely on the autoescape tag around macros or embed tags. High The deprecated…",
