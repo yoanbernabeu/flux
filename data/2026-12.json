@@ -2,6 +2,54 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "ec8225b3a7b9",
+      "title": "J’aurais aimé connaître ce dépôt GitHub avant d’utiliser Claude Code",
+      "description": "Tu utilises Claude Code ? Ce dépôt GitHub pourrait t’éviter des semaines de tâtonnement. 👀 Claude Code Best Practice rassemble des exemples de configuration et des bonnes pratiques pour exploiter pleinement ton agent IA. Dans cette vidéo, découvre comment : ✅ Optimiser ton fichier CLAUDE.md ⚙️ Automatiser tes tâches avec des workflows réutilisables 🤖 Déléguer des recherches à des sous-agents 🔗 Le dépôt GitHub : https://github.com/shanraisshan/claude-code-best-practice Et toi, tu utilises…",
+      "link": "https://www.youtube.com/watch?v=j0D9CZzEgBE",
+      "pubDate": "2026-12-23T10:00:24.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/j0D9CZzEgBE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "j0D9CZzEgBE"
+    },
+    {
+      "id": "b0009c315216",
+      "title": "Le progrès réside dans les BC Breaks - Gina BANYARD - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5773-le-progres-reside-dans-les-bc-breaks Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=ejzVxt9rfSw",
+      "pubDate": "2026-12-23T06:00:14.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ejzVxt9rfSw/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ejzVxt9rfSw"
+    },
+    {
+      "id": "89a67990cdd1",
+      "title": "Comment stocker des milliards de données sans saturer un serveur ? (Sharding)",
+      "description": "Comment gérer une base de données devenue trop volumineuse pour un seul serveur ? Le Sharding permet de répartir les données sur plusieurs serveurs afin d'améliorer les performances et la scalabilité d'une application. Découvrez simplement le fonctionnement du Sharding, ses avantages et les défis liés à la distribution des données dans une architecture distribuée. Abonnez-vous pour découvrir d'autres concepts de développement informatique et d'architecture logicielle. #Sharding #Database…",
+      "link": "https://www.youtube.com/watch?v=i69D00ICeHQ",
+      "pubDate": "2026-12-22T15:00:05.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/i69D00ICeHQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "i69D00ICeHQ"
+    },
+    {
       "id": "601666ec1f58",
       "title": "Fin 2026, où en est l’adoption de l’IA dans le développement logiciel ?",
       "description": "Usage, gain ressenti et gain mesuré, goulot de review, qualité du code, coûts et organisation : le point sur l'IA dans le développement logiciel à partir d'une quarantaine de sources datées de juillet à décembre 2026, avec cinq pistes à tester dans votre équipe.",
@@ -49,6 +97,21 @@
       "image": "https://i.ytimg.com/vi/R9UadK09u28/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "R9UadK09u28"
+    },
+    {
+      "id": "c18e97cb5182",
+      "title": "Recréer un \"system one model\" avec un LLM",
+      "description": "J’ai récemment parlé de Laya AI, un modèle open source de prise de décision, un system one model alternatif à Jev. Pour éviter de jongler avec divers services d’IA, je me suis demandé dans quelle mesure il était possible de reproduire le fonctionnement de ces modèles avec un LLM classique, type Claude ou Codex. Pour cela, nous allons reprendre l’exemple de l’article précédent et tenter de recréer la même API.",
+      "link": "https://www.jdecool.fr/blog/2026/12/22/recreer-un-system-one-model-avec-un-llm.html",
+      "pubDate": "2026-12-21T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "dce76303b8d7",

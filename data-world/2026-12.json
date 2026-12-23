@@ -2,6 +2,182 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "772401b2d9ab",
+      "title": "Quoting Boris Cherny",
+      "description": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term…",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "pubDate": "2026-12-23T10:29:47.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4ec60244401d",
+      "title": "★ Spatie 2026 year in review",
+      "description": "One last dispatch for the year: what we've done and what's next. 2026 in numbers 1 new product: There There 2 people joined our team: Nick &amp; Nico 3 names now start with \"Nic\": annoying on Slack 4 is the latest Ray major version: rewritten in Rust Let's fast forward: 21 new PHP packages 51 packages ported to Go 67 packages ported to Rust 1,869 releases across all languages More numbers? Alex gathered a bunch of stats to answer those stirring questions that have kept you up at night. How long…",
+      "link": "https://freek.dev/3271-spatie-2026-year-in-review",
+      "pubDate": "2026-12-23T09:33:58.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "e73070134a65",
+      "title": "Your Legacy Tests Might Test Nothing, with Michał Kurzeja",
+      "description": "In this episode, Scott talks with Michał Kurzeja about Accesto's PHP Upgrade Blockers Survey 2026: why more teams cite business blockers than technical ones, how to spot legacy tests with no assertions and check AI-written tests with mutation testing, and when five minutes of downtime beats a costly...",
+      "link": "https://phparch.com/podcast/community-corner/episode/your-legacy-tests-might-test-nothing-with-michal-kurzeja",
+      "pubDate": "2026-12-23T05:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "94e214db40be",
+      "title": "Six Key Metrics for AI Agent Evaluation",
+      "description": "...explained with code!",
+      "link": "https://blog.dailydoseofds.com/p/six-key-metrics-for-ai-agent-evaluation-8ae",
+      "pubDate": "2026-12-23T00:19:36.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!JzI8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F24f9cca2-a52d-448c-8c0e-6a47d68dcdf9_2752x1536.png",
+      "type": "blog"
+    },
+    {
+      "id": "92c366383e30",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "description": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter…",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "pubDate": "2026-12-22T23:58:27.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eb850db32ab8",
+      "title": "datasette-export-database 0.3a3",
+      "description": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "pubDate": "2026-12-22T23:57:20.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9a919a35cbf8",
+      "title": "llm-anthropic 0.32",
+      "description": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "pubDate": "2026-12-22T23:53:09.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f4b33855187d",
+      "title": "asgi-gzip 0.4",
+      "description": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette, gzip, asgi, pyodide",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "pubDate": "2026-12-22T23:49:26.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "2192cb1cca4e",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "description": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+      "link": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "pubDate": "2026-12-22T21:29:01.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!joAc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12f8caf4-8e13-4081-9015-29b902f61287_1456x819.webp",
+      "type": "blog"
+    },
+    {
+      "id": "ce86768884a5",
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "description": "Whether Anthropic’s avowed intentions at AI safety were ever genuine, I do not know.",
+      "link": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "pubDate": "2026-12-22T20:40:37.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/0c926b9b-b577-4bea-8120-b66408f3a129_1763x1569.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "0de3624228a7",
+      "title": "CouchDB: The Database You Talk to Over HTTP (and Why We Use It for Mobile)",
+      "description": "Last time, I wrote about Laravel MongoDB and how it lets you use Eloquent on top of a document database. This time I want to talk about a different document database, one we use ourselves for mobile work: Apache CouchDB. CouchDB doesn't get as much attention as MongoDB in PHP circles, and I think th...",
+      "link": "https://phparch.com/blog/couchdb-the-database-you-talk-to-over-http-and-why-we-use-it-for-mobile",
+      "pubDate": "2026-12-22T16:34:10.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "f33d3638df64",
+      "title": "How bad might things get?",
+      "description": "Answering a question from one of my heroes",
+      "link": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "pubDate": "2026-12-22T14:52:47.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!KPw3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F980a9169-624a-4c15-8add-23d7cf8325b1_1169x582.png",
+      "type": "blog"
+    },
+    {
       "id": "23772324bb60",
       "title": "PyMilvus Supply Chain Attack Targets Cloud and AI Developer Credentials",
       "description": "Socket's Threat Research Team has identified a supply chain attack targeting PyMilvus, the official Python SDK for the Milvus vector database, developed by Zilliz. The compromised release introduces a credential stealer designed to collect cloud credentials, source control tokens, environment variables, shell histories, and authentication material for AI developer tools. Socket's AI Scanner detected the malicious release, pymilvus@3.0.6, in just 3 minutes and 30 seconds after its publication to…",
@@ -24,6 +200,21 @@
       "pubDate": "2026-12-22T08:26:00.000Z",
       "source": "Symfony Blog",
       "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1d2a2e973367",
+      "title": "PHP 8.6 Is Out: Time to Brush Up on PHP, and Help Everyone Join PHP",
+      "description": "The PHP Foundation-supported Onboarding Initiative Special Interest Group, aka the Onboarding SIG, has published the first version of the new onboarding book, at php-books.net. It is named The PHP Books, for people who are new to coding or new to PHP. It is released just after PHP 8.6 was released on November 19, 2026, which is a good reason to revisit the language. Whether you have never written a line of it or have not opened a PHP project in years, a new release is a natural moment to check…",
+      "link": "https://thephp.foundation/blog/2026/12/22/new-onboarding-books/",
+      "pubDate": "2026-12-22T00:00:00.000Z",
+      "source": "The PHP Foundation",
+      "sourceUrl": "https://thephp.foundation/atom.xml",
       "categories": [
         "Programmation",
         "Web"
@@ -119,6 +310,20 @@
       "type": "blog"
     },
     {
+      "id": "0502edb11bec",
+      "title": "Write Wedding",
+      "description": "Something strange and wonderful happened on the way to doing chip design work.",
+      "link": "https://thezvi.substack.com/p/write-wedding",
+      "pubDate": "2026-12-21T20:02:03.000Z",
+      "source": "Don't Worry About the Vase",
+      "sourceUrl": "https://thezvi.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!W8hj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff39f40b-62cd-407c-ac18-0bbf6bd089c5_960x1200.jpeg",
+      "type": "blog"
+    },
+    {
       "id": "3810b4013e25",
       "title": "MIRI Newsletter #128",
       "description": "Things are moving fast. In just the three months since our last update, we’ve seen alarming demonstrations of what today’s AI systems are capable of, including huge mathematical advances that many thought were still decades away. We’ve also seen terrifying signs of accelerating recursive self-improvement in AI R&D. Yet we’ve also been heartened by fast-growing […] The post MIRI Newsletter #128 appeared first on Machine Intelligence Research Institute.",
@@ -130,6 +335,20 @@
         "IA"
       ],
       "image": "https://mcusercontent.com/353906382677fa789a483ba9e/images/8a5962d8-9808-227f-24a4-d54e91bb9e3b.png",
+      "type": "blog"
+    },
+    {
+      "id": "8eedf35df698",
+      "title": "Pay me nine figures and nobody gets hurt",
+      "description": "Greed, out in the open",
+      "link": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+      "pubDate": "2026-12-21T15:38:48.000Z",
+      "source": "Marcus on AI",
+      "sourceUrl": "https://garymarcus.substack.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!oEMT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZ47K3AaQAADeyi.jpg",
       "type": "blog"
     },
     {
@@ -218,6 +437,21 @@
       "categories": [
         "Programmation",
         "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "1d365f8435df",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "description": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery, where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously large responses, or tarpit URLs that tie up your client by…",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "pubDate": "2026-12-21T04:55:00.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
       ],
       "image": null,
       "type": "blog"
