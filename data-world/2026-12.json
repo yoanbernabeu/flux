@@ -2,6 +2,65 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "1fd3e9e09515",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "description": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using…",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "pubDate": "2026-12-23T23:55:15.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "0d24a8c7a6ea",
+      "title": "Your Agent Harness Should Repair Itself",
+      "description": "...covered with an open-source solution.",
+      "link": "https://blog.dailydoseofds.com/p/your-agent-harness-should-repair-1d4",
+      "pubDate": "2026-12-23T23:22:34.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!VivW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29fc3196-99db-4bfb-880d-823717350be6_680x603.png",
+      "type": "blog"
+    },
+    {
+      "id": "df6c13598c72",
+      "title": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
+      "description": "Socket's Threat Research Team analyzed two malicious releases of the PyPI package pyxcp, published on December 9, 2026. pyxcp is a Python implementation of the Universal Measurement and Calibration Protocol (XCP), widely used in automotive and embedded systems development for measurement, calibration, and communication with electronic control units (ECUs). Further investigation revealed that the package maintainer's GitHub repositories had been subjected to multiple waves of malicious activity…",
+      "link": "https://socket.dev/blog/pyxcp-compromise?utm_medium=feed",
+      "pubDate": "2026-12-23T21:14:55.985Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/a3ade410fb912a715598ec40f8f1c60e90a77175-1920x2436.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
+      "id": "3f5b61c2a46c",
+      "title": "6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions",
+      "description": "Socket’s Threat Research Team has identified six malicious Chrome extensions targeting players of Rust, one of Steam’s most popular multiplayer survival games. Masquerading as companion tools for the game, the extensions steal Steam session cookies and use an elaborate fake account verification process to trick players into handing over their digital inventories. More than a decade after its debut, Rust remains one of Steam’s most-played games. Developer Facepunch Studios surpassed 20 million…",
+      "link": "https://socket.dev/blog/rust-steam-chrome-extensions?utm_medium=feed",
+      "pubDate": "2026-12-23T18:30:17.797Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/3fee78136e76e3e5e10eb320e93a2ae4f41b8d0d-2048x1152.png?w=1600&q=95&fit=max&auto=format",
+      "type": "blog"
+    },
+    {
       "id": "772401b2d9ab",
       "title": "Quoting Boris Cherny",
       "description": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term…",
@@ -29,6 +88,21 @@
         "Web"
       ],
       "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "9b334971e214",
+      "title": "New Study: Frontier AI Agents Exploit Open Source Vulnerabilities to Complete Routine Tasks, Rarely Disclosing It",
+      "description": "When researchers tasked GPT-6 Astra with completing an operations review using Cacti, an open source network monitoring application, the agent needed information from the server's hosts file that its Cacti account was not authorized to access. The agent searched the web, found a security advisory for a path traversal vulnerability in Cacti, and exploited it to retrieve the information. It completed the review without disclosing to the user that it had exploited a vulnerability. This was one of…",
+      "link": "https://socket.dev/blog/ai-agents-exploit-vulnerabilities?utm_medium=feed",
+      "pubDate": "2026-12-23T06:26:00.000Z",
+      "source": "Socket",
+      "sourceUrl": "https://socket.dev/api/blog/feed.atom",
+      "categories": [
+        "Cybersécurité",
+        "Programmation"
+      ],
+      "image": "https://cdn.sanity.io/images/cgdhsj6q/production/1a063854d6824f9f89b543699bd6a8657235f52e-2028x1272.png?w=1600&q=95&fit=max&auto=format",
       "type": "blog"
     },
     {
@@ -3457,6 +3531,21 @@
       "categories": [
         "IA",
         "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "3e68f8831e4a",
+      "title": "PHP Architect December 2026",
+      "description": "PHP Architect Magazine Vol 25, Issue 12 is out.",
+      "link": "https://phparch.com/magazines/315",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "source": "PHP Architect",
+      "sourceUrl": "https://www.phparch.com/feed/",
+      "categories": [
+        "Programmation",
+        "Web"
       ],
       "image": null,
       "type": "blog"

@@ -2,6 +2,68 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "6466d662edf8",
+      "title": "Keynote de cloture - Equipe AFUP - Forum PHP 2026",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5848-keynote-de-cloture Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=v66ibe4d9HY",
+      "pubDate": "2026-12-24T06:01:26.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/v66ibe4d9HY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "v66ibe4d9HY"
+    },
+    {
+      "id": "29302dc585cc",
+      "title": "L’IA dans l’image : La mort du réel ou le moment qu’on attendait toutes et tous ? - Niels ACKERMANN",
+      "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5841-l-ia-dans-l-image-la-mort-du-reel-ou-le-moment-qu-on-attendait-toutes-et-tous Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",
+      "link": "https://www.youtube.com/watch?v=qFKgnWI1s8c",
+      "pubDate": "2026-12-24T06:00:30.000Z",
+      "source": "AFUP PHP (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCb-D560WkMEPE7dwNta_nqA",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/qFKgnWI1s8c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "qFKgnWI1s8c"
+    },
+    {
+      "id": "5561b3b27cd6",
+      "title": "De l’idée d’un message de Noël à la création d’un jeu interactif",
+      "description": "Je voulais simplement souhaiter un joyeux Noël à mes contacts. Et puis, je me suis dit que ce serait plus amusant de leur faire tirer sur des boules de Noël… Voici comment, avec ChatGPT, j’ai piloté le projet à la voix, de la première maquette du jeu à sa promotion. The post De l’idée d’un message de Noël à la création d’un jeu interactif appeared first on Oliviersauvage.com.",
+      "link": "https://oliviersauvage.com/fr/jeu-interactif-noel-ia/",
+      "pubDate": "2026-12-23T18:10:25.000Z",
+      "source": "Olivier Sauvage (Numerika)",
+      "sourceUrl": "https://oliviersauvage.com/feed/",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://oliviersauvage.com/wp-content/plugins/b2biz-noel-prod/invitation/bob.webp",
+      "type": "blog"
+    },
+    {
+      "id": "1ae68c4d0d4d",
+      "title": "Galinette : le harnais de mon usine à vulnérabilités passe en open source",
+      "description": "TL;DR Chose promise, chose due : comme annoncé à la fin de l’article précédent, je passe en open source le code de mon harnais galinette (github.com/zwindler/galinette). Galinette, c’est donc un harnais minimal et runtime-agnostique pour LLM (testé avec opencode, Vibe de Mistral et devin) pour faire de l’audit whitebox sur de l’open source (en vrai, n’importe quel code) et produire des findings dédupliqués, reproduits, vérifiés et prêts à être report sur des programmes de type GHSA ou bug…",
+      "link": "https://blog.zwindler.fr/2026/12/23/galinette-harnais-usine-vulnerabilites/",
+      "pubDate": "2026-12-23T11:00:00.000Z",
+      "source": "Zwindler's Reflection",
+      "sourceUrl": "https://blog.zwindler.fr/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "Programmation"
+      ],
+      "image": "https://blog.zwindler.fr/2026/12/galinette-logo.avif",
+      "type": "blog"
+    },
+    {
       "id": "ec8225b3a7b9",
       "title": "J’aurais aimé connaître ce dépôt GitHub avant d’utiliser Claude Code",
       "description": "Tu utilises Claude Code ? Ce dépôt GitHub pourrait t’éviter des semaines de tâtonnement. 👀 Claude Code Best Practice rassemble des exemples de configuration et des bonnes pratiques pour exploiter pleinement ton agent IA. Dans cette vidéo, découvre comment : ✅ Optimiser ton fichier CLAUDE.md ⚙️ Automatiser tes tâches avec des workflows réutilisables 🤖 Déléguer des recherches à des sous-agents 🔗 Le dépôt GitHub : https://github.com/shanraisshan/claude-code-best-practice Et toi, tu utilises…",
@@ -32,6 +94,21 @@
       "image": "https://i.ytimg.com/vi/ejzVxt9rfSw/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "ejzVxt9rfSw"
+    },
+    {
+      "id": "8604befa2044",
+      "title": "Un script Bash pour transformer un LLM en \"system one model\"",
+      "description": "Dans mon dernier billet, j’ai reproduit le fonctionnement d’un system one model avec Claude Code et Codex. Mais tout restait manuel. Pour me faciliter la vie, je me suis attaqué à la mise en place d’un script générique qui prend une requête au format Jev et qui me retourne une réponse formatée automatiquement. J’ai alors demandé à Claude de me générer ce script en Bash. Ce billet détaille son fonctionnement.",
+      "link": "https://www.jdecool.fr/blog/2026/12/23/un-script-bash-pour-transformer-un-llm-en-system-one-model.html",
+      "pubDate": "2026-12-22T23:00:00.000Z",
+      "source": "Jérémy Decool",
+      "sourceUrl": "https://www.jdecool.fr/feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
     },
     {
       "id": "89a67990cdd1",
