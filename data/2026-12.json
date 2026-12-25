@@ -2,6 +2,262 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "b49922dae9c8",
+      "title": "Laravel augmenté par l'IA — Épisode 10 : Les skills avancés",
+      "description": "🚀 Épisode 10 de Laravel augmenté avec l'IA : les Skills avancées de Claude Code. Dans l'épisode précédent, on a créé des commandes personnalisées. Aujourd'hui, on ouvre le capot. On reprend notre commande /commit et on la transforme en une vraie Skill qui, avant chaque commit : → formate le code avec Pint → vérifie les types avec PHPStan → lance les tests avec un seuil de couverture à 80 % → bloque le commit si un fichier modifié n'est pas assez testé Le vrai sujet de l'épisode : savoir quoi…",
+      "link": "https://www.youtube.com/watch?v=qOXctpvB50U",
+      "pubDate": "2026-12-24T13:50:29.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/qOXctpvB50U/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "qOXctpvB50U"
+    },
+    {
+      "id": "79cbb349bd13",
+      "title": "Épisode 7 - Laravel 13 E-commerce Vue.js - Refactor avec le Builder Pattern",
+      "description": "Dans ce septième épisode, on construit la Product Listing Page complète : filtres dynamiques, tri par stock, et carte produit soignée — le tout structuré autour d'un ProductQueryBuilder dédié. Ce qu'on couvre • Création d'un ProductQueryBuilder réutilisable et scalable • Filtrage des produits en stock avec whereHas et tri via join • Extension du modèle Product de Lunar et enregistrement via ModelManifest • Eager loading des tags et médias • Composant ProductCard Vue avec zoom image et badges •…",
+      "link": "https://www.youtube.com/watch?v=s7DJlV8P4NI",
+      "pubDate": "2026-12-24T13:50:29.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/s7DJlV8P4NI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "s7DJlV8P4NI"
+    },
+    {
+      "id": "f818a50e64a3",
+      "title": "Laravel augmenté par l'IA — Épisode 5 : Coder avec l’IA sans perdre le contrôle",
+      "description": "Lien vers le projet : https://github.com/ludoguenet/team-invitations L’IA peut écrire du code très rapidement. Mais est-ce qu’on doit la laisser décider de toute notre architecture ? 🤔 Dans cette vidéo, je construis une feature de système d’invitations pour une application Laravel avec l’aide d’un agent IA. Le but n’est pas de faire du « vibe coding » et d’accepter tout ce que l’IA propose. À la place, je vous montre une approche différente : * partir d’une application Laravel existante *…",
+      "link": "https://www.youtube.com/watch?v=vRmndT6GJ6Y",
+      "pubDate": "2026-12-24T13:50:29.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/vRmndT6GJ6Y/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "vRmndT6GJ6Y"
+    },
+    {
+      "id": "87319a1d7093",
+      "title": "Épisode 8 - Laravel 13 E-commerce Vue.js - Gestion des prix",
+      "description": "Dans ce huitième épisode, on implémente la gestion des prix dans notre e-commerce : structure des données dans Lunar, affichage côté frontend, et ajout du tri et du filtre par prix. Ce qu'on couvre • Structure des tables lunar_prices et lunar_product_variants et relation polymorphique priceable_type • Chargement des prix via variants.prices.currency et affichage dans les cards • Formatage du prix avec Intl.NumberFormat dans une computed Vue • Tri par prix (jointures SQL sur les variantes et les…",
+      "link": "https://www.youtube.com/watch?v=wKO0l8sUTjY",
+      "pubDate": "2026-12-24T13:50:29.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/wKO0l8sUTjY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "wKO0l8sUTjY"
+    },
+    {
+      "id": "f0287025c2e7",
+      "title": "Épisode 16 - Laravel 13 E-commerce Vue.js - Checkout & gestion des adresses de facturation/livraison",
+      "description": "Première partie du checkout de notre boutique Laravel 13 : on enregistre l'adresse de facturation et l'adresse de livraison directement dans le panier, avec Lunar PHP, Inertia et Vue.js. Au programme : • Création du CheckoutController et de la page de checkout • Double formulaire facturation / livraison, avec l'option « adresse identique » • Paniers livrables ou produits digitaux : une livraison facultative • Validation conditionnelle dans une Form Request • Formulaires typés avec Wayfinder et…",
+      "link": "https://www.youtube.com/watch?v=wa23tOmnN8g",
+      "pubDate": "2026-12-24T13:50:29.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/wa23tOmnN8g/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "wa23tOmnN8g"
+    },
+    {
+      "id": "f8f3f301cecd",
+      "title": "Épisode 2 - Laravel 13 E-commerce Vue.js - Menu catalogue et navigation dynamique",
+      "description": "Dans ce deuxième épisode, on construit le menu catalogue de notre e-commerce : structure Collection Groups / Collections dans LunarPHP, navigation multi-niveaux et gestion de l'active state côté Vue.js. Ce qu'on couvre • Comprendre la structure Collection Groups / Collections dans LunarPHP • Construire un menu multi-niveaux avec catégories imbriquées • Générer une navigation dynamique avec Vue.js + Inertia • Gérer l'active state pour améliorer l'expérience utilisateur Code source → Branche…",
+      "link": "https://www.youtube.com/watch?v=x906rbbHK-0",
+      "pubDate": "2026-12-24T13:50:29.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/x906rbbHK-0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "x906rbbHK-0"
+    },
+    {
+      "id": "d903f7ab5cae",
+      "title": "Épisode 5 - Laravel 13 E-commerce Vue.js - Affichage des produits, tags et images",
+      "description": "Dans ce cinquième épisode, on affiche les produits d'une collection côté frontend : récupération des données, typage TypeScript, composant ProductCard, et gestion des images avec Spatie Media Library. Ce qu'on couvre • Récupération des produits publiés liés à une collection avec eager loading • Typage TypeScript du modèle Product et de ses attribute_data • Création du composant ProductCard avec grille Tailwind responsive • Affichage des tags et des images optimisées • Extension propre du modèle…",
+      "link": "https://www.youtube.com/watch?v=W-HVEu2OuWc",
+      "pubDate": "2026-12-24T13:50:25.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/W-HVEu2OuWc/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "W-HVEu2OuWc"
+    },
+    {
+      "id": "1c23b45b2f63",
+      "title": "Laravel augmenté par l'IA — Épisode 12 : Le Ticket Piégé",
+      "description": "Un simple ticket de support peut-il pousser votre agent IA à divulguer l'IBAN d'un autre client ? Oui, et je vous le montre en direct avec le SDK IA de Laravel. Dans cet épisode, un agent de helpdesk lit un ticket piégé (prompt injection), consulte une facture qui n'appartient pas au client et déclenche un remboursement sans validation. Ensuite, on corrige tout avec les outils que Laravel fournit déjà. Au programme : • Pourquoi un LLM ne sépare pas les instructions des données • L'attaque…",
+      "link": "https://www.youtube.com/watch?v=O1UthyUiGpA",
+      "pubDate": "2026-12-24T13:50:21.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/O1UthyUiGpA/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "O1UthyUiGpA"
+    },
+    {
+      "id": "c8a84180ef3a",
+      "title": "Épisode 14 - Laravel 13 E-commerce Vue.js - Page du panier",
+      "description": "Dans ce quatorzième épisode, nous construisons une page panier complète avec gestion des quantités et suppression des lignes. L’objectif est de créer une page dédiée (/cart), d’enrichir les données partagées avec les totaux et les miniatures des produits, et de permettre à l’utilisateur de modifier ou supprimer ses articles directement depuis le panier. Ce que nous couvrons • Ajout des routes : • GET /cart • PATCH update-cart-line • DELETE delete-cart-line/{line} • Mise en place de la méthode…",
+      "link": "https://www.youtube.com/watch?v=S59oJ7eIW08",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/S59oJ7eIW08/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "S59oJ7eIW08"
+    },
+    {
+      "id": "d7e786333d84",
+      "title": "Épisode 11 - Laravel 13 E-commerce Vue.js - Variations de produit (back-end)",
+      "description": "Dans ce onzième épisode, on voit la partie back-end des variations de produits. Il me semble important de montrer comment LunarPHP fonctionne à la fois côté du panel d'administration mais aussi manuellement en faisant des détours sur l'architecture adoptée par le package. Ce qu'on couvre • Création de variations sur le panel d'admin Lunar • Création de variations pour les produits de façon manuelle • Découverte de l'architecture et des relations entre les modèles • Ajout de 2 options grammageet…",
+      "link": "https://www.youtube.com/watch?v=TeuXDjZUH28",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/TeuXDjZUH28/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "TeuXDjZUH28"
+    },
+    {
+      "id": "fa3f3b2a39a1",
+      "title": "Laravel augmenté par l'IA — Épisode 8 : La Ralph Wiggum Technique",
+      "description": "Et si vous arrêtiez de demander à votre agent IA de réussir du premier coup ? C'est l'idée derrière la Ralph Wiggum Technique. On donne une tâche à l'agent. Il travaille. Il lance les tests. Il constate ce qui ne va pas. Il corrige. Puis il recommence. Encore. Et encore. Chaque itération repart avec un contexte frais, tandis que l'état du projet — le code, les tests, les fichiers de spec — reste disponible pour la prochaine passe. Dans cet épisode, je mets cette approche en pratique sur une…",
+      "link": "https://www.youtube.com/watch?v=Y2WdLjZ4t4A",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Y2WdLjZ4t4A/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Y2WdLjZ4t4A"
+    },
+    {
+      "id": "c0550e03ade0",
+      "title": "Épisode 6 - Laravel 13 E-commerce Vue.js - Tris et filtres des produits",
+      "description": "Dans ce sixième épisode, on implémente les tris et filtres sur la page collection : architecture du CatalogueMenuService, gestion des relations parent/enfant dans Lunar, et navigation dynamique avec Wayfinder. Ce qu'on couvre • Comprendre les Collection Groups et les collections parent/enfant infinies • Attributs personnalisés dynamiques sur les collections • Construction d'un CatalogueMenuService réutilisable • Partage des données globalement avec Inertia • Génération du menu catalogue…",
+      "link": "https://www.youtube.com/watch?v=bEgN7d0FD_s",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/bEgN7d0FD_s/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "bEgN7d0FD_s"
+    },
+    {
+      "id": "16b2dee11cf8",
+      "title": "Laravel augmenté par l'IA — Épisode 11 : Passer le relais",
+      "description": "Et si votre agent IA confiait la revue de code à un autre agent ? Dans cet épisode, on met les sous-agents découverts dans l'épisode 1 au service de nos skills Claude Code. On construit une skill de revue de pull request qui s'exécute dans un sous-agent isolé : il ne voit pas l'historique de la conversation, analyse le diff en lecture seule et ne renvoie que cinq points de synthèse. Au programme : • context: fork, pour isoler une skill dans un sous-agent • agent: Explore, un profil en lecture…",
+      "link": "https://www.youtube.com/watch?v=cBzwDJWNnG8",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/cBzwDJWNnG8/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "cBzwDJWNnG8"
+    },
+    {
+      "id": "6220e20f45cf",
+      "title": "Épisode 9 - Laravel 13 E-commerce Vue.js - Pagination et infinite scroll",
+      "description": "Dans ce neuvième épisode, on remplace la récupération brute des produits par une pagination Laravel et on implémente l'infinite scroll d'Inertia v3. On construit aussi un composant Slider réutilisable avec Reka UI pour le filtre de prix. Ce qu'on couvre • Création d'un composant Slider réutilisable avec Reka UI (headless) pour la plage de prix • Remplacement du get() par paginate() dans le Query Builder • Mise en place de l'infinite scroll avec Inertia::scroll() et le composant InfiniteScroll •…",
+      "link": "https://www.youtube.com/watch?v=hlXfvm8GAZ0",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/hlXfvm8GAZ0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "hlXfvm8GAZ0"
+    },
+    {
+      "id": "5f3716d41d6c",
+      "title": "Épisode 12 - Laravel 13 E-commerce Vue.js - Variations de produit (front-end)",
+      "description": "Dans ce douzième épisode, on s'occupe de la partie front-end des variations de produits. L'objectif est d'afficher les options du produit sous forme de boutons interactifs et de permettre à l'utilisateur de sélectionner une combinaison d'options afin d'identifier le bon variant — et donc le bon prix. Ce qu'on couvre • Boucle sur les options du produit et affichage de leurs valeurs • Création de boutons interactifs pour sélectionner chaque valeur d'option • Initialisation par défaut avec le…",
+      "link": "https://www.youtube.com/watch?v=isOBuqPw_Ys",
+      "pubDate": "2026-12-24T13:50:20.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/isOBuqPw_Ys/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "isOBuqPw_Ys"
+    },
+    {
+      "id": "19c76ddecc24",
+      "title": "Claude Code : tes anciennes instructions sont devenues un piège !",
+      "description": "Avec Claude Opus 5.6 et Sonnet 5.6, Anthropic revoit les bonnes pratiques pour utiliser Claude Code. Prompt engineering, optimisation du CLAUDE.md, sous-agents IA, automatisation des tests et niveaux de raisonnement : découvre comment adapter ton workflow pour exploiter pleinement les nouveaux modèles Claude. Tes anciennes instructions pourraient même devenir contre-productives ! 🔗 Guide officiel : https://claude.dev/blog/rethinking-claude-code-best-practices/ #ClaudeCode #Anthropic…",
+      "link": "https://www.youtube.com/watch?v=vXEoht-BDVI",
+      "pubDate": "2026-12-24T12:01:44.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/vXEoht-BDVI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "vXEoht-BDVI"
+    },
+    {
       "id": "6466d662edf8",
       "title": "Keynote de cloture - Equipe AFUP - Forum PHP 2026",
       "description": "Plus d'informations sur cette conférence : https://afup.org/talks/5848-keynote-de-cloture Cette vidéo vous a plu ? Adhérez à l'AFUP pour soutenir son activité : https://afup.org/association/devenir-membre Nous cherchons des sponsors et des conférenciers pour le prochain événement AFUP : https://event.afup.org/ Captation & montage : http://www.dfusion.fr/",

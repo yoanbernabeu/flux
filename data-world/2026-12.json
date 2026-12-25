@@ -2,6 +2,35 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "689eb8de6faa",
+      "title": "How to Build Permission-Aware RAG Systems",
+      "description": "4 techniques used in real-world systems, explained visually.",
+      "link": "https://blog.dailydoseofds.com/p/how-to-build-permission-aware-rag",
+      "pubDate": "2026-12-24T23:39:00.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!SQBY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6eacf969-df18-4af3-b5f6-b17c2fc6c934_2752x1536.jpeg",
+      "type": "blog"
+    },
+    {
+      "id": "4cbfdd8eeca2",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "description": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia,…",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "pubDate": "2026-12-24T22:58:15.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "1fd3e9e09515",
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "description": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using…",
