@@ -2,6 +2,51 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "421042f0916d",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "description": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. &mdash; Sholto Douglas, Anthropic, in…",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "pubDate": "2026-12-26T05:10:47.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "249103414a4f",
+      "title": "Pelican brass band Christmas carols",
+      "description": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "pubDate": "2026-12-25T15:45:33.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "4bb83deed916",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "description": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite. Tags: youtube, datasette",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "pubDate": "2026-12-25T11:31:54.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "689eb8de6faa",
       "title": "How to Build Permission-Aware RAG Systems",
       "description": "4 techniques used in real-world systems, explained visually.",

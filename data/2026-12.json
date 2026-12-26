@@ -2,6 +2,23 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "56e520e2d47d",
+      "title": "Ma veille de fin d'année 2026 (1/2) : quand écrire du code ne coûte plus rien",
+      "description": "Je me rappelle du film WarGames sorti en 1983 qui montre à l’écran l’intrusion d’un jeune pirate informatique dans un supercalculateur militaire qui simule des guerres nucléaires. Pensant jouer à un jeu vidéo, le pirate a failli déclencher une troisième guerre mondiale nucléaire. À cette époque, j’avais 8 ans et ce film m’a marqué pendant toute ma jeunesse. Je me disais que c’était un exploit qui ne pourrait pas arriver… jusqu’à cette année avec l’explosion des intrusions à l’aide d’outils mis…",
+      "link": "https://david.drugeon-hamon.bzh/blog/2026/12/veille-fin-annee/",
+      "pubDate": "2026-12-25T00:00:00.000Z",
+      "source": "David Drugeon-Hamon",
+      "sourceUrl": "https://david.drugeon-hamon.bzh/index.xml",
+      "categories": [
+        "DevOps",
+        "Cloud",
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "b49922dae9c8",
       "title": "Laravel augmenté par l'IA — Épisode 10 : Les skills avancés",
       "description": "🚀 Épisode 10 de Laravel augmenté avec l'IA : les Skills avancées de Claude Code. Dans l'épisode précédent, on a créé des commandes personnalisées. Aujourd'hui, on ouvre le capot. On reprend notre commande /commit et on la transforme en une vraie Skill qui, avant chaque commit : → formate le code avec Pint → vérifie les types avec PHPStan → lance les tests avec un seuil de couverture à 80 % → bloque le commit si un fichier modifié n'est pas assez testé Le vrai sujet de l'épisode : savoir quoi…",
