@@ -2,6 +2,263 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "a63d1c6722a8",
+      "title": "La Skill indispensable selon le créateur de Claude Code !",
+      "description": "Boris Cherny, le créateur de Claude Code, recommande de créer une Skill appelée « Verify » pour améliorer la fiabilité des agents IA. Tests end-to-end, validation des interfaces, détection des bugs et correction automatique : découvre comment donner à Claude Code les moyens de vérifier son propre travail grâce aux Agent Skills et au fichier SKILL.md. 🔗 Source : https://x.com/bcherny/status/2135821781680509089 #ClaudeCode #Anthropic #AgentSkills #IntelligenceArtificielle #Programmation",
+      "link": "https://www.youtube.com/watch?v=AbhuTf6KaaA",
+      "pubDate": "2026-12-27T09:00:27.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/AbhuTf6KaaA/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "AbhuTf6KaaA"
+    },
+    {
+      "id": "b4f5be7fab7f",
+      "title": "Le créateur de Claude Code n'utilise presque plus le terminal !",
+      "description": "Boris Cherny, le créateur de Claude Code, vient de révéler sa nouvelle méthode de travail pour 2027. Claude Projects, agents autonomes, exécution dans le cloud, Auto Mode, Skills et routines automatisées : découvre comment le créateur de Claude Code utilise désormais l'intelligence artificielle pour développer et maintenir ses projets. 🔗 Source : https://x.com/bcherny/status/2135821781680509089 #ClaudeCode #Anthropic #IntelligenceArtificielle #Programmation #AgentsIA",
+      "link": "https://www.youtube.com/watch?v=rHlkRt5HEb0",
+      "pubDate": "2026-12-26T15:31:34.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/rHlkRt5HEb0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "rHlkRt5HEb0"
+    },
+    {
+      "id": "6f8c02d79951",
+      "title": "Gen AI Days Nantes - L'aftermovie de la première édition | 17 novembre 2026",
+      "description": "Un jour de grève SNCF, 450 inscrit·es et 38 speakers à l'Hôtel de Région, à Nantes. La première édition des GenAI Days tient ici en deux minutes. Vous y verrez l'hémicycle pendant les conférences, la croisière du midi sur la Loire, le dîner de la veille au Palace et les platines du DJ set. Entre deux plans, quatre speakers prennent le micro. Pour Tiffany Souterre (AWS), « la mise en prod n'a jamais été plus facile ». Quentin Adam (Clever Cloud) parle, lui, de « révolution industrielle de la…",
+      "link": "https://www.youtube.com/watch?v=dyr1vy_L9mo",
+      "pubDate": "2026-12-26T13:09:43.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/dyr1vy_L9mo/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "dyr1vy_L9mo"
+    },
+    {
+      "id": "4df79b87953e",
+      "title": "Gen AI Days Nantes - « Nos POCs ne passent jamais en production » | Tiffany Souterre, AWS",
+      "description": "Demandez à un LLM de lancer un dé, il répondra 4. À chaque fois ! Tiffany Souterre (AWS) part de là pour coder en direct un maître du jeu de rôle : un orchestrateur, un agent qui connaît les règles (200 à 400 pages de PDF), un agent pour les personnages, et un vrai lanceur de dés sur un serveur MCP. Le premier agent tient en trois lignes de code avec Strands Agents, le SDK open source d'AWS. La suite est plus longue : la mémoire, la base de connaissances, le déploiement sur AgentCore et la…",
+      "link": "https://www.youtube.com/watch?v=Z1dg1doFAFs",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/Z1dg1doFAFs/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Z1dg1doFAFs"
+    },
+    {
+      "id": "318b24f87fe3",
+      "title": "Gen AI Days Nantes - « L'inférence de mon Mac mini est lente » | Grégoire de Turckheim, Scaleway",
+      "description": "Dans le dessin animé, il y a Bip Bip et Vil Coyote. Grégoire de Turckheim (Scaleway) a choisi de faire le coyote, et de vous raconter toutes les enclumes qu'on prend sur la tête quand on sert des LLM en production. Tout commence avec Ollama sur un portable. Pour de vrais clients, « très mauvaise idée » ! Il faut alors une machine à 500 000 euros prix catalogue, livrée au bout d'un mois, ou de dix-huit. Puis vLLM, qui change près de 6 000 fichiers en un mois, et des réglages à quinze minutes de…",
+      "link": "https://www.youtube.com/watch?v=es4j2OIhC7M",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/es4j2OIhC7M/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "es4j2OIhC7M"
+    },
+    {
+      "id": "e7b2115b3be6",
+      "title": "Gen AI Days Nantes - « J'ai consommé mon budget IA en mai » | Nicolas Martignole, Back Market",
+      "description": "Juin 2025 : personne n'utilise Claude Code chez Back Market. Nicolas Martignole s'y met un soir vers 18 heures, prévient à la maison de ne pas l'attendre pour dîner, et termine à 5 heures du matin. La suite est une histoire de contagion : les développeur·ses, puis les PM, la data, le marketing. Et une facture qui grimpe beaucoup plus vite que prévu 😅 Sa méthode pour reprendre la main : un routeur, OpenRouter, qui donne accès à des modèles open-weight, un budget de 200 dollars par mois et par…",
+      "link": "https://www.youtube.com/watch?v=f9EwMg1_Rq0",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/f9EwMg1_Rq0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "f9EwMg1_Rq0"
+    },
+    {
+      "id": "437c21de7adf",
+      "title": "Gen AI Days Nantes - « Je ne sais pas ce que mes équipes mettent dans ChatGPT » | Swiftask",
+      "description": "Sur 1 000 salarié·es qui utilisent l'IA au travail, 79 % sont déjà passé·es par d'autres outils que ceux de leur entreprise. Gaël Brisson (Swiftask) part de cette étude de 2026 pour parler de Shadow AI, et son avis est tranché : l'interdiction ne freine rien. Les contrats d'abord. Quatre points à lire avant de confier ses données à un fournisseur : l'opt-in ou l'opt-out, l'entraînement des modèles, la durée de rétention, la localisation. Vient ensuite la reprise en main, avec un outil officiel,…",
+      "link": "https://www.youtube.com/watch?v=faawFNWSxeM",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/faawFNWSxeM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "faawFNWSxeM"
+    },
+    {
+      "id": "4a4f699de562",
+      "title": "Gen AI Days Nantes - « Mon concurrent utilise des humanoïdes à l'usine » | Renault et Wandercraft",
+      "description": "À l'usine de Douai, une personne décharge quatre pneus par minute. Entre 13 et 15 kg pièce, toute la journée. Renault Group et Wandercraft développent un robot humanoïde pour ce genre de poste : il s'appelle Calvin, et l'objectif commun est d'en déployer 350 dans les usines Renault en 2027 ! Laurent Duthoit (Renault Group) et Camille Croze (Wandercraft) racontent le projet à deux voix. Tout part d'un exosquelette médical, auquel l'équipe a ajouté des bras en 40 jours. Restent deux gros…",
+      "link": "https://www.youtube.com/watch?v=pTeTnZofT58",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/pTeTnZofT58/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "pTeTnZofT58"
+    },
+    {
+      "id": "70d3243867c4",
+      "title": "Gen AI Days Nantes - Startup Contest : 5 startups IA des Pays de la Loire pitchent",
+      "description": "Un ado qui révise à voix haute, un savon testé sur des ados italiens synthétiques, une appli créée avec l'IA et la faille cachée dedans. Cinq startups IA, trois minutes chacune ou presque ! 00:00 Motiv, Pauline Corriou : le coaching vocal qui fait réviser les ados. 40 000 l'ont déjà adopté. 02:57 Laborhêto, Aurélie Pécaud : le crash test commercial sur une population modélisée, sans aucune donnée personnelle. 06:00 Réponse.ai, Vincent Redor : toute la relation client d'une boutique Shopify au…",
+      "link": "https://www.youtube.com/watch?v=pfXak-93RCQ",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/pfXak-93RCQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "pfXak-93RCQ"
+    },
+    {
+      "id": "e68738b630fe",
+      "title": "Gen AI Days Nantes - « Je shippe plus vite que jamais, et je ne sais plus pourquoi » | Mirakl",
+      "description": "Environ 80 % du code généré par l'IA, 30 % de fonctionnalités produites en plus. Le marché, lui, n'a pas encore vu la révolution. Jean-Yves Simon (Mirakl, après AB Tasty) pose donc la question qui pique : on livre plus vite, et pour quel impact ? Sa réponse passe par des règles. Construire pour les machines d'abord, donc l'API, puis le MCP, puis l'interface. Répartir l'investissement en 50-30-20 entre le run, l'adjacent et la rupture. Et laisser les PM prototyper dans un outil maison basé sur…",
+      "link": "https://www.youtube.com/watch?v=yNoDPaRNMf0",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/yNoDPaRNMf0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "yNoDPaRNMf0"
+    },
+    {
+      "id": "d0c1bb57c320",
+      "title": "Gen AI Days Nantes - « En démo, mon agent IA vocal ne se trompe jamais » | ElevenLabs",
+      "description": "4,3 sur 20. C'est la note du téléphone dans une étude publiée par Les Échos en 2025 sur les canaux de contact des entreprises, et un appel sur cinq seulement y est décroché en moins de dix secondes. Pour Julien Lesaicherre, General Manager France d'ElevenLabs, on rationne la conversation depuis des décennies parce qu'elle coûte cher. Les agents vocaux font sauter cette limite. Place aux démos : une box internet en panne, un client à découvert qui doit payer son hôtel à Barcelone le soir même.…",
+      "link": "https://www.youtube.com/watch?v=zFMyYh6ASnU",
+      "pubDate": "2026-12-26T12:27:51.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/zFMyYh6ASnU/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "zFMyYh6ASnU"
+    },
+    {
+      "id": "20cbb23b9195",
+      "title": "Gen AI Days Nantes - « Je n'ai pas confiance dans mes pull requests générées » | RTK",
+      "description": "Remonter un onglet dans un menu, en renommer un autre. Une pull request toute bête, et pourtant : trois commits, trois passages en CI, jusqu'à vingt minutes d'attente. Florian Bruniaux, qui a codé 80 % de RTK (Rust Token Killer), part de ce cas réel pour parler du goulot d'étranglement que l'IA a créé, la code review. Son principe tient en une phrase : « on corrige la PR, on corrige le harnais ». Le harnais, c'est tout l'outillage autour du modèle, des contrôles en local aux hooks et aux bots…",
+      "link": "https://www.youtube.com/watch?v=9JY7cYculkE",
+      "pubDate": "2026-12-26T12:27:49.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/9JY7cYculkE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "9JY7cYculkE"
+    },
+    {
+      "id": "0f7f321cecb9",
+      "title": "Gen AI Days Nantes - « Une partie de mon équipe a peur que l'IA lui prenne son poste » | Débat",
+      "description": "« J'ai peur que l'IA prenne mon poste. » Vous êtes manager, quelqu'un de votre équipe vous le dit en face. Vous répondez quoi ? Doctolib, Alan et le Crédit Agricole se prêtent à l'exercice. Chez Doctolib, 100 % des équipes utilisent l'IA, fonctions support comprises, et chaque recrue passe environ trois semaines en Tech Academy. Chez Alan, les product builders ouvrent leurs propres pull requests, et les petits correctifs sont relus le vendredi après-midi. Au Crédit Agricole, Frédéric Didier…",
+      "link": "https://www.youtube.com/watch?v=Cw4eJx6_TDM",
+      "pubDate": "2026-12-26T12:27:49.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/Cw4eJx6_TDM/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Cw4eJx6_TDM"
+    },
+    {
+      "id": "c5e5d544c943",
+      "title": "Gen AI Days Nantes - « Mes GPUs chauffent et ma facture grimpe » | Olivier Lauvray, VSora",
+      "description": "Un data center coûte 30 à 40 millions d'euros par mégawatt, et 70 % de la somme part dans les serveurs. Or, en inférence, un GPU tourne entre 15 et 30 % d'efficacité de calcul, selon Olivier Lauvray (VSora). On ouvre le capot ! Première conséquence : pour tenir la qualité de service, les hébergeurs achètent plus de machines que nécessaire. L'agentique complique encore l'affaire, avec des consommations de tokens qui varient par dizaines de milliers de fois d'un usage à l'autre. VSora, entreprise…",
+      "link": "https://www.youtube.com/watch?v=4mhGZrO7SDA",
+      "pubDate": "2026-12-26T12:27:48.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/4mhGZrO7SDA/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "4mhGZrO7SDA"
+    },
+    {
+      "id": "f8b77e4c2389",
+      "title": "Gen AI Days Nantes - « Mon modèle a le droit de se tromper. Mon robot, non. » | Gobano Robotics",
+      "description": "Un robot qui réussit 99 % de ses gestes, ça paraît très bien. Enchaînez cent actions, soit environ une heure de travail en usine, et il n'a plus qu'une chance sur trois de tout réussir. Roch Molléro, cofondateur et CTO de Gobano Robotics, raconte comment son équipe comble l'écart entre la démo et l'atelier. Les robots s'entraînent par renforcement, à l'intérieur d'un modèle du monde, sur un exercice bien plus dur qu'il n'y paraît : manipuler des serviettes. Après huit heures d'entraînement, la…",
+      "link": "https://www.youtube.com/watch?v=5FZUFr8Tky0",
+      "pubDate": "2026-12-26T12:27:48.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/5FZUFr8Tky0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "5FZUFr8Tky0"
+    },
+    {
+      "id": "80dfe2e53f90",
+      "title": "Gen AI Days Nantes - « Mon agent ne répond jamais deux fois pareil » | Charli Idrac, Brevo",
+      "description": "Automatiser le support client avec des agents IA, sur le papier c'est super prometteur. Chez Brevo, au départ, ça stagne. Quand on empile de l'agentique sur de l'agentique, chaque brique dérive un peu (Charli Idrac parle de 2 %), et le même ticket ne reçoit jamais deux fois la même réponse. Alors on repart de zéro, en déterministe. Un bon vieil appel API quand il suffit, cinq agents testés en parallèle, une passerelle qui décide lequel prend le ticket, des tests anti-régression relus par des…",
+      "link": "https://www.youtube.com/watch?v=E8eLwKUktqo",
+      "pubDate": "2026-12-26T12:27:48.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/E8eLwKUktqo/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "E8eLwKUktqo"
+    },
+    {
+      "id": "f13635c2f3b7",
+      "title": "Gen AI Days Nantes - « Je n'arrive pas à savoir si mes agents sont performants ou non » | Pennylane",
+      "description": "40 000 requêtes par jour, et sur le premier agent mis en production, un seul avis pour 400 messages. Comment savoir si un agent travaille bien quand presque personne ne clique sur le pouce ? Tristan Fransen ouvre les coulisses de Pennylane. Il y a d'abord les signaux faibles. Quelqu'un qui demande trois fois de réécrire son email est probablement agacé, quelqu'un qui copie la réponse y a sans doute trouvé son compte. Il y a ensuite les micro-évaluateurs, avec un seul critère à juger chacun,…",
+      "link": "https://www.youtube.com/watch?v=F7pK3iOu9Vk",
+      "pubDate": "2026-12-26T12:27:48.000Z",
+      "source": "Generative AI France (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCcTmGa_ZjVWzgJLBKq-XieQ",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://i.ytimg.com/vi/F7pK3iOu9Vk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "F7pK3iOu9Vk"
+    },
+    {
       "id": "56e520e2d47d",
       "title": "Ma veille de fin d'année 2026 (1/2) : quand écrire du code ne coûte plus rien",
       "description": "Je me rappelle du film WarGames sorti en 1983 qui montre à l’écran l’intrusion d’un jeune pirate informatique dans un supercalculateur militaire qui simule des guerres nucléaires. Pensant jouer à un jeu vidéo, le pirate a failli déclencher une troisième guerre mondiale nucléaire. À cette époque, j’avais 8 ans et ce film m’a marqué pendant toute ma jeunesse. Je me disais que c’était un exploit qui ne pourrait pas arriver… jusqu’à cette année avec l’explosion des intrusions à l’aide d’outils mis…",
