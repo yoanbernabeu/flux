@@ -2,6 +2,22 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "522cc52c1fbe",
+      "title": "Pourquoi plus d'agents IA peut être une mauvaise idée !",
+      "description": "Multiplier les agents IA ne garantit pas de meilleurs résultats ! Dans une expérience menée par Anthropic, l'ajout d'un agent chargé de vérifier chaque appel d'outil a augmenté les coûts de 89 %, sans améliorer la précision. Découvre les pièges des architectures multi-agents, de la survérification et comment optimiser ton utilisation de Claude Code grâce au Harness Engineering. 🔗 Étude officielle : https://claude.dev/blog/unhobbling-agent-harnesses/ #ClaudeCode #Anthropic #AgentsIA #MultiAgent…",
+      "link": "https://www.youtube.com/watch?v=97WPzXzN60I",
+      "pubDate": "2026-12-28T09:00:05.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/97WPzXzN60I/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "97WPzXzN60I"
+    },
+    {
       "id": "a63d1c6722a8",
       "title": "La Skill indispensable selon le créateur de Claude Code !",
       "description": "Boris Cherny, le créateur de Claude Code, recommande de créer une Skill appelée « Verify » pour améliorer la fiabilité des agents IA. Tests end-to-end, validation des interfaces, détection des bugs et correction automatique : découvre comment donner à Claude Code les moyens de vérifier son propre travail grâce aux Agent Skills et au fichier SKILL.md. 🔗 Source : https://x.com/bcherny/status/2135821781680509089 #ClaudeCode #Anthropic #AgentSkills #IntelligenceArtificielle #Programmation",
