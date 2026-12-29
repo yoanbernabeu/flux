@@ -2,6 +2,20 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "2fc3f6a563d6",
+      "title": "Why Small Models Alone Don't Reduce Inference Costs",
+      "description": "A complete guide to build production-grade SLM pipelines.",
+      "link": "https://blog.dailydoseofds.com/p/why-small-models-alone-dont-reduce-285",
+      "pubDate": "2026-12-28T22:17:14.000Z",
+      "source": "Daily Dose of Data Science",
+      "sourceUrl": "https://blog.dailydoseofds.com/feed",
+      "categories": [
+        "IA"
+      ],
+      "image": "https://substackcdn.com/image/fetch/$s_!OwPZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a63c04f-c721-437c-9ddb-018b1370efe8_2444x1542.png",
+      "type": "blog"
+    },
+    {
       "id": "71db7dda73de",
       "title": "Symfony 2026 Year in Review",
       "description": "2026 was a year like no other for Symfony. We merged more pull requests and fixed more bugs than in any other year. This is a summary of what we achieved together, with the usual highlights and stats. 2026 in Numbers…",

@@ -2,6 +2,55 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "7fbfc99ab47f",
+      "title": "Claude Opus, Sonnet ou Fable : lequel choisir ?",
+      "description": "Claude Opus 5.6, Sonnet 5.6 ou Fable 5.2 : quel modèle choisir pour programmer en 2027 ? Découvre leurs différences en matière de performances, de coûts et de raisonnement, ainsi que les niveaux d'effort à privilégier pour optimiser ton utilisation de Claude Code. 🔗 Documentation officielle : https://platform.claude.com/docs/en/models/overview #ClaudeCode #Anthropic #ClaudeOpus #ClaudeSonnet #ClaudeFable #IntelligenceArtificielle #elevencreativeambassador #elevenlabsambassador…",
+      "link": "https://www.youtube.com/watch?v=L-K4NRobas0",
+      "pubDate": "2026-12-29T09:00:30.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/L-K4NRobas0/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "L-K4NRobas0"
+    },
+    {
+      "id": "d0a700792048",
+      "title": "Claude t'espionnait en secret ?",
+      "description": "Claude Desktop t'espionnait-il à ton insu ? 👀 Un développeur a découvert Umber Finch, un module caché dans l'application Claude d'Anthropic, capable d'effectuer 153 requêtes système et d'inspecter de nombreuses informations sur ton ordinateur. Face à la polémique, Anthropic a confirmé puis désactivé cette expérimentation destinée à lutter contre la revente de comptes. Protection contre la fraude ou atteinte à la vie privée ? Source :…",
+      "link": "https://www.youtube.com/watch?v=ZebnmVIrdcY",
+      "pubDate": "2026-12-28T19:26:43.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ZebnmVIrdcY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ZebnmVIrdcY"
+    },
+    {
+      "id": "f4ffd6866773",
+      "title": "Pimp my harness : AGENTS.md, skills et hooks pour fiabiliser votre agent",
+      "description": "Votre agent a importé un repository dans un controller, cassé deux tests et laissé du lint rouge. Vous le corrigez mais la semaine suivante il recommence. Le problème n'est pas (seulement) le modèle : c'est aussi ce qu'il y a autour. Dans cet article, vous apprendrez comment cadrer votre agent pour sortir l'humain de la boucle.",
+      "link": "https://blog.octo.com/pimp-my-harness",
+      "pubDate": "2026-12-28T14:59:10.000Z",
+      "source": "OCTO Talks",
+      "sourceUrl": "https://blog.octo.com/feed",
+      "categories": [
+        "Programmation",
+        "Cloud",
+        "IA",
+        "DevOps"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "522cc52c1fbe",
       "title": "Pourquoi plus d'agents IA peut être une mauvaise idée !",
       "description": "Multiplier les agents IA ne garantit pas de meilleurs résultats ! Dans une expérience menée par Anthropic, l'ajout d'un agent chargé de vérifier chaque appel d'outil a augmenté les coûts de 89 %, sans améliorer la précision. Découvre les pièges des architectures multi-agents, de la survérification et comment optimiser ton utilisation de Claude Code grâce au Harness Engineering. 🔗 Étude officielle : https://claude.dev/blog/unhobbling-agent-harnesses/ #ClaudeCode #Anthropic #AgentsIA #MultiAgent…",
