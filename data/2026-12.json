@@ -2,6 +2,118 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "c49c9a52b1a2",
+      "title": "Claude Code : arrête de répéter les mêmes instructions !",
+      "description": "Tu répètes constamment les mêmes instructions à Claude Code ? Grâce aux Hooks, tu peux automatiser certaines actions, lancer tes tests, vérifier ton code ou déclencher des commandes à des moments précis du workflow de ton agent IA. Découvre comment rendre Claude Code encore plus efficace. #ClaudeCode #Anthropic #Hooks #IntelligenceArtificielle #Developpeur #Shorts",
+      "link": "https://www.youtube.com/watch?v=kmfdbB_qbGQ",
+      "pubDate": "2026-12-30T10:00:11.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/kmfdbB_qbGQ/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "kmfdbB_qbGQ"
+    },
+    {
+      "id": "893adc2d23e5",
+      "title": "Laravel en Rust : je teste (et le code refuse de compiler)",
+      "description": "Laravel existe maintenant en Rust, et c'est l'équipe de Laravel qui l'a fait. Je l'installe, je crée une route, une migration et un modèle, puis je fais exprès de me tromper pour voir comment Rust réagit. Au programme : - créer un projet avec laravel new, en choisissant Rust - une première route et une page en JSON - 3 erreurs que Rust bloque avant même d'ouvrir le navigateur - mon avis : ce que j'aime, ce que j'aime moins, et pour qui ⏱️ Chapitres 0:00 Laravel existe en Rust 0:13 Laravel Rust,…",
+      "link": "https://www.youtube.com/watch?v=ZhTQUePtdIk",
+      "pubDate": "2026-12-30T09:40:19.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ZhTQUePtdIk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ZhTQUePtdIk"
+    },
+    {
+      "id": "0033da68f048",
+      "title": "Cette commande Claude Code change tout ! (/goal)",
+      "description": "Tu passes ton temps à demander à Claude Code de continuer ? Découvre la commande /goal ! Elle permet à Claude Code de travailler en boucle jusqu'à atteindre un objectif vérifiable : corriger des tests, améliorer les performances ou terminer une migration. Une fonctionnalité idéale pour exploiter l'autonomie des agents IA. 🔗 Source : https://claude.com/resources/articles/getting-started-with-loops #ClaudeCode #Anthropic #AgentsIA #IntelligenceArtificielle #Programmation…",
+      "link": "https://www.youtube.com/watch?v=ztDR1zcQLCU",
+      "pubDate": "2026-12-30T09:00:02.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/ztDR1zcQLCU/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "ztDR1zcQLCU"
+    },
+    {
+      "id": "2bf5b4b9873b",
+      "title": "Fais travailler 3 Claude Code en même temps !",
+      "description": "Pourquoi utiliser un seul Claude Code quand tu peux en faire travailler plusieurs en parallèle ? Grâce aux Git Worktrees, tu peux lancer plusieurs agents IA sur un même projet, dans des environnements de travail isolés, sans qu'ils interfèrent entre eux. Une technique particulièrement utile pour développer plusieurs fonctionnalités en parallèle avec Claude Code. #ClaudeCode #GitWorktrees #Anthropic #IntelligenceArtificielle #Developpeur #Shorts #elevencreativeambassador",
+      "link": "https://www.youtube.com/watch?v=L1q7i0LRDW4",
+      "pubDate": "2026-12-29T16:30:08.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/L1q7i0LRDW4/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "L1q7i0LRDW4"
+    },
+    {
+      "id": "0cd31cbb9b40",
+      "title": "Apprendre Rust en français – Épisode 4 : Les structs",
+      "description": "Épisode 4 de la série « Apprendre Rust en français » 🦀 Au programme : créer sa première struct, lire et modifier ses champs, l'afficher avec #[derive(Debug)], puis la prêter à une fonction avec & et &mut. On lit aussi les erreurs du compilateur pour les corriger. ⏱️ Chapitres 0:00 Rust refuse d'afficher mon livre 0:18 Le problème : des variables éparpillées 0:30 Créer une struct 0:55 Remplir la fiche 1:14 Modifier un champ avec mut 1:34 Afficher la struct : derive(Debug) 2:06 Prêter la struct…",
+      "link": "https://www.youtube.com/watch?v=JPmxdgJpQpk",
+      "pubDate": "2026-12-29T16:18:21.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/JPmxdgJpQpk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "JPmxdgJpQpk"
+    },
+    {
+      "id": "04ac672e22fd",
+      "title": "ChatGPT transforme ton iPhone en outil de développement !",
+      "description": "OpenAI vient de mettre à jour Codex Cloud ! Tu peux désormais créer et tester des prototypes d’applications iPhone et iPad directement depuis ton smartphone, grâce à l’intelligence artificielle. Un simple prompt suffit pour générer du code SwiftUI, tester une interface interactive et modifier ton application, sans configurer Xcode. Mais cette nouveauté de ChatGPT cache encore une limite importante… Le développement mobile est-il en train de changer radicalement ? 🔗 Documentation officielle :…",
+      "link": "https://www.youtube.com/watch?v=0i8veAMDu6g",
+      "pubDate": "2026-12-29T15:56:27.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/0i8veAMDu6g/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "0i8veAMDu6g"
+    },
+    {
+      "id": "2ba92a8596eb",
+      "title": "Recap 2026, retour sur les sujets de l'années",
+      "description": "Article ► https://grafikart.fr/blog/recap-2026 Comme chaque fin d'année, je vous propose de faire un petit récap des contenus qui ont été publiés cette année et de vous en parler avec un peu plus de recul. Pour parler chiffres, cette année c'est environ 60 vidéos pour 24 heures de contenu. Je suis plutôt content de ce bilan, même si je n'ai publié qu'une seule nouvelle formation (la refonte de la formation CSS). C'est un point que j'aimerais améliorer l'année prochaine. 00:00 Introduction 00:38…",
+      "link": "https://www.youtube.com/watch?v=j5qE9BLpq3c",
+      "pubDate": "2026-12-29T14:44:57.000Z",
+      "source": "Grafikart (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCj_iGliGCkLcHSZ8eqVNPDQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/j5qE9BLpq3c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "j5qE9BLpq3c"
+    },
+    {
       "id": "7fbfc99ab47f",
       "title": "Claude Opus, Sonnet ou Fable : lequel choisir ?",
       "description": "Claude Opus 5.6, Sonnet 5.6 ou Fable 5.2 : quel modèle choisir pour programmer en 2027 ? Découvre leurs différences en matière de performances, de coûts et de raisonnement, ainsi que les niveaux d'effort à privilégier pour optimiser ton utilisation de Claude Code. 🔗 Documentation officielle : https://platform.claude.com/docs/en/models/overview #ClaudeCode #Anthropic #ClaudeOpus #ClaudeSonnet #ClaudeFable #IntelligenceArtificielle #elevencreativeambassador #elevenlabsambassador…",
@@ -16,6 +128,22 @@
       "image": "https://i.ytimg.com/vi/L-K4NRobas0/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "L-K4NRobas0"
+    },
+    {
+      "id": "90aec620be61",
+      "title": "Créer un Lexicon sur AT Proto",
+      "description": "Dans cette série d’articles, je vais tenter de documenter le développement d’une petite application sur AT Proto : vinylsky.app. J’avais envie de me redévelopper un outil pour ma collection de vinyles, ainsi que ma “Want List” ou “Wish List”. Et tant qu’à faire, autant utiliser mon repository AT Protocol sur Eurosky comme une base de données ! Cette première partie se concentre sur la création et la publication des Lexicons de ma future application.",
+      "link": "https://codeka.io/2026/12/29/publish-lexicon/",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "source": "Codeka (Julien Wittouck)",
+      "sourceUrl": "https://codeka.io/index.xml",
+      "categories": [
+        "Programmation",
+        "DevOps",
+        "Cloud"
+      ],
+      "image": "https://codeka.io/2026/12/29/publish-lexicon/cover_hu_dacbbe04067a8099.png",
+      "type": "blog"
     },
     {
       "id": "d0a700792048",
