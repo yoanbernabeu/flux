@@ -2,6 +2,70 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "3e6740773578",
+      "title": "Pourquoi ton argent ne disparaît pas lors d'un virement ?",
+      "description": "Comment les bases de données garantissent-elles la fiabilité des transactions ? Les propriétés ACID : atomicité, cohérence, isolation et durabilité permettent de préserver l'intégrité des données, même en cas de panne ou d'opérations concurrentes. Un concept fondamental que tout développeur devrait maîtriser. #ACID #BaseDeDonnees #SQL #Developpeur #Programmation #Shorts",
+      "link": "https://www.youtube.com/watch?v=5a5LmZpT--4",
+      "pubDate": "2026-12-31T10:00:01.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/5a5LmZpT--4/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "5a5LmZpT--4"
+    },
+    {
+      "id": "e0c77ddcdc21",
+      "title": "8 bibliothèques Python EXPLIQUÉES en 30 secondes !",
+      "description": "8 bibliothèques Python expliquées en 30 secondes ! 🐍 De l’analyse de données à la création d’agents IA, découvre à quoi servent NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, FastAPI, LangChain et LangGraph. Et toi, tu en connaissais combien sur les 8 ? 👇 #Python #Programmation #IntelligenceArtificielle #MachineLearning #Shorts",
+      "link": "https://www.youtube.com/watch?v=QuMaThY1zac",
+      "pubDate": "2026-12-30T16:30:10.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/QuMaThY1zac/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "QuMaThY1zac"
+    },
+    {
+      "id": "4c8827addd17",
+      "title": "Gemini 4 piraté : ce détail change tout…",
+      "description": "Google vient de confirmer le vol de code de Gemini 4 Hydrogen et Carbon lors d'une cyberattaque pendant Noël. Mais une question reste sans réponse : le pirate a-t-il également récupéré les poids des modèles d'intelligence artificielle ? Je t'explique pourquoi ce détail pourrait tout changer. Google indique n'avoir détecté aucun accès non autorisé aux données personnelles des utilisateurs. 🔗 Source officielle :…",
+      "link": "https://www.youtube.com/watch?v=yreNNJxLLqk",
+      "pubDate": "2026-12-30T14:51:52.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/yreNNJxLLqk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "yreNNJxLLqk"
+    },
+    {
+      "id": "1192ac92ae35",
+      "title": "Faille CRITIQUE dans Livewire : vérifiez votre site MAINTENANT",
+      "description": "Une faille critique dans Livewire permet d'exécuter du code PHP sur votre serveur, sans compte ni mot de passe. Voici comment savoir si votre site Laravel est touché, et comment le corriger. Versions touchées : de 4.3.2 à 4.4.13 Version corrigée : 4.4.14 Livewire 3 n'est pas touché par cette faille. Les commandes de la vidéo : composer show livewire/livewire composer audit composer update livewire/livewire Pensez ensuite à mettre la correction en ligne et à vérifier la version sur le serveur.…",
+      "link": "https://www.youtube.com/watch?v=Ti3Xo5gboDw",
+      "pubDate": "2026-12-30T14:08:00.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/Ti3Xo5gboDw/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "Ti3Xo5gboDw"
+    },
+    {
       "id": "c49c9a52b1a2",
       "title": "Claude Code : arrête de répéter les mêmes instructions !",
       "description": "Tu répètes constamment les mêmes instructions à Claude Code ? Grâce aux Hooks, tu peux automatiser certaines actions, lancer tes tests, vérifier ton code ou déclencher des commandes à des moments précis du workflow de ton agent IA. Découvre comment rendre Claude Code encore plus efficace. #ClaudeCode #Anthropic #Hooks #IntelligenceArtificielle #Developpeur #Shorts",

@@ -2,6 +2,51 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "739fd312b28e",
+      "title": "Quoting Helen Toner",
+      "description": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics, gemini, google, generative-ai, ai, llms",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "pubDate": "2026-12-30T12:44:22.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "297db51f56d0",
+      "title": "Symfony 8.2.3 released",
+      "description": "Symfony 8.2.3 has just been released. Read the Symfony upgrade guide to learn more about upgrading Symfony and use the SymfonyInsight upgrade reports to detect the code you will need to change in your project. Tip…",
+      "link": "https://symfony.com/blog/symfony-8-2-3-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-30T11:15:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "5bcc42aeeb02",
+      "title": "Symfony 8.1.16 released",
+      "description": "Symfony 8.1.16 has just been released. Read the Symfony upgrade guide to learn more about upgrading Symfony and use the SymfonyInsight upgrade reports to detect the code you will need to change in your project. Tip…",
+      "link": "https://symfony.com/blog/symfony-8-1-16-released?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-30T11:08:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "c32f4ed23aee",
       "title": "Symfony 7.4.28 released",
       "description": "Symfony 7.4.28 has just been released. Read the Symfony upgrade guide to learn more about upgrading Symfony and use the SymfonyInsight upgrade reports to detect the code you will need to change in your project. Tip…",
@@ -102,6 +147,21 @@
         "IA"
       ],
       "image": "https://substackcdn.com/image/fetch/$s_!OwPZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a63c04f-c721-437c-9ddb-018b1370efe8_2444x1542.png",
+      "type": "blog"
+    },
+    {
+      "id": "d4b23cf674ae",
+      "title": "2026: a year of code, connections, and joy across the Symfony community",
+      "description": "If there is one thing 2026 proved beyond a shadow of a doubt, it is that no matter how smart our AI assistants get, nothing beats the energy of developers coming together. Sure, this year was packed with breakthroughs, new components, and fascinating…",
+      "link": "https://symfony.com/blog/2026-a-year-of-code-connections-and-joy-across-the-symfony-community?utm_source=Symfony%20Blog%20Feed&utm_medium=feed",
+      "pubDate": "2026-12-28T14:06:00.000Z",
+      "source": "Symfony Blog",
+      "sourceUrl": "https://feeds.feedburner.com/symfony/blog",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://symfony.com/uploads/assets/blog/2026.png",
       "type": "blog"
     },
     {
