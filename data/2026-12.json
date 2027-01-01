@@ -2,6 +2,54 @@
   "month": "2026-12",
   "articles": [
     {
+      "id": "f1bece71f7c1",
+      "title": "1500 agents ont transformé Pokémon Émeraude en 24h !",
+      "description": "1 500 agents IA, 10 milliards de tokens et seulement 24 heures pour transformer Pokémon Émeraude en une expérience graphique digne d'un jeu AAA ! Le développeur Anshu a utilisé Astra, un modèle d'OpenAI, pour moderniser les graphismes du célèbre jeu Game Boy Advance, tout en conservant son moteur original. Une expérience fascinante qui illustre le potentiel des agents IA dans le développement de jeux vidéo. Quel jeu de ton enfance aimerais-tu voir remastérisé ? Source :…",
+      "link": "https://www.youtube.com/watch?v=xgsQnY0NVCo",
+      "pubDate": "2026-12-31T16:22:57.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/xgsQnY0NVCo/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "xgsQnY0NVCo"
+    },
+    {
+      "id": "182155d621c6",
+      "title": "Encore choisir PHP en 2027 ? #php #laravel",
+      "description": "Même le créateur de Laravel se pose la question. Moi, j'ai ma réponse : mon prochain gros projet, je le lance en PHP. La vidéo complète (4 min) : https://youtu.be/TzcKvWlQjzs Un projet web à lancer en 2027 ? Je suis développeur Laravel : https://goblin-studio.com Musique : Good Vibe, Seth_Makes_Sounds (Freesound, CC0) #PHP #Laravel #Rust",
+      "link": "https://www.youtube.com/watch?v=TGhKEe240JY",
+      "pubDate": "2026-12-31T15:23:24.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/TGhKEe240JY/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "TGhKEe240JY"
+    },
+    {
+      "id": "21cd17140ce3",
+      "title": "Choisir PHP en 2027 ? Le créateur de Laravel a un doute",
+      "description": "Le créateur de Laravel, Taylor Otwell, se demande combien de nouveaux projets ambitieux vont encore choisir PHP en 2027. Dans la même semaine, il sort Laravel en Rust, puis Laravel en Go. Faut-il encore choisir PHP ? Voici les faits, puis mon avis. Un projet web à lancer en 2027 ? Je suis développeur Laravel : https://goblin-studio.com Chapitres 0:00 PHP en 2027 ? 0:22 Les faits : Laravel en Rust et en Go 0:45 Pourquoi maintenant ? L'IA 1:15 Non, PHP n'est pas mort 1:33 Mon avis et mes 3…",
+      "link": "https://www.youtube.com/watch?v=TzcKvWlQjzs",
+      "pubDate": "2026-12-31T13:59:05.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/TzcKvWlQjzs/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "TzcKvWlQjzs"
+    },
+    {
       "id": "3e6740773578",
       "title": "Pourquoi ton argent ne disparaît pas lors d'un virement ?",
       "description": "Comment les bases de données garantissent-elles la fiabilité des transactions ? Les propriétés ACID : atomicité, cohérence, isolation et durabilité permettent de préserver l'intégrité des données, même en cas de panne ou d'opérations concurrentes. Un concept fondamental que tout développeur devrait maîtriser. #ACID #BaseDeDonnees #SQL #Developpeur #Programmation #Shorts",
@@ -16,6 +64,38 @@
       "image": "https://i.ytimg.com/vi/5a5LmZpT--4/maxresdefault.jpg",
       "type": "youtube",
       "videoId": "5a5LmZpT--4"
+    },
+    {
+      "id": "588fbf2de116",
+      "title": "Et si on parlait domotique, console de salon, alarmes DIY et serveurs de fichiers ?",
+      "description": "Et si on parlait domotique, console de salon, alarmes DIY et serveurs de fichiers ? Et si je vous montrais comment j'ai mis en place, ou plutôt comment je vais mettre en place, mon propre serveur de streaming pour écouter ma musique ou regarder mes films sans devoir m'abonner à 10 services différents ou filer la totalité de mes données personnelles à des sociétés qui savent de moins en moins les conserver ?",
+      "link": "https://eventuallycoding.com/p/et-si-on-parlait-domotique-console-de-salon-alarmes-diy-et-serveurs-de-fichiers",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "EventuallyCoding",
+      "sourceUrl": "https://eventuallycoding.com/rss.xml",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": "https://writizzy.b-cdn.net/blogs/3d2c312a-df80-4b93-b164-0dfd3902f0f8/1798722283856-73cl1dv.png?width=400",
+      "type": "blog"
+    },
+    {
+      "id": "21746645d290",
+      "title": "Rétrospective 2026 : l’année qui a ébranlé le dev",
+      "description": "Cette rétrospective 2026 revient sur une année qui n’a épargné personne : Tailwind licencie, SpaceX rachète Cursor, Cloudflare collectionne les pépites du web et npm passe sous les attaques. Entre SaaSpocalypse et agents IA, retour mois par mois sur douze mois qui ont redessiné les outils, les pratiques et le métier de développeur. Retrouvez toutes les notes et les liens de l'épisode sur cette page : https://double-slash.dev/podcasts/retro-2026/",
+      "link": "https://double-slash.dev/podcasts/retro-2026/",
+      "pubDate": "2026-12-31T00:00:00.000Z",
+      "source": "Double Slash",
+      "sourceUrl": "https://double-slash.dev/podcast-rss-feed.xml",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://res.cloudinary.com/doubleslash/image/upload/v1798700306/episode/ART_149_a96trf.png",
+      "type": "podcast",
+      "audioUrl": "https://cdn.double-slash.dev/episodes/DS_149_retro26.mp3",
+      "duration": "5800"
     },
     {
       "id": "e0c77ddcdc21",
