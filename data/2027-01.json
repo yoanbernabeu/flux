@@ -1,0 +1,147 @@
+{
+  "month": "2027-01",
+  "articles": [
+    {
+      "id": "21a98f20b34b",
+      "title": "Grok 5 a recréé New York avec 29 000 agents IA ! 🤯",
+      "description": "Grok 5, la nouvelle IA d'Elon Musk, a mobilisé 29 000 agents IA pour recréer Manhattan en 3D : plus de 45 000 bâtiments et 4,5 millions de lignes de code générées en une seule session, selon SpaceX. Découvre ses démonstrations, son architecture Looped Transformer et ses performances face à Claude Opus 5.6 et GPT-6.3 Astra. 🔗 Source officielle : https://spacexsi.com/news/grok-5 #Grok5 #IntelligenceArtificielle #ElonMusk #SpaceX #Shorts",
+      "link": "https://www.youtube.com/watch?v=xnNuHaaJz2g",
+      "pubDate": "2027-01-02T09:00:11.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/xnNuHaaJz2g/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "xnNuHaaJz2g"
+    },
+    {
+      "id": "89ecd029ae46",
+      "title": "L'IA code une appli en 10 minutes. Pourquoi payer un développeur ? #ia #vibecoding #dev",
+      "description": "L'IA peut coder une appli en dix minutes. Alors, pourquoi payer un développeur ? Cette appli avait plus de 100 000 vues, et 16 failles selon un chercheur. La vidéo complète (4 min) : https://youtu.be/PJ-74c3yZkE Une appli à faire, ou à faire relire ? https://goblin-studio.com Source : The Register, 27 février 2026 https://www.theregister.com/2026/02/27/lovable_app_vulnerabilities Musique : Good Vibe, Seth_Makes_Sounds (Freesound, CC0) #IA #VibeCoding #Développeur",
+      "link": "https://www.youtube.com/watch?v=fn3ozxyxnGI",
+      "pubDate": "2027-01-01T20:38:17.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/fn3ozxyxnGI/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "fn3ozxyxnGI"
+    },
+    {
+      "id": "ede00a701e84",
+      "title": "Comment les sites se mettent à jour sans jamais s’arrêter ? 🤯",
+      "description": "Comment mettre à jour un site web sans interrompre ses utilisateurs ? 🤯 C’est le principe du Blue-Green Deployment. Deux environnements, une nouvelle version et une bascule du trafic qui rend la mise à jour transparente pour les utilisateurs. Mais attention, une migration de base de données incompatible peut compliquer le retour en arrière… #DevOps #BlueGreenDeployment #Programmation #DeveloppementWeb #Shorts",
+      "link": "https://www.youtube.com/watch?v=cNmEoYVDwCk",
+      "pubDate": "2027-01-01T19:00:01.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/cNmEoYVDwCk/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "cNmEoYVDwCk"
+    },
+    {
+      "id": "93251cfe4538",
+      "title": "2026 sur DomoPi : vos lectures, mes projets et un grand merci",
+      "description": "27 articles, des sujets qui vous ont plu et une communauté toujours prête à aider : retour sur 2026, un aperçu de ce qui arrive en 2027 et nos vœux.",
+      "link": "https://domopi.eu/bilan-2026/",
+      "pubDate": "2027-01-01T18:41:32.000Z",
+      "source": "DomoPi",
+      "sourceUrl": "https://domopi.eu/rss/",
+      "categories": [
+        "DevOps",
+        "Cybersécurité"
+      ],
+      "image": "https://domopi.eu/content/images/2026/12/article_bilan2026.webp",
+      "type": "blog"
+    },
+    {
+      "id": "d544784e36b6",
+      "title": "Ce fichier Markdown peut prendre le contrôle de Claude Code",
+      "description": "Tu demandes à Claude Code de lire une doc. Quelqu’un y a glissé des instructions qui n’ont rien à voir avec ta demande. Et si ton agent les prenait pour des ordres ? C’est une injection de prompt indirecte. Si l’agent a accès à des outils, le risque peut aller jusqu’à l’exécution d’une commande que tu n’as jamais demandée. En 54 secondes, on voit comment le piège fonctionne et quelles barrières peuvent limiter les dégâts. #ClaudeCode #PromptInjection #Cybersécurité #Shorts",
+      "link": "https://www.youtube.com/watch?v=uE7y2NESV1c",
+      "pubDate": "2027-01-01T17:14:28.000Z",
+      "source": "Pentiminax (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UCO6P25qG9O4f6Bk9UKMLAjw",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/uE7y2NESV1c/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "uE7y2NESV1c"
+    },
+    {
+      "id": "cba1462e1be9",
+      "title": "En vrac de décembre 2026",
+      "description": "« Renoncer au vélo, la France ne peut pas se le permettre » : l’alerte de 40 députés et sénateurs qui appellent le gouvernement à stopper les baisses de financement et à réellement investir dans la révolution du vélo. Pour la santé, et pour l’écologie du quotidien. Ils rappelle qu‘“Investir dans le vélo, c’est économiser dans les soins de santé” ; The Last Human Release of SQLite, une belle interview de Richard Hipp, créateur et mainteneur de SQLite, une petite base de données présente dans…",
+      "link": "https://standblog.org/blog/post/2027/01/01/En-vrac-de-decembre-2026",
+      "pubDate": "2027-01-01T16:22:00.000Z",
+      "source": "Standblog (Tristan Nitot)",
+      "sourceUrl": "https://standblog.org/blog/feed/atom",
+      "categories": [
+        "IA",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "c7e28656311f",
+      "title": "L'IA code une appli en 10 minutes. Pourquoi payer un développeur ?",
+      "description": "L'IA peut coder une appli en dix minutes. Alors, pourquoi payer un développeur en 2027 ? Je suis développeur, et je réponds honnêtement : les cas où l'IA suffit, l'histoire d'une appli vue plus de 100 000 fois avec 16 failles annoncées, et 3 questions à vous poser avant de mettre la vôtre en ligne. Une appli à faire, ou à faire relire ? https://goblin-studio.com Faire vérifier une appli créée avec l'IA : https://www.goblin-studio.com/verification-application-ia/ Chapitres 0:00 Pourquoi payer un…",
+      "link": "https://www.youtube.com/watch?v=PJ-74c3yZkE",
+      "pubDate": "2027-01-01T14:23:03.000Z",
+      "source": "Laravel Jutsu (YouTube)",
+      "sourceUrl": "https://www.youtube.com/channel/UC36hi0WMeiR8HpUy-A2s4vQ",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": "https://i.ytimg.com/vi/PJ-74c3yZkE/maxresdefault.jpg",
+      "type": "youtube",
+      "videoId": "PJ-74c3yZkE"
+    },
+    {
+      "id": "815cbcfcb472",
+      "title": "Mai 2037, les volets sont fermés",
+      "description": "À 14 h, Washington ouvre l'accès à ses IA et le compteur de tokens commence à descendre. De l'autre côté de la haie, les volets sont fermés depuis l'hiver. On évite d'en parler dehors. Une fiction, et ce qu'il nous reste à décider pour qu'elle le reste.",
+      "link": "https://yoandev.co/mai-2037-les-volets-sont-fermes",
+      "pubDate": "2027-01-01T00:00:00.000Z",
+      "source": "YoanDev",
+      "sourceUrl": "https://yoandev.co/rss.xml",
+      "categories": [
+        "Programmation",
+        "Web",
+        "DevOps",
+        "IA"
+      ],
+      "image": "https://yoandev.co/img/mai-2037-les-volets-sont-fermes.webp",
+      "type": "blog"
+    },
+    {
+      "id": "0738569b3e16",
+      "title": "Retrogaming sur mon mini PC",
+      "description": "Comment jouer aux anciennes consoles depuis l'interface Steam avec RetroDECK, et ce que dit la loi sur les émulateurs, les BIOS et les ROM.",
+      "link": "https://eventuallycoding.com/p/retrogaming-sur-mon-mini-pc",
+      "pubDate": "2027-01-01T00:00:00.000Z",
+      "source": "EventuallyCoding",
+      "sourceUrl": "https://eventuallycoding.com/rss.xml",
+      "categories": [
+        "Programmation",
+        "IA"
+      ],
+      "image": "https://writizzy.b-cdn.net/blogs/3d2c312a-df80-4b93-b164-0dfd3902f0f8/1798722283856-73cl1dv.png?width=400",
+      "type": "blog"
+    }
+  ]
+}

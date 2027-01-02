@@ -2,6 +2,51 @@
   "month": "2027-01",
   "articles": [
     {
+      "id": "0b4668b6bbd8",
+      "title": "No more trivial problems",
+      "description": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming, coding-agents",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "pubDate": "2027-01-02T09:01:52.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "48c651256a39",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot. This post is my annual attempt…",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "pubDate": "2027-01-01T23:58:18.000Z",
+      "source": "Simon Willison's Weblog",
+      "sourceUrl": "https://simonwillison.net/atom/everything/",
+      "categories": [
+        "IA",
+        "Programmation"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
+      "id": "eaa4ce97822f",
+      "title": "Why Developer Meetups Still Matter in the Age of AI",
+      "description": "Elian Van Cutsem explains why developer meetups still matter when AI makes technical answers easy to find. He makes the case for hallway conversations, shared experience, and the connections that help newcomers find their place in the community. Read more",
+      "link": "https://freek.dev/3266-why-developer-meetups-still-matter-in-the-age-of-ai",
+      "pubDate": "2027-01-01T12:30:31.000Z",
+      "source": "Freek Van der Herten",
+      "sourceUrl": "https://freek.dev/feed",
+      "categories": [
+        "Programmation",
+        "Web"
+      ],
+      "image": null,
+      "type": "blog"
+    },
+    {
       "id": "9ee1f1510646",
       "title": "Quoting Ben Collins",
       "description": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going.…",
